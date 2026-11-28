@@ -1,36 +1,59 @@
 {
-  "generated": "2026-11-28T00:22:23.933091+00:00",
+  "generated": "2026-11-28T14:12:13.077360+00:00",
   "area": {
     "name": "Frýdek-Místek",
     "slug": "fm"
   },
   "listings": [
     {
-      "id": "realingo_24736859",
+      "id": "sreality_1450311756",
       "status": "active",
-      "type": "dum",
-      "title": "Rodinny dum, Paskov, okres Frýdek-Místek",
-      "location": "Paskov",
-      "location_id": "paskov",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1000 m²",
+      "location": "FM-Skalice",
+      "location_id": "fm_skalice",
       "coordinates": [
-        49.731786744,
-        18.29036892
+        49.6535070298,
+        18.4038857994
       ],
-      "area_m2": 1194,
-      "price": 6136000,
-      "price_per_m2": 5139,
+      "area_m2": 1000,
+      "price": 3000000,
+      "price_per_m2": 3000,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-nadrazni-paskov/24736859",
-      "portal": "realingo",
-      "added": "2026-11-28",
-      "updated": "2026-11-28",
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1450311756",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
       "price_history": [
         {
-          "date": "2026-11-28",
-          "price": 6136000
+          "date": "2026-11-02",
+          "price": 3000000
         }
       ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1306071116",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 35119 m²",
+      "location": "Pstruží",
+      "location_id": "pstruzi",
+      "coordinates": [
+        49.574475,
+        18.334303
+      ],
+      "area_m2": 35119,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/1306071116",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [],
       "removed_date": null
     },
     {
@@ -286,29 +309,6 @@
       "removed_date": null
     },
     {
-      "id": "sreality_1306071116",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 35119 m²",
-      "location": "Pstruží",
-      "location_id": "pstruzi",
-      "coordinates": [
-        49.574475,
-        18.334303
-      ],
-      "area_m2": 35119,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/1306071116",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
       "id": "sreality_290332748",
       "status": "active",
       "type": "pozemek",
@@ -413,6 +413,34 @@
       "added": "2026-11-02",
       "updated": "2026-11-02",
       "price_history": [],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1140731980",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 6329 m²",
+      "location": "FM-Skalice",
+      "location_id": "fm_skalice",
+      "coordinates": [
+        49.6537616,
+        18.4033505
+      ],
+      "area_m2": 6329,
+      "price": 1990,
+      "price_per_m2": 0,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1140731980",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 1990
+        }
+      ],
       "removed_date": null
     },
     {
@@ -555,34 +583,6 @@
       "removed_date": null
     },
     {
-      "id": "sreality_1450311756",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1000 m²",
-      "location": "FM-Skalice",
-      "location_id": "fm_skalice",
-      "coordinates": [
-        49.6535070298,
-        18.4038857994
-      ],
-      "area_m2": 1000,
-      "price": 3000000,
-      "price_per_m2": 3000,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1450311756",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3000000
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "sreality_595619916",
       "status": "active",
       "type": "pozemek",
@@ -718,6 +718,34 @@
         {
           "date": "2026-11-02",
           "price": 2500000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3435057228",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 931 m²",
+      "location": "Řepiště",
+      "location_id": "repiste",
+      "coordinates": [
+        49.7333779747656,
+        18.3170719350201
+      ],
+      "area_m2": 931,
+      "price": 2285000,
+      "price_per_m2": 2454,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/repiste/3435057228",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 2285000
         }
       ],
       "removed_date": null
@@ -5368,34 +5396,6 @@
       "removed_date": null
     },
     {
-      "id": "bazos_226406382",
-      "status": "active",
-      "type": "dum",
-      "title": "Rodinný dům v Nošovicích – Říčkách. Klid, příroda a , 137234",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": null,
-      "price": 9500000,
-      "price_per_m2": null,
-      "price_unknown": false,
-      "area_unknown": true,
-      "url": "https://reality.bazos.cz/inzerat/226406382/rodinny-dum-v-nosovicich-rickach-klid-priroda-a-137234.php",
-      "portal": "bazos",
-      "added": "2026-11-14",
-      "updated": "2026-11-14",
-      "price_history": [
-        {
-          "date": "2026-11-14",
-          "price": 9500000
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "bazos_225101794",
       "status": "active",
       "type": "dum",
@@ -5419,6 +5419,34 @@
         {
           "date": "2026-11-02",
           "price": 5928000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "bazos_226406382",
+      "status": "active",
+      "type": "dum",
+      "title": "Rodinný dům v Nošovicích – Říčkách. Klid, příroda a , 137234",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": null,
+      "price": 9500000,
+      "price_per_m2": null,
+      "price_unknown": false,
+      "area_unknown": true,
+      "url": "https://reality.bazos.cz/inzerat/226406382/rodinny-dum-v-nosovicich-rickach-klid-priroda-a-137234.php",
+      "portal": "bazos",
+      "added": "2026-11-14",
+      "updated": "2026-11-14",
+      "price_history": [
+        {
+          "date": "2026-11-14",
+          "price": 9500000
         }
       ],
       "removed_date": null
@@ -6124,29 +6152,6 @@
       "removed_date": null
     },
     {
-      "id": "eurobydleni_10039554",
-      "status": "active",
-      "type": "dum",
-      "title": "3+1 os. vl., zahrádka, cihlový dům",
-      "location": "Sedliště",
-      "location_id": "sedliste",
-      "coordinates": [
-        49.7097,
-        18.37
-      ],
-      "area_m2": null,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": true,
-      "url": "https://www.eurobydleni.cz/31-os-vl-zahradka-cihlovy-dum/detail/10039554/",
-      "portal": "eurobydleni",
-      "added": "2026-04-04",
-      "updated": "2026-04-04",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
       "id": "eurobydleni_10213024",
       "status": "active",
       "type": "pozemek",
@@ -6296,6 +6301,29 @@
           "price": 9890000
         }
       ],
+      "removed_date": null
+    },
+    {
+      "id": "eurobydleni_10039554",
+      "status": "active",
+      "type": "dum",
+      "title": "3+1 os. vl., zahrádka, cihlový dům",
+      "location": "Sedliště",
+      "location_id": "sedliste",
+      "coordinates": [
+        49.7097,
+        18.37
+      ],
+      "area_m2": null,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": true,
+      "url": "https://www.eurobydleni.cz/31-os-vl-zahradka-cihlovy-dum/detail/10039554/",
+      "portal": "eurobydleni",
+      "added": "2026-04-04",
+      "updated": "2026-04-04",
+      "price_history": [],
       "removed_date": null
     },
     {
@@ -26319,62 +26347,6 @@
       "removed_date": "2026-11-28"
     },
     {
-      "id": "sreality_1140731980",
-      "status": "removed",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 6329 m²",
-      "location": "FM-Skalice",
-      "location_id": "fm_skalice",
-      "coordinates": [
-        49.6537616,
-        18.4033505
-      ],
-      "area_m2": 6329,
-      "price": 1990,
-      "price_per_m2": 0,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1140731980",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 1990
-        }
-      ],
-      "removed_date": "2026-11-28"
-    },
-    {
-      "id": "sreality_3435057228",
-      "status": "removed",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 931 m²",
-      "location": "Řepiště",
-      "location_id": "repiste",
-      "coordinates": [
-        49.7333779747656,
-        18.3170719350201
-      ],
-      "area_m2": 931,
-      "price": 2285000,
-      "price_per_m2": 2454,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/repiste/3435057228",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 2285000
-        }
-      ],
-      "removed_date": "2026-11-28"
-    },
-    {
       "id": "realingo_24728549",
       "status": "removed",
       "type": "dum",
@@ -26395,6 +26367,34 @@
       "added": "2026-11-02",
       "updated": "2026-11-02",
       "price_history": [],
+      "removed_date": "2026-11-28"
+    },
+    {
+      "id": "realingo_24736859",
+      "status": "removed",
+      "type": "dum",
+      "title": "Rodinny dum, Paskov, okres Frýdek-Místek",
+      "location": "Paskov",
+      "location_id": "paskov",
+      "coordinates": [
+        49.731786744,
+        18.29036892
+      ],
+      "area_m2": 1194,
+      "price": 6136000,
+      "price_per_m2": 5139,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-nadrazni-paskov/24736859",
+      "portal": "realingo",
+      "added": "2026-11-28",
+      "updated": "2026-11-28",
+      "price_history": [
+        {
+          "date": "2026-11-28",
+          "price": 6136000
+        }
+      ],
       "removed_date": "2026-11-28"
     }
   ]

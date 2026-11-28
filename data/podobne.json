@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T00:22:28.204533+00:00",
+  "generated": "2026-11-28T14:12:13.586788+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -120,62 +120,6 @@
         "listed_since": "2026-07-07",
         "old_price": null,
         "description": "Přímý majitel prodává rodinný dům s garáží v obci Staříč, č.p. 256, situovaný v centru obce, ale přitom ve velmi atraktivní poloze, kdy je dům vzdálen od hlavní silnice. Celková zastavěná plocha objektů je 222 m2 (dům 182 m2 + garáž 40 m2), plocha oplocené zahrady se vzrostlou zelení, která zaručuje intimitu a nádvoří s parkovacím stáním a s příjezdovou uličkou pak činí 1234 m2. \nV suterénu domu se nachází sklep o ploše 30 m2 se studnou. V 1. NP je bytová jednotka o dispozici 4+1 a obytné ploše 111 m2. Dále se v tomto podlaží nachází dalších 19 m2 nebytových prostor v podobě kotelny a zděné stodoly. Půda domu o ploše 136 m2 je nevyužitá, lze ji rovněž úpravami adaptovat k bydlení (vestavba/mezonet, světlá výška hřebene je 3,8 m a výška pozednic 1,1 m). Dále na pozemku stojí samostatná zděná garáž s navazující dílnou a hospodářskou částí o celkové užitné ploše 32 m2. Současný stav a dispozice domu nabízí budoucímu majiteli možnosti rekonstrukce i za účelem vzniku dvougeneračního bydlení. Dům je napojen na elektřinu, obecní vodovod a kanalizaci, na hranici pozemku je plynová přípojka. Ústřední vytápění radiátory pomocí automatického kotle na uhlí, ohřev užitkové vody zajišťuje nový elektrický bojler. Dům není zateplen, má původní okna, sedlová střecha je z původních pálených střešních tašek. \nStavba nemá v současnosti zpracován energetický štítek, proto uvedena energetická náročnost budovy ve třídě G. \nNemovitost lze ihned využívat. \nDalší informace rád poskytnu při prohlídce nemovitosti. \nNabídky RK ke spolupráci předem zdvořile odmítám. \nInzerát platí do smazání."
-      }
-    },
-    {
-      "id": "realingo_24736859",
-      "title": "Rodinny dum, Paskov, okres Frýdek-Místek",
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-nadrazni-paskov/24736859",
-      "portal": "realingo",
-      "price": 6136000,
-      "location": "Paskov",
-      "location_id": "paskov",
-      "added": "2026-11-28",
-      "price_history": [
-        {
-          "date": "2026-11-28",
-          "price": 6136000
-        }
-      ],
-      "area_m2": 1194,
-      "coordinates": [
-        49.731786744,
-        18.29036892
-      ],
-      "score": 100,
-      "reasons": [
-        "cena 6,14 mil. ✓",
-        "užitná 137 m² ✓",
-        "pozemek 1 194 m² ✓",
-        "5+1 ✓",
-        "obec ✓"
-      ],
-      "match": true,
-      "new": true,
-      "details": {
-        "url": "https://www.realingo.cz/prodej/dum-rodinny-nadrazni-paskov/24736859",
-        "fetched": "2026-11-28",
-        "ok": true,
-        "title": "Rodinný dům, 137 m² , Paskov, okres Frýdek-Místek",
-        "price": null,
-        "location": null,
-        "usable_area": 137,
-        "plot_area": 1194,
-        "built_area": null,
-        "rooms": 5,
-        "disposition": "5+1",
-        "year_built": null,
-        "condition": null,
-        "construction": null,
-        "heating": "plynovým kotlem, část elektroinstalace je v mědi, obecní vodovod, odpady jsou řešeny jímkou",
-        "sewer": "septik / jímka",
-        "gas": true,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": null,
-        "old_price": null,
-        "description": null
       }
     },
     {
@@ -2018,7 +1962,6 @@
     }
   ],
   "new_ids": [
-    "realingo_24736859",
     "sreality_700936268",
     "bazos_226592179",
     "sreality_3347513420",
