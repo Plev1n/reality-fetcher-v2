@@ -1,10 +1,89 @@
 {
-  "generated": "2026-11-29T14:17:05.215288+00:00",
+  "generated": "2026-11-29T22:49:57.771772+00:00",
   "area": {
     "name": "Frýdek-Místek",
     "slug": "fm"
   },
   "listings": [
+    {
+      "id": "sreality_1244364876",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1875 m²",
+      "location": "Janovice",
+      "location_id": "janovice",
+      "coordinates": [
+        49.62335,
+        18.390603
+      ],
+      "area_m2": 1875,
+      "price": 3990000,
+      "price_per_m2": 2128,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/janovice/1244364876",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3990000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_290332748",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1811 m²",
+      "location": "Sedliště",
+      "location_id": "sedliste",
+      "coordinates": [
+        49.7206124782539,
+        18.3701711785476
+      ],
+      "area_m2": 1811,
+      "price": 3121000,
+      "price_per_m2": 1723,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/sedliste/290332748",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3121000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3574849612",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1089 m²",
+      "location": "Frýdlant nad Ostravicí",
+      "location_id": "frydlant",
+      "coordinates": [
+        49.6096136,
+        18.3536281
+      ],
+      "area_m2": 1089,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydlant-nad-ostravici/3574849612",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [],
+      "removed_date": null
+    },
     {
       "id": "sreality_2309685324",
       "status": "active",
@@ -197,34 +276,6 @@
       "removed_date": null
     },
     {
-      "id": "sreality_1244364876",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1875 m²",
-      "location": "Janovice",
-      "location_id": "janovice",
-      "coordinates": [
-        49.62335,
-        18.390603
-      ],
-      "area_m2": 1875,
-      "price": 3990000,
-      "price_per_m2": 2128,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/janovice/1244364876",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3990000
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "sreality_85798988",
       "status": "active",
       "type": "pozemek",
@@ -332,34 +383,6 @@
         {
           "date": "2026-11-11",
           "price": 4500
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_290332748",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1811 m²",
-      "location": "Sedliště",
-      "location_id": "sedliste",
-      "coordinates": [
-        49.7206124782539,
-        18.3701711785476
-      ],
-      "area_m2": 1811,
-      "price": 3121000,
-      "price_per_m2": 1723,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/sedliste/290332748",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3121000
         }
       ],
       "removed_date": null
@@ -1157,29 +1180,6 @@
           "price": 4490000
         }
       ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_3574849612",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1089 m²",
-      "location": "Frýdlant nad Ostravicí",
-      "location_id": "frydlant",
-      "coordinates": [
-        49.6096136,
-        18.3536281
-      ],
-      "area_m2": 1089,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydlant-nad-ostravici/3574849612",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [],
       "removed_date": null
     },
     {
@@ -2995,6 +2995,38 @@
       "removed_date": null
     },
     {
+      "id": "sreality_566612044",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 128 m², pozemek 866 m²",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6736439650751,
+        18.333590658412
+      ],
+      "area_m2": 866,
+      "price": 6450000,
+      "price_per_m2": 7448,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/566612044",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-20",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 6800000
+        },
+        {
+          "date": "2026-11-20",
+          "price": 6450000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "sreality_3347513420",
       "status": "active",
       "type": "dum",
@@ -3120,38 +3152,6 @@
         {
           "date": "2026-11-02",
           "price": 7900000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_566612044",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 128 m², pozemek 866 m²",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6736439650751,
-        18.333590658412
-      ],
-      "area_m2": 866,
-      "price": 6450000,
-      "price_per_m2": 7448,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/566612044",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-20",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 6800000
-        },
-        {
-          "date": "2026-11-20",
-          "price": 6450000
         }
       ],
       "removed_date": null
