@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T22:49:58.055539+00:00",
+  "generated": "2026-11-30T16:46:36.228101+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -1233,6 +1233,57 @@
       }
     },
     {
+      "id": "realingo_24812381",
+      "title": "Rodinny dum, Dobrá",
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-dobra/24812381",
+      "portal": "realingo",
+      "price": null,
+      "location": "Dobrá",
+      "location_id": "dobra",
+      "added": "2026-11-30",
+      "price_history": [],
+      "area_m2": null,
+      "coordinates": [
+        49.67,
+        18.41
+      ],
+      "score": 58,
+      "reasons": [
+        "cena neuvedena",
+        "užitná plocha neznámá",
+        "pozemek neznámý",
+        "obec ✓",
+        "čeká na detail inzerátu"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://www.realingo.cz/prodej/dum-rodinny-dobra/24812381",
+        "fetched": "2026-11-30",
+        "ok": true,
+        "title": null,
+        "price": null,
+        "location": null,
+        "usable_area": null,
+        "plot_area": null,
+        "built_area": null,
+        "rooms": null,
+        "disposition": null,
+        "year_built": null,
+        "condition": null,
+        "construction": null,
+        "heating": null,
+        "sewer": null,
+        "gas": null,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": null
+      }
+    },
+    {
       "id": "eurobydleni_10039554",
       "title": "3+1 os. vl., zahrádka, cihlový dům",
       "url": "https://www.eurobydleni.cz/31-os-vl-zahradka-cihlovy-dum/detail/10039554/",
@@ -1475,6 +1526,57 @@
         "listed_since": "2025-09-12",
         "old_price": null,
         "description": "Hledáte dům na klidném okraji obce, ale zároveň chcete mít školu, obchod i služby pár minut pěšky? Nebo vás zajímá nemovitost s potenciálem pro bydlení i podnikání či investici? Pak by vás mohl zaujmout tento zděný dům v obci Dobrá u Frýdku-Místku.\r\n\r\nDispozice\r\n\r\nDům je dispozičně řešen tak, že přízemí slouží převážně jako technické/provozní a skladovací zázemí, zatímco hlavní obytná část se nachází v 1. patře a v podkroví ve formě prostorného mezonetu.\r\n\r\nPřízemí – technické a provozní zázemí\r\n• skladové a technické prostory\r\n• prostorná dílna / hobby zóna, případně zázemí pro podnikání\r\n• možnost vybudování wellness (v minulosti zvažovaná sauna včetně ochlazovacího bazénu)\r\n\r\n1. patro + podkroví – obytný mezonet\r\n• 4 pokoje, kuchyně, koupelna\r\n• několik WC\r\n• balkon v 1. patře\r\n• velká terasa v podkroví s příjemným výhledem do okolí\r\n\r\nPozemek a exteriér\r\n• prostorná oplocená rovinatá zahrada\r\n• zahradní domek\r\n• dost místa pro relax, dětské hřiště i užitkovou část\r\n\r\nDům prošel v minulosti částečnou rekonstrukcí; vhodný i pro modernizaci dle vlastních představ.\r\n\r\nInvestiční potenciál\r\n\r\nDíky své velikosti a členění nabízí dům zajímavý potenciál pro bydlení a podnikání. Navíc je zde možnost dokoupení sousedního dvougeneračního domu a vytvoření většího bytového či investičního celku.\r\n\r\nLokalita a dostupnost\r\n• kompletní občanská vybavenost v obci (škola, obchod, služby) - vše do cca 5 minut pěšky\r\n• autobusová zastávka u domu\r\n• vlakové nádraží cca 10 minut pěšky\r\n• výborná dostupnost na Frýdek-Místek i hlavní tahy \r\n\r\nPokud vás tato nemovitost zaujala, neváhejte mě kontaktovat pro více informací nebo sjednání termínu prohlídky."
+      }
+    },
+    {
+      "id": "realingo_24812043",
+      "title": "Rodinny dum, Místek, Frýdek-Místek",
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-ostravska-frydek-mistek/24812043",
+      "portal": "realingo",
+      "price": null,
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "added": "2026-11-30",
+      "price_history": [],
+      "area_m2": null,
+      "coordinates": [
+        49.68,
+        18.33
+      ],
+      "score": 48,
+      "reasons": [
+        "cena neuvedena",
+        "užitná plocha neznámá",
+        "pozemek neznámý",
+        "město ~",
+        "čeká na detail inzerátu"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://www.realingo.cz/prodej/dum-rodinny-ostravska-frydek-mistek/24812043",
+        "fetched": "2026-11-30",
+        "ok": true,
+        "title": null,
+        "price": null,
+        "location": null,
+        "usable_area": null,
+        "plot_area": null,
+        "built_area": null,
+        "rooms": null,
+        "disposition": null,
+        "year_built": null,
+        "condition": null,
+        "construction": null,
+        "heating": null,
+        "sewer": null,
+        "gas": null,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": null
       }
     },
     {
