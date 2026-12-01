@@ -1,204 +1,203 @@
 {
-  "generated": "2026-12-01T06:49:29.014109+00:00",
+  "generated": "2026-12-01T23:38:06.366274+00:00",
   "area": {
     "name": "Frýdek-Místek",
     "slug": "fm"
   },
   "listings": [
     {
-      "id": "sreality_1754816588",
+      "id": "bazos_227184715",
       "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 2376 m²",
-      "location": "Raškovice",
-      "location_id": "raskovice",
+      "type": "dum",
+      "title": "Rodinný dům v Třinci, okr. Frýdek-Místek, ID 8576e 1401",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
       "coordinates": [
-        49.619749240565405,
-        18.472868061638568
+        49.6878,
+        18.3498
       ],
-      "area_m2": 2376,
-      "price": 3490000,
-      "price_per_m2": 1469,
+      "area_m2": null,
+      "price": 4455333,
+      "price_per_m2": null,
+      "price_unknown": false,
+      "area_unknown": true,
+      "url": "https://reality.bazos.cz/inzerat/227184715/rodinny-dum-v-trinci-okr-frydek-mistek-id-8576e-1401.php",
+      "portal": "bazos",
+      "added": "2026-12-01",
+      "updated": "2026-12-01",
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 4455333
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "realityregio_10230281",
+      "status": "active",
+      "type": "dum",
+      "title": "Rodinný dům s pozemkem  v centru obce Dobrá  místo pro nový začátek",
+      "location": "Dobrá",
+      "location_id": "dobra",
+      "coordinates": [
+        49.67,
+        18.41
+      ],
+      "area_m2": null,
+      "price": 4200000,
+      "price_per_m2": null,
+      "price_unknown": false,
+      "area_unknown": true,
+      "url": "https://www.realityregio.cz/rodinny-dum-s-pozemkemv-centru-obce-dobramisto-pro-novy-zacatek/detail/10230281",
+      "portal": "realityregio",
+      "added": "2026-12-01",
+      "updated": "2026-12-01",
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 4200000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3701604428",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 106 m², pozemek 1024 m²",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6941587601478,
+        18.3510486413915
+      ],
+      "area_m2": 1024,
+      "price": 4990000,
+      "price_per_m2": 4873,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/raskovice/1754816588",
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/3701604428",
       "portal": "sreality",
-      "added": "2026-12-01",
+      "added": "2026-11-02",
       "updated": "2026-12-01",
       "price_history": [
         {
+          "date": "2026-11-02",
+          "price": 5200000
+        },
+        {
           "date": "2026-12-01",
-          "price": 3490000
+          "price": 4990000
         }
       ],
       "removed_date": null
     },
     {
-      "id": "idnes_6a2c130c9d12854bf00733e5",
+      "id": "realingo_24519584",
       "status": "active",
       "type": "dum",
-      "title": "prodej domu 300 m² s pozemkem 1 000 m²",
-      "location": "Janovice",
-      "location_id": "janovice",
+      "title": "Rodinny dum, Pržno",
+      "location": "Pržno",
+      "location_id": "przno",
       "coordinates": [
-        49.61,
-        18.39
+        49.615180272769,
+        18.364931062637
       ],
-      "area_m2": 1000,
-      "price": 6800000,
-      "price_per_m2": 6800,
+      "area_m2": 989,
+      "price": 5121000,
+      "price_per_m2": 5178,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://reality.idnes.cz/detail/prodej/dum/janovice/6a2c130c9d12854bf00733e5/",
-      "portal": "idnes",
-      "added": "2026-12-01",
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-przno/24519584",
+      "portal": "realingo",
+      "added": "2026-04-23",
       "updated": "2026-12-01",
       "price_history": [
         {
           "date": "2026-12-01",
-          "price": 6800000
+          "price": 5121000
         }
       ],
       "removed_date": null
     },
     {
-      "id": "idnes_6a919a866ce801492a0a2cd3",
-      "status": "active",
-      "type": "dum",
-      "title": "prodej domu 91 m² s pozemkem 1 920 m²",
-      "location": "FM-Skalice",
-      "location_id": "fm_skalice",
-      "coordinates": [
-        49.7,
-        18.38
-      ],
-      "area_m2": 1920,
-      "price": 9690000,
-      "price_per_m2": 5047,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.idnes.cz/detail/prodej/dum/frydek-mistek/6a919a866ce801492a0a2cd3/",
-      "portal": "idnes",
-      "added": "2026-12-01",
-      "updated": "2026-12-01",
-      "price_history": [
-        {
-          "date": "2026-12-01",
-          "price": 9690000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "idnes_6b0c1463e7926534920538c2",
-      "status": "active",
-      "type": "dum",
-      "title": "prodej domu 138 m² s pozemkem 901 m²",
-      "location": "Raškovice",
-      "location_id": "raskovice",
-      "coordinates": [
-        49.61,
-        18.47
-      ],
-      "area_m2": 901,
-      "price": 4390000,
-      "price_per_m2": 4872,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.idnes.cz/detail/prodej/dum/raskovice/6b0c1463e7926534920538c2/",
-      "portal": "idnes",
-      "added": "2026-12-01",
-      "updated": "2026-12-01",
-      "price_history": [
-        {
-          "date": "2026-12-01",
-          "price": 4390000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "bazos_226702320",
+      "id": "sreality_348614732",
       "status": "active",
       "type": "pozemek",
-      "title": "Stavební pozemek 2 006 m² v Pazderné – klidné bydlen, 136001",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
+      "title": "Prodej stavebního pozemku 1852 m²",
+      "location": "Palkovice",
+      "location_id": "palkovice",
       "coordinates": [
-        49.6878,
-        18.3498
+        49.6346735124512,
+        18.3150794392153
       ],
-      "area_m2": 2006,
-      "price": 2600000,
-      "price_per_m2": 1296,
+      "area_m2": 1852,
+      "price": 4998000,
+      "price_per_m2": 2699,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://reality.bazos.cz/inzerat/226702320/stavebni-pozemek-2-006-m-v-pazderne-klidne-bydlen-136001.php",
-      "portal": "bazos",
-      "added": "2026-12-01",
-      "updated": "2026-12-01",
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/palkovice/348614732",
+      "portal": "sreality",
+      "added": "2026-11-20",
+      "updated": "2026-11-20",
       "price_history": [
         {
-          "date": "2026-12-01",
-          "price": 2600000
+          "date": "2026-11-20",
+          "price": 4998000
         }
       ],
       "removed_date": null
     },
     {
-      "id": "bazos_225390251",
+      "id": "sreality_1562251340",
       "status": "active",
       "type": "pozemek",
-      "title": "Prodej, stavební pozemek 1178 m2, Žabeň",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
+      "title": "Prodej stavebního pozemku 1772 m²",
+      "location": "Frýdlant-Nová Ves",
+      "location_id": "frydlant_nova_ves",
       "coordinates": [
-        49.6878,
-        18.3498
+        49.57758752431958,
+        18.37206137969262
       ],
-      "area_m2": 1178,
-      "price": 3800000,
-      "price_per_m2": 3226,
+      "area_m2": 1772,
+      "price": 3190,
+      "price_per_m2": 2,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://reality.bazos.cz/inzerat/225390251/prodej-stavebni-pozemek-1178-m2-zaben.php",
-      "portal": "bazos",
-      "added": "2026-12-01",
-      "updated": "2026-12-01",
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydlant-nad-ostravici/1562251340",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
       "price_history": [
         {
-          "date": "2026-12-01",
-          "price": 3800000
+          "date": "2026-11-02",
+          "price": 3190
         }
       ],
       "removed_date": null
     },
     {
-      "id": "bazos_225089408",
+      "id": "sreality_1306071116",
       "status": "active",
       "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1 700m2, Frýdek-Místek – Nové Dvor",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
+      "title": "Prodej stavebního pozemku 35119 m²",
+      "location": "Pstruží",
+      "location_id": "pstruzi",
       "coordinates": [
-        49.6878,
-        18.3498
+        49.574475,
+        18.334303
       ],
-      "area_m2": 1700,
-      "price": 3000000,
-      "price_per_m2": 1765,
-      "price_unknown": false,
+      "area_m2": 35119,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
       "area_unknown": false,
-      "url": "https://reality.bazos.cz/inzerat/225089408/prodej-stavebniho-pozemku-1-700m2-frydek-mistek-nove-dvor.php",
-      "portal": "bazos",
-      "added": "2026-12-01",
-      "updated": "2026-12-01",
-      "price_history": [
-        {
-          "date": "2026-12-01",
-          "price": 3000000
-        }
-      ],
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/1306071116",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [],
       "removed_date": null
     },
     {
@@ -253,6 +252,34 @@
         {
           "date": "2026-11-02",
           "price": 5150000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1754816588",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 2376 m²",
+      "location": "Raškovice",
+      "location_id": "raskovice",
+      "coordinates": [
+        49.619749240565405,
+        18.472868061638568
+      ],
+      "area_m2": 2376,
+      "price": 3490000,
+      "price_per_m2": 1469,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/raskovice/1754816588",
+      "portal": "sreality",
+      "added": "2026-12-01",
+      "updated": "2026-12-01",
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 3490000
         }
       ],
       "removed_date": null
@@ -398,26 +425,31 @@
       "removed_date": null
     },
     {
-      "id": "sreality_1306071116",
+      "id": "sreality_1244364876",
       "status": "active",
       "type": "pozemek",
-      "title": "Prodej stavebního pozemku 35119 m²",
-      "location": "Pstruží",
-      "location_id": "pstruzi",
+      "title": "Prodej stavebního pozemku 1875 m²",
+      "location": "Janovice",
+      "location_id": "janovice",
       "coordinates": [
-        49.574475,
-        18.334303
+        49.62335,
+        18.390603
       ],
-      "area_m2": 35119,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
+      "area_m2": 1875,
+      "price": 3990000,
+      "price_per_m2": 2128,
+      "price_unknown": false,
       "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/1306071116",
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/janovice/1244364876",
       "portal": "sreality",
       "added": "2026-11-02",
       "updated": "2026-11-02",
-      "price_history": [],
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3990000
+        }
+      ],
       "removed_date": null
     },
     {
@@ -663,34 +695,6 @@
         {
           "date": "2026-11-11",
           "price": 4500
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_348614732",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1852 m²",
-      "location": "Palkovice",
-      "location_id": "palkovice",
-      "coordinates": [
-        49.6346735124512,
-        18.3150794392153
-      ],
-      "area_m2": 1852,
-      "price": 4998000,
-      "price_per_m2": 2699,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/palkovice/348614732",
-      "portal": "sreality",
-      "added": "2026-11-20",
-      "updated": "2026-11-20",
-      "price_history": [
-        {
-          "date": "2026-11-20",
-          "price": 4998000
         }
       ],
       "removed_date": null
@@ -1161,34 +1165,6 @@
       "removed_date": null
     },
     {
-      "id": "sreality_1562251340",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1772 m²",
-      "location": "Frýdlant-Nová Ves",
-      "location_id": "frydlant_nova_ves",
-      "coordinates": [
-        49.57758752431958,
-        18.37206137969262
-      ],
-      "area_m2": 1772,
-      "price": 3190,
-      "price_per_m2": 2,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydlant-nad-ostravici/1562251340",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3190
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "sreality_1823350860",
       "status": "active",
       "type": "pozemek",
@@ -1458,6 +1434,34 @@
         {
           "date": "2026-11-02",
           "price": 3235000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_2771972172",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1178 m²",
+      "location": "Žabeň",
+      "location_id": "zaben",
+      "coordinates": [
+        49.70837,
+        18.30054
+      ],
+      "area_m2": 1178,
+      "price": 3800000,
+      "price_per_m2": 3226,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/zaben/2771972172",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3800000
         }
       ],
       "removed_date": null
@@ -2566,6 +2570,34 @@
       "removed_date": null
     },
     {
+      "id": "sreality_1630916684",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1700 m²",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6853688105877,
+        18.3483797447825
+      ],
+      "area_m2": 1700,
+      "price": 3000000,
+      "price_per_m2": 1765,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1630916684",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3000000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "sreality_3104145484",
       "status": "active",
       "type": "pozemek",
@@ -3055,6 +3087,150 @@
       "removed_date": null
     },
     {
+      "id": "sreality_546926668",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 94 m², pozemek 1126 m²",
+      "location": "Frýdlant-Nová Ves",
+      "location_id": "frydlant_nova_ves",
+      "coordinates": [
+        49.5775875243196,
+        18.3720613796926
+      ],
+      "area_m2": 1126,
+      "price": 6499000,
+      "price_per_m2": 5772,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydlant-nad-ostravici/546926668",
+      "portal": "sreality",
+      "added": "2026-11-10",
+      "updated": "2026-11-10",
+      "price_history": [
+        {
+          "date": "2026-11-10",
+          "price": 6499000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1806041164",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 176 m², pozemek 1005 m²",
+      "location": "Raškovice",
+      "location_id": "raskovice",
+      "coordinates": [
+        49.6197492405654,
+        18.4728680616386
+      ],
+      "area_m2": 1005,
+      "price": 5999000,
+      "price_per_m2": 5969,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/raskovice/1806041164",
+      "portal": "sreality",
+      "added": "2026-11-04",
+      "updated": "2026-11-04",
+      "price_history": [
+        {
+          "date": "2026-11-04",
+          "price": 5999000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_700936268",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 105 m², pozemek 1852 m²",
+      "location": "Palkovice",
+      "location_id": "palkovice",
+      "coordinates": [
+        49.6346735124512,
+        18.3150794392153
+      ],
+      "area_m2": 1852,
+      "price": 4998000,
+      "price_per_m2": 2699,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/palkovice/700936268",
+      "portal": "sreality",
+      "added": "2026-11-20",
+      "updated": "2026-11-20",
+      "price_history": [
+        {
+          "date": "2026-11-20",
+          "price": 4998000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3927462476",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 200 m², pozemek 6556 m²",
+      "location": "Dobrá",
+      "location_id": "dobra",
+      "coordinates": [
+        49.6738314343408,
+        18.4139307614521
+      ],
+      "area_m2": 6556,
+      "price": 4300000,
+      "price_per_m2": 656,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/dobra/3927462476",
+      "portal": "sreality",
+      "added": "2026-11-03",
+      "updated": "2026-11-04",
+      "price_history": [
+        {
+          "date": "2026-11-04",
+          "price": 4300000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3531210828",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 80 m², pozemek 1019 m²",
+      "location": "Čeladná",
+      "location_id": "celadna",
+      "coordinates": [
+        49.5516025,
+        18.3336625
+      ],
+      "area_m2": 1019,
+      "price": 8250000,
+      "price_per_m2": 8096,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/celadna/3531210828",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-14",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 8300000
+        },
+        {
+          "date": "2026-11-14",
+          "price": 8250000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "sreality_1776488524",
       "status": "active",
       "type": "dum",
@@ -3278,6 +3454,34 @@
       "removed_date": null
     },
     {
+      "id": "sreality_2773860428",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 91 m², pozemek 1920 m²",
+      "location": "FM-Skalice",
+      "location_id": "fm_skalice",
+      "coordinates": [
+        49.649783,
+        18.412758
+      ],
+      "area_m2": 1920,
+      "price": 9690000,
+      "price_per_m2": 5047,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/2773860428",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 9690000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "sreality_566612044",
       "status": "active",
       "type": "dum",
@@ -3356,62 +3560,6 @@
         {
           "date": "2026-11-02",
           "price": 9490000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_1806041164",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 176 m², pozemek 1005 m²",
-      "location": "Raškovice",
-      "location_id": "raskovice",
-      "coordinates": [
-        49.6197492405654,
-        18.4728680616386
-      ],
-      "area_m2": 1005,
-      "price": 5999000,
-      "price_per_m2": 5969,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/raskovice/1806041164",
-      "portal": "sreality",
-      "added": "2026-11-04",
-      "updated": "2026-11-04",
-      "price_history": [
-        {
-          "date": "2026-11-04",
-          "price": 5999000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_700936268",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 105 m², pozemek 1852 m²",
-      "location": "Palkovice",
-      "location_id": "palkovice",
-      "coordinates": [
-        49.6346735124512,
-        18.3150794392153
-      ],
-      "area_m2": 1852,
-      "price": 4998000,
-      "price_per_m2": 2699,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/palkovice/700936268",
-      "portal": "sreality",
-      "added": "2026-11-20",
-      "updated": "2026-11-20",
-      "price_history": [
-        {
-          "date": "2026-11-20",
-          "price": 4998000
         }
       ],
       "removed_date": null
@@ -3533,66 +3681,6 @@
       "removed_date": null
     },
     {
-      "id": "sreality_3927462476",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 200 m², pozemek 6556 m²",
-      "location": "Dobrá",
-      "location_id": "dobra",
-      "coordinates": [
-        49.6738314343408,
-        18.4139307614521
-      ],
-      "area_m2": 6556,
-      "price": 4300000,
-      "price_per_m2": 656,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/dobra/3927462476",
-      "portal": "sreality",
-      "added": "2026-11-03",
-      "updated": "2026-11-04",
-      "price_history": [
-        {
-          "date": "2026-11-04",
-          "price": 4300000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_3531210828",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 80 m², pozemek 1019 m²",
-      "location": "Čeladná",
-      "location_id": "celadna",
-      "coordinates": [
-        49.5516025,
-        18.3336625
-      ],
-      "area_m2": 1019,
-      "price": 8250000,
-      "price_per_m2": 8096,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/celadna/3531210828",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-14",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 8300000
-        },
-        {
-          "date": "2026-11-14",
-          "price": 8250000
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "sreality_4256657484",
       "status": "active",
       "type": "dum",
@@ -3677,29 +3765,33 @@
       "removed_date": null
     },
     {
-      "id": "sreality_3701604428",
+      "id": "sreality_4291555404",
       "status": "active",
       "type": "dum",
-      "title": "Prodej rodinného domu 106 m², pozemek 1024 m²",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
+      "title": "Prodej rodinného domu 300 m², pozemek 1000 m²",
+      "location": "Janovice",
+      "location_id": "janovice",
       "coordinates": [
-        49.6941587601478,
-        18.3510486413915
+        49.596102,
+        18.408246
       ],
-      "area_m2": 1024,
-      "price": 5200000,
-      "price_per_m2": 5078,
+      "area_m2": 1000,
+      "price": 6800000,
+      "price_per_m2": 6800,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/3701604428",
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/janovice/4291555404",
       "portal": "sreality",
       "added": "2026-11-02",
-      "updated": "2026-11-02",
+      "updated": "2026-11-19",
       "price_history": [
         {
           "date": "2026-11-02",
-          "price": 5200000
+          "price": 7200000
+        },
+        {
+          "date": "2026-11-19",
+          "price": 6800000
         }
       ],
       "removed_date": null
@@ -3789,34 +3881,6 @@
       "removed_date": null
     },
     {
-      "id": "sreality_546926668",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 94 m², pozemek 1126 m²",
-      "location": "Frýdlant-Nová Ves",
-      "location_id": "frydlant_nova_ves",
-      "coordinates": [
-        49.5775875243196,
-        18.3720613796926
-      ],
-      "area_m2": 1126,
-      "price": 6499000,
-      "price_per_m2": 5772,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydlant-nad-ostravici/546926668",
-      "portal": "sreality",
-      "added": "2026-11-10",
-      "updated": "2026-11-10",
-      "price_history": [
-        {
-          "date": "2026-11-10",
-          "price": 6499000
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "sreality_1772712012",
       "status": "active",
       "type": "dum",
@@ -3893,34 +3957,6 @@
       "added": "2026-11-02",
       "updated": "2026-11-02",
       "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_4193932108",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 120 m², pozemek 989 m²",
-      "location": "Pržno",
-      "location_id": "przno",
-      "coordinates": [
-        49.6134765834366,
-        18.3616103925137
-      ],
-      "area_m2": 989,
-      "price": 5121000,
-      "price_per_m2": 5178,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/przno/4193932108",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 5121000
-        }
-      ],
       "removed_date": null
     },
     {
@@ -4501,6 +4537,62 @@
       "removed_date": null
     },
     {
+      "id": "idnes_6b0c1463e7926534920538c2",
+      "status": "active",
+      "type": "dum",
+      "title": "prodej domu 138 m² s pozemkem 901 m²",
+      "location": "Raškovice",
+      "location_id": "raskovice",
+      "coordinates": [
+        49.61,
+        18.47
+      ],
+      "area_m2": 901,
+      "price": 4390000,
+      "price_per_m2": 4872,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.idnes.cz/detail/prodej/dum/raskovice/6b0c1463e7926534920538c2/",
+      "portal": "idnes",
+      "added": "2026-12-01",
+      "updated": "2026-12-01",
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 4390000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "bazos_226702320",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Stavební pozemek 2 006 m² v Pazderné – klidné bydlen, 136001",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 2006,
+      "price": 2600000,
+      "price_per_m2": 1296,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.bazos.cz/inzerat/226702320/stavebni-pozemek-2-006-m-v-pazderne-klidne-bydlen-136001.php",
+      "portal": "bazos",
+      "added": "2026-12-01",
+      "updated": "2026-12-01",
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 2600000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "bazos_226936140",
       "status": "active",
       "type": "pozemek",
@@ -4613,34 +4705,6 @@
       "removed_date": null
     },
     {
-      "id": "bazos_226706539",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej pozemku k bydlení, 1483 m², Dolní Tošanovice",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": 1483,
-      "price": 2999000,
-      "price_per_m2": 2022,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.bazos.cz/inzerat/226706539/prodej-pozemku-k-bydleni-1483-m-dolni-tosanovice.php",
-      "portal": "bazos",
-      "added": "2026-11-20",
-      "updated": "2026-11-20",
-      "price_history": [
-        {
-          "date": "2026-11-20",
-          "price": 2999000
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "bazos_226706544",
       "status": "active",
       "type": "pozemek",
@@ -4664,6 +4728,34 @@
         {
           "date": "2026-11-20",
           "price": 2599000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "bazos_226706539",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej pozemku k bydlení, 1483 m², Dolní Tošanovice",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 1483,
+      "price": 2999000,
+      "price_per_m2": 2022,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.bazos.cz/inzerat/226706539/prodej-pozemku-k-bydleni-1483-m-dolni-tosanovice.php",
+      "portal": "bazos",
+      "added": "2026-11-20",
+      "updated": "2026-11-20",
+      "price_history": [
+        {
+          "date": "2026-11-20",
+          "price": 2999000
         }
       ],
       "removed_date": null
@@ -5000,34 +5092,6 @@
         {
           "date": "2026-11-02",
           "price": 1400
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "bazos_225611913",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Investiční pozemky v Komorní Lhotce  ideální pro budoucí zho",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": null,
-      "price": 420,
-      "price_per_m2": null,
-      "price_unknown": false,
-      "area_unknown": true,
-      "url": "https://reality.bazos.cz/inzerat/225611913/investicni-pozemky-v-komorni-lhotce-idealni-pro-budouci-zho.php",
-      "portal": "bazos",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 420
         }
       ],
       "removed_date": null
@@ -5401,6 +5465,34 @@
       "removed_date": null
     },
     {
+      "id": "bazos_226381059",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 5+1 se stodolou a pozemkem 1108  m², K",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 1108,
+      "price": 4200000,
+      "price_per_m2": 3791,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.bazos.cz/inzerat/226381059/prodej-rodinneho-domu-51-se-stodolou-a-pozemkem-1108-m-k.php",
+      "portal": "bazos",
+      "added": "2026-11-13",
+      "updated": "2026-11-13",
+      "price_history": [
+        {
+          "date": "2026-11-13",
+          "price": 4200000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "bazos_225101794",
       "status": "active",
       "type": "dum",
@@ -5541,34 +5633,6 @@
       "removed_date": null
     },
     {
-      "id": "bazos_226381059",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 5+1 se stodolou a pozemkem 1108  m², K",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": 1108,
-      "price": 4200000,
-      "price_per_m2": 3791,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.bazos.cz/inzerat/226381059/prodej-rodinneho-domu-51-se-stodolou-a-pozemkem-1108-m-k.php",
-      "portal": "bazos",
-      "added": "2026-11-13",
-      "updated": "2026-11-13",
-      "price_history": [
-        {
-          "date": "2026-11-13",
-          "price": 4200000
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "bazos_226319086",
       "status": "active",
       "type": "dum",
@@ -5680,34 +5744,6 @@
         {
           "date": "2026-11-11",
           "price": 9800000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "bazos_225468099",
-      "status": "active",
-      "type": "dum",
-      "title": "Rodinný dům k rekonstrukci 75 m², pozemek 935 m² – TOP lokal",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": 935,
-      "price": 2990000,
-      "price_per_m2": 3198,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.bazos.cz/inzerat/225468099/rodinny-dum-k-rekonstrukci-75-m-pozemek-935-m-top-lokal.php",
-      "portal": "bazos",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 2990000
         }
       ],
       "removed_date": null
@@ -6124,29 +6160,6 @@
       "removed_date": null
     },
     {
-      "id": "eurobydleni_10039554",
-      "status": "active",
-      "type": "dum",
-      "title": "3+1 os. vl., zahrádka, cihlový dům",
-      "location": "Sedliště",
-      "location_id": "sedliste",
-      "coordinates": [
-        49.7097,
-        18.37
-      ],
-      "area_m2": null,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": true,
-      "url": "https://www.eurobydleni.cz/31-os-vl-zahradka-cihlovy-dum/detail/10039554/",
-      "portal": "eurobydleni",
-      "added": "2026-04-04",
-      "updated": "2026-04-04",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
       "id": "eurobydleni_10229124",
       "status": "active",
       "type": "pozemek",
@@ -6327,6 +6340,29 @@
       "removed_date": null
     },
     {
+      "id": "eurobydleni_10039554",
+      "status": "active",
+      "type": "dum",
+      "title": "3+1 os. vl., zahrádka, cihlový dům",
+      "location": "Sedliště",
+      "location_id": "sedliste",
+      "coordinates": [
+        49.7097,
+        18.37
+      ],
+      "area_m2": null,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": true,
+      "url": "https://www.eurobydleni.cz/31-os-vl-zahradka-cihlovy-dum/detail/10039554/",
+      "portal": "eurobydleni",
+      "added": "2026-04-04",
+      "updated": "2026-04-04",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
       "id": "sousede_3731871",
       "status": "active",
       "type": "pozemek",
@@ -6355,34 +6391,6 @@
       "removed_date": null
     },
     {
-      "id": "sousede_3760296",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavební parcely 990 m² Frýdek-Místek",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": 990,
-      "price": 3950100,
-      "price_per_m2": 3990,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-990-m2-3760296.html",
-      "portal": "sousede",
-      "added": "2026-05-05",
-      "updated": "2026-05-05",
-      "price_history": [
-        {
-          "date": "2026-05-05",
-          "price": 3950100
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "sousede_3885793",
       "status": "active",
       "type": "pozemek",
@@ -6406,6 +6414,34 @@
         {
           "date": "2026-09-08",
           "price": 3808310
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sousede_3760296",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavební parcely 990 m² Frýdek-Místek",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 990,
+      "price": 3950100,
+      "price_per_m2": 3990,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-990-m2-3760296.html",
+      "portal": "sousede",
+      "added": "2026-05-05",
+      "updated": "2026-05-05",
+      "price_history": [
+        {
+          "date": "2026-05-05",
+          "price": 3950100
         }
       ],
       "removed_date": null
@@ -20369,29 +20405,6 @@
       "removed_date": "2026-09-21"
     },
     {
-      "id": "realingo_24519584",
-      "status": "removed",
-      "type": "dum",
-      "title": "Rodinny dum, Pržno",
-      "location": "Pržno",
-      "location_id": "przno",
-      "coordinates": [
-        49.615192864193,
-        18.36492661124
-      ],
-      "area_m2": 989,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-przno/24519584",
-      "portal": "realingo",
-      "added": "2026-04-23",
-      "updated": "2026-04-23",
-      "price_history": [],
-      "removed_date": "2026-09-21"
-    },
-    {
       "id": "bazos_222508122",
       "status": "removed",
       "type": "dum",
@@ -26477,62 +26490,6 @@
       "removed_date": "2026-11-30"
     },
     {
-      "id": "sreality_1244364876",
-      "status": "removed",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1875 m²",
-      "location": "Janovice",
-      "location_id": "janovice",
-      "coordinates": [
-        49.62335,
-        18.390603
-      ],
-      "area_m2": 1875,
-      "price": 3990000,
-      "price_per_m2": 2128,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/janovice/1244364876",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3990000
-        }
-      ],
-      "removed_date": "2026-12-01"
-    },
-    {
-      "id": "sreality_2771972172",
-      "status": "removed",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1178 m²",
-      "location": "Žabeň",
-      "location_id": "zaben",
-      "coordinates": [
-        49.70837,
-        18.30054
-      ],
-      "area_m2": 1178,
-      "price": 3800000,
-      "price_per_m2": 3226,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/zaben/2771972172",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3800000
-        }
-      ],
-      "removed_date": "2026-12-01"
-    },
-    {
       "id": "sreality_1785073740",
       "status": "removed",
       "type": "pozemek",
@@ -26556,94 +26513,6 @@
         {
           "date": "2026-11-05",
           "price": 5200000
-        }
-      ],
-      "removed_date": "2026-12-01"
-    },
-    {
-      "id": "sreality_1630916684",
-      "status": "removed",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1700 m²",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6853688105877,
-        18.3483797447825
-      ],
-      "area_m2": 1700,
-      "price": 3000000,
-      "price_per_m2": 1765,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1630916684",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3000000
-        }
-      ],
-      "removed_date": "2026-12-01"
-    },
-    {
-      "id": "sreality_2773860428",
-      "status": "removed",
-      "type": "dum",
-      "title": "Prodej rodinného domu 91 m², pozemek 1920 m²",
-      "location": "FM-Skalice",
-      "location_id": "fm_skalice",
-      "coordinates": [
-        49.649783,
-        18.412758
-      ],
-      "area_m2": 1920,
-      "price": 9690000,
-      "price_per_m2": 5047,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/2773860428",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 9690000
-        }
-      ],
-      "removed_date": "2026-12-01"
-    },
-    {
-      "id": "sreality_4291555404",
-      "status": "removed",
-      "type": "dum",
-      "title": "Prodej rodinného domu 300 m², pozemek 1000 m²",
-      "location": "Janovice",
-      "location_id": "janovice",
-      "coordinates": [
-        49.596102,
-        18.408246
-      ],
-      "area_m2": 1000,
-      "price": 6800000,
-      "price_per_m2": 6800,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/janovice/4291555404",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-19",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 7200000
-        },
-        {
-          "date": "2026-11-19",
-          "price": 6800000
         }
       ],
       "removed_date": "2026-12-01"
@@ -26783,6 +26652,202 @@
         {
           "date": "2026-10-01",
           "price": 4282600
+        }
+      ],
+      "removed_date": "2026-12-01"
+    },
+    {
+      "id": "idnes_6a2c130c9d12854bf00733e5",
+      "status": "removed",
+      "type": "dum",
+      "title": "prodej domu 300 m² s pozemkem 1 000 m²",
+      "location": "Janovice",
+      "location_id": "janovice",
+      "coordinates": [
+        49.61,
+        18.39
+      ],
+      "area_m2": 1000,
+      "price": 6800000,
+      "price_per_m2": 6800,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.idnes.cz/detail/prodej/dum/janovice/6a2c130c9d12854bf00733e5/",
+      "portal": "idnes",
+      "added": "2026-12-01",
+      "updated": "2026-12-01",
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 6800000
+        }
+      ],
+      "removed_date": "2026-12-01"
+    },
+    {
+      "id": "idnes_6a919a866ce801492a0a2cd3",
+      "status": "removed",
+      "type": "dum",
+      "title": "prodej domu 91 m² s pozemkem 1 920 m²",
+      "location": "FM-Skalice",
+      "location_id": "fm_skalice",
+      "coordinates": [
+        49.7,
+        18.38
+      ],
+      "area_m2": 1920,
+      "price": 9690000,
+      "price_per_m2": 5047,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.idnes.cz/detail/prodej/dum/frydek-mistek/6a919a866ce801492a0a2cd3/",
+      "portal": "idnes",
+      "added": "2026-12-01",
+      "updated": "2026-12-01",
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 9690000
+        }
+      ],
+      "removed_date": "2026-12-01"
+    },
+    {
+      "id": "bazos_225390251",
+      "status": "removed",
+      "type": "pozemek",
+      "title": "Prodej, stavební pozemek 1178 m2, Žabeň",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 1178,
+      "price": 3800000,
+      "price_per_m2": 3226,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.bazos.cz/inzerat/225390251/prodej-stavebni-pozemek-1178-m2-zaben.php",
+      "portal": "bazos",
+      "added": "2026-12-01",
+      "updated": "2026-12-01",
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 3800000
+        }
+      ],
+      "removed_date": "2026-12-01"
+    },
+    {
+      "id": "bazos_225089408",
+      "status": "removed",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1 700m2, Frýdek-Místek – Nové Dvor",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 1700,
+      "price": 3000000,
+      "price_per_m2": 1765,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.bazos.cz/inzerat/225089408/prodej-stavebniho-pozemku-1-700m2-frydek-mistek-nove-dvor.php",
+      "portal": "bazos",
+      "added": "2026-12-01",
+      "updated": "2026-12-01",
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 3000000
+        }
+      ],
+      "removed_date": "2026-12-01"
+    },
+    {
+      "id": "sreality_4193932108",
+      "status": "removed",
+      "type": "dum",
+      "title": "Prodej rodinného domu 120 m², pozemek 989 m²",
+      "location": "Pržno",
+      "location_id": "przno",
+      "coordinates": [
+        49.6134765834366,
+        18.3616103925137
+      ],
+      "area_m2": 989,
+      "price": 5121000,
+      "price_per_m2": 5178,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/przno/4193932108",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 5121000
+        }
+      ],
+      "removed_date": "2026-12-01"
+    },
+    {
+      "id": "bazos_225611913",
+      "status": "removed",
+      "type": "pozemek",
+      "title": "Investiční pozemky v Komorní Lhotce  ideální pro budoucí zho",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": null,
+      "price": 420,
+      "price_per_m2": null,
+      "price_unknown": false,
+      "area_unknown": true,
+      "url": "https://reality.bazos.cz/inzerat/225611913/investicni-pozemky-v-komorni-lhotce-idealni-pro-budouci-zho.php",
+      "portal": "bazos",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 420
+        }
+      ],
+      "removed_date": "2026-12-01"
+    },
+    {
+      "id": "bazos_225468099",
+      "status": "removed",
+      "type": "dum",
+      "title": "Rodinný dům k rekonstrukci 75 m², pozemek 935 m² – TOP lokal",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 935,
+      "price": 2990000,
+      "price_per_m2": 3198,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.bazos.cz/inzerat/225468099/rodinny-dum-k-rekonstrukci-75-m-pozemek-935-m-top-lokal.php",
+      "portal": "bazos",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 2990000
         }
       ],
       "removed_date": "2026-12-01"

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T06:49:33.416629+00:00",
+  "generated": "2026-12-01T23:38:07.242666+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -123,59 +123,118 @@
       }
     },
     {
-      "id": "sreality_4193932108",
-      "title": "Prodej rodinného domu 120 m², pozemek 989 m²",
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/przno/4193932108",
-      "portal": "sreality",
+      "id": "realingo_24519584",
+      "title": "Rodinny dum, Pržno",
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-przno/24519584",
+      "portal": "realingo",
       "price": 5121000,
       "location": "Pržno",
       "location_id": "przno",
-      "added": "2026-11-02",
+      "added": "2026-04-23",
       "price_history": [
         {
-          "date": "2026-11-02",
+          "date": "2026-12-01",
           "price": 5121000
         }
       ],
       "area_m2": 989,
       "coordinates": [
-        49.6134765834366,
-        18.3616103925137
+        49.615180272769,
+        18.364931062637
       ],
-      "score": 99,
+      "score": 94,
       "reasons": [
         "cena 5,12 mil. ✓",
         "užitná 120 m² ✓",
         "pozemek 989 m² ~",
-        "5 pokojů ✓",
         "obec ✓"
+      ],
+      "match": true,
+      "new": true,
+      "details": {
+        "url": "https://www.realingo.cz/prodej/dum-rodinny-przno/24519584",
+        "fetched": "2026-12-01",
+        "ok": true,
+        "title": "Rodinný dům, 120 m² , Pržno",
+        "price": null,
+        "location": null,
+        "usable_area": 120,
+        "plot_area": 989,
+        "built_area": 139,
+        "rooms": null,
+        "disposition": null,
+        "year_built": null,
+        "condition": "před rekonstrukcí",
+        "construction": null,
+        "heating": null,
+        "sewer": null,
+        "gas": null,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": null
+      }
+    },
+    {
+      "id": "sreality_3701604428",
+      "title": "Prodej rodinného domu 106 m², pozemek 1024 m²",
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/3701604428",
+      "portal": "sreality",
+      "price": 4990000,
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "added": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 5200000
+        },
+        {
+          "date": "2026-12-01",
+          "price": 4990000
+        }
+      ],
+      "area_m2": 1024,
+      "coordinates": [
+        49.6941587601478,
+        18.3510486413915
+      ],
+      "score": 90,
+      "reasons": [
+        "cena 4,99 mil. ~",
+        "užitná 106 m² ✓",
+        "pozemek 1 024 m² ✓",
+        "5 pokojů ✓",
+        "město ~"
       ],
       "match": true,
       "new": false,
       "details": {
-        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/przno/4193932108",
+        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/3701604428",
         "fetched": "2026-11-02",
         "ok": true,
-        "title": "Prodej rodinného domu 120 m², pozemek 989 m²",
-        "price": 5121000,
-        "location": "Pržno",
-        "usable_area": 120,
-        "plot_area": 989,
-        "built_area": 139,
+        "title": "Prodej rodinného domu 106 m², pozemek 1024 m²",
+        "price": 5200000,
+        "location": "Frýdek-Místek - Frýdek",
+        "usable_area": 106,
+        "plot_area": 1024,
+        "built_area": 82,
         "rooms": 5,
         "disposition": null,
         "year_built": null,
-        "condition": "před rekonstrukcí",
+        "condition": "dobrý",
         "construction": "cihlová",
-        "heating": "ústřední plynové",
-        "sewer": null,
+        "heating": "plynový kondenzační kotel",
+        "sewer": "veřejná kanalizace",
         "gas": true,
-        "penb": null,
+        "penb": "G",
         "agency": null,
-        "ref_number": "25120",
-        "listed_since": "2026-03-03",
+        "ref_number": "0193",
+        "listed_since": "2026-10-30",
         "old_price": null,
-        "description": "Hledáte rodinný dům a nebo rekreační nemovitost nedaleko Beskyd?\r\nHledáte místo, kde si vytvoříte domov přesně podle svých představ? \r\nTak právě pro Vás mám menší rodinný dům, v klidné části obce obklopené přírodou a atmosférou podhůří Beskyd.\r\nNemovitost je v původním stavu a určena k rekonstrukci a právě to dává novému majiteli jedinečnou možnost přetvořit dům k obrazu svému - ať už pro pohodlné rodinné bydlení, nebo jako útulné místo k rekreaci a odpočinku mimo ruch města.\r\n\r\nCo vám tato nemovitost přinese?\r\n- klid a soukromí\r\n- blízkost hor a přírody\r\n- prostor pro vlastní realizaci\r\n- možnost celoročního bydlení i víkendové rekreace\r\n- příjemnou dostupnost do okolních měst\r\n\r\nTato nemovitost je ideální pro ty, kteří hledají kombinaci venkovského klidu a aktivního životního stylu v blízkosti hor. \r\nPro více informací nebo sjednání prohlídky mne neváhejte kontaktovat, ráda vám dům osobně představím. "
+        "description": "Nabízím k prodeji rodinný dům o dispozici 5+1, který leží na pozemku o celkové výměře 1 024 m² v klidné lokalitě na ulici Nad Rybníkem ve Frýdku-Místku. K domu přímo přiléhá garáž (21 m²) a na pozemku se nachází také vedlejší hospodářská budova (44 m²). Samotná zastavěná plocha domu činí 82 m², přičemž zahrada po odečtení zastavěných ploch nabízí výměru 877 m². Dům je navíc ze 2/3 podsklepený.\r\n\r\nNemovitost je v původním, avšak udržovaném stavu a představuje tak perfektní příležitost k rekonstrukci přesně podle vašich představ. Obrovskou výhodou je kompletní napojení na všechny inženýrské sítě: veřejný vodovod, plyn i kanalizaci. Příjezd k domu je bezproblémově zajištěn po udržované městské komunikaci.\r\n\r\nLokalita:\r\nLokalita je ideální pro rodinné bydlení, kdy máte vše důležité na dosah bez nutnosti všude jezdit autem. Do 10 minut pěšky dojdete k potravinám Hruška, do mateřské i základní školy, na autobusovou zastávku (Frýdek, rozc. u školy), ale také k dětským hřištím, na stadion Stovky či do areálu nemocnice. To vše zaručuje maximální komfort a kompletní občanskou vybavenost pro každodenní život.\r\n\r\nMimořádná příležitost pro financování (Dotovaný úvěr s 0% úrokem)\r\nVzhledem k energetické třídě G se jedná o ideální objekt pro využití dotačního programu Nová zelená úsporám. Od roku 2026 program funguje na principu státně podporovaného úvěru s 0% úrokovou sazbou, který vám umožní profinancovat kompletní zateplení, výměnu oken i další úpravy.\r\nRád vám kompletně pomůžu s vyřízením této žádosti i s celým procesem financování.\r\n\r\nO vytápění a ohřev vody se stará moderní plynový kondenzační kotel s pravidelnými revizemi. Díky tomu si dům drží  příznivé provozní náklady. Celkové měsíční náklady (plyn, elektřina, voda) se pro celou domácnost pohybují okolo 6 500 Kč.\r\n\r\nZahrada poskytuje dostatek klidu a prostoru pro relaxaci či pěstování. Vedlejší hospodářská budova v kombinaci s garáží nabízí nadstandardní úložné prostory, které skvěle poslouží jako kutilská dílna, místo pro uložení sezónních věcí, zahradní techniky nebo i jako zázemí pro podnikání.\r\n\r\nPro více informací nebo domluvení prohlídky mě neváhejte kontaktovat."
       }
     },
     {
@@ -232,62 +291,6 @@
         "listed_since": "2026-11-20",
         "old_price": null,
         "description": "Nabízíme k prodeji dřevěnici o dispozici 2+1 s pozemkem o celkové výměře 1 852 m² v obci Palkovice. Nemovitost nabízí zajímavou možnost využití stávajícího domu, ale především potenciál pro výstavbu nového rodinného domu. Pozemek je dle platného územního plánu určen k výstavbě rodinného domu a nachází se na něm stavební místo.\r\n\r\nStávající dřevěnice může novému majiteli posloužit pro rekreační pobyty nebo k jinému využití dle vlastních potřeb. Dům má dispozici 2+1, vstup přes verandu a předsíň, kuchyni s původní pecí, obývací pokoj a ložnici. Součástí je také toaleta a prostor určený k vybudování koupelny. Dřevěnice je v původním stavu s částečně provedenými úpravami a počítá s rekonstrukcí dle představ nového majitele.\r\n\r\nPozemek o výměře 1 852 m² nabízí dostatek prostoru pro realizaci vlastního bydlení, zahradu i další zázemí. Možnost napojení na obecní vodovod, kanalizaci a elektřinu. Přístup na pozemek je zajištěn z obecní komunikace.\r\n\r\nPalkovice jsou příjemnou lokalitou pro bydlení v podhůří Beskyd, s dobrou dostupností Frýdku-Místku a okolních obcí.\r\n\r\nNabídka je vhodná pro zájemce, kteří hledají místo pro stavbu vlastního rodinného domu, ocení větší pozemek a možnost využití stávající dřevěnice."
-      }
-    },
-    {
-      "id": "sreality_3701604428",
-      "title": "Prodej rodinného domu 106 m², pozemek 1024 m²",
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/3701604428",
-      "portal": "sreality",
-      "price": 5200000,
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "added": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 5200000
-        }
-      ],
-      "area_m2": 1024,
-      "coordinates": [
-        49.6941587601478,
-        18.3510486413915
-      ],
-      "score": 90,
-      "reasons": [
-        "cena 5,20 mil. ✓",
-        "užitná 106 m² ✓",
-        "pozemek 1 024 m² ✓",
-        "5 pokojů ✓",
-        "město ~"
-      ],
-      "match": true,
-      "new": false,
-      "details": {
-        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/3701604428",
-        "fetched": "2026-11-02",
-        "ok": true,
-        "title": "Prodej rodinného domu 106 m², pozemek 1024 m²",
-        "price": 5200000,
-        "location": "Frýdek-Místek - Frýdek",
-        "usable_area": 106,
-        "plot_area": 1024,
-        "built_area": 82,
-        "rooms": 5,
-        "disposition": null,
-        "year_built": null,
-        "condition": "dobrý",
-        "construction": "cihlová",
-        "heating": "plynový kondenzační kotel",
-        "sewer": "veřejná kanalizace",
-        "gas": true,
-        "penb": "G",
-        "agency": null,
-        "ref_number": "0193",
-        "listed_since": "2026-10-30",
-        "old_price": null,
-        "description": "Nabízím k prodeji rodinný dům o dispozici 5+1, který leží na pozemku o celkové výměře 1 024 m² v klidné lokalitě na ulici Nad Rybníkem ve Frýdku-Místku. K domu přímo přiléhá garáž (21 m²) a na pozemku se nachází také vedlejší hospodářská budova (44 m²). Samotná zastavěná plocha domu činí 82 m², přičemž zahrada po odečtení zastavěných ploch nabízí výměru 877 m². Dům je navíc ze 2/3 podsklepený.\r\n\r\nNemovitost je v původním, avšak udržovaném stavu a představuje tak perfektní příležitost k rekonstrukci přesně podle vašich představ. Obrovskou výhodou je kompletní napojení na všechny inženýrské sítě: veřejný vodovod, plyn i kanalizaci. Příjezd k domu je bezproblémově zajištěn po udržované městské komunikaci.\r\n\r\nLokalita:\r\nLokalita je ideální pro rodinné bydlení, kdy máte vše důležité na dosah bez nutnosti všude jezdit autem. Do 10 minut pěšky dojdete k potravinám Hruška, do mateřské i základní školy, na autobusovou zastávku (Frýdek, rozc. u školy), ale také k dětským hřištím, na stadion Stovky či do areálu nemocnice. To vše zaručuje maximální komfort a kompletní občanskou vybavenost pro každodenní život.\r\n\r\nMimořádná příležitost pro financování (Dotovaný úvěr s 0% úrokem)\r\nVzhledem k energetické třídě G se jedná o ideální objekt pro využití dotačního programu Nová zelená úsporám. Od roku 2026 program funguje na principu státně podporovaného úvěru s 0% úrokovou sazbou, který vám umožní profinancovat kompletní zateplení, výměnu oken i další úpravy.\r\nRád vám kompletně pomůžu s vyřízením této žádosti i s celým procesem financování.\r\n\r\nO vytápění a ohřev vody se stará moderní plynový kondenzační kotel s pravidelnými revizemi. Díky tomu si dům drží  příznivé provozní náklady. Celkové měsíční náklady (plyn, elektřina, voda) se pro celou domácnost pohybují okolo 6 500 Kč.\r\n\r\nZahrada poskytuje dostatek klidu a prostoru pro relaxaci či pěstování. Vedlejší hospodářská budova v kombinaci s garáží nabízí nadstandardní úložné prostory, které skvěle poslouží jako kutilská dílna, místo pro uložení sezónních věcí, zahradní techniky nebo i jako zázemí pro podnikání.\r\n\r\nPro více informací nebo domluvení prohlídky mě neváhejte kontaktovat."
       }
     },
     {
@@ -1173,6 +1176,66 @@
       }
     },
     {
+      "id": "sreality_4291555404",
+      "title": "Prodej rodinného domu 300 m², pozemek 1000 m²",
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/janovice/4291555404",
+      "portal": "sreality",
+      "price": 6800000,
+      "location": "Janovice",
+      "location_id": "janovice",
+      "added": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 7200000
+        },
+        {
+          "date": "2026-11-19",
+          "price": 6800000
+        }
+      ],
+      "area_m2": 1000,
+      "coordinates": [
+        49.596102,
+        18.408246
+      ],
+      "score": 60,
+      "reasons": [
+        "cena 6,80 mil. ~",
+        "užitná 300 m² ✗",
+        "pozemek 1 000 m² ✓",
+        "4 pokoje ✓",
+        "obec ✓"
+      ],
+      "match": true,
+      "new": true,
+      "details": {
+        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/janovice/4291555404",
+        "fetched": "2026-11-19",
+        "ok": true,
+        "title": "Prodej rodinného domu 300 m², pozemek 1000 m²",
+        "price": 6800000,
+        "location": "Janovice",
+        "usable_area": 300,
+        "plot_area": 1000,
+        "built_area": 464,
+        "rooms": 4,
+        "disposition": null,
+        "year_built": 1945,
+        "condition": "velmi dobrý",
+        "construction": "smíšená",
+        "heating": "přímotop, krbová kamna",
+        "sewer": "septik, jímka",
+        "gas": false,
+        "penb": "G",
+        "agency": null,
+        "ref_number": "2197",
+        "listed_since": "2026-06-12",
+        "old_price": 7200000,
+        "description": "Rodinný dům Janovice – Bystré. Pravý venkov a pohoda.\r\n\r\nJednopodlažní zděný dům stojí od roku 1945, ale v letech 2019–2020 si prošel pořádnou proměnou. Nová střecha (nový krov a plechová střešní krytina), plastová okna s dvojskly, zateplená půda (30 cm minerální vaty), fasáda zateplená polystyrénem, kromě jednoho pokoje jsou ve zbytku domu vylité betonové podlahy, betonový věnec, měděná elektroinstalace – prostě pořádný základ. Obvodové stěny mají 40 cm, takže léto i zimu necháte venku. A ta kombinace hnědé fasády s červenou střechou, hezky ladí.\r\n\r\nTeplo zajišťují elektrické nástěnné panely a v obýváku máme kamna na dřevo, které ne jen že skvěle vytopí většinu prostoru, ale hlavně dotvoří tu pravou atmosféru domova. Zahrada to je radost pohledět. Prostor pro bazén, skalky, skleník pro pěstitele-nadšence a kolem dokola vzrostlé túje a les hned za plotem. Totální soukromí. Sednete si na terasu s kávou, koukáte do zeleně a najednou pochopíte, proč tady majitelé žili přes 20 let. Klid trvá do chvíle, než vaše děti vyrazí do bazénu – ale to je přece ten nejlepší ,,hluk'' na světě.\r\n\r\nZázemí, které ocení i ten nejnáročnější kutil nebo podnikatel. Dvě garáže, dílna, uzavřený vnitroblok s bránou na dálkové ovládání. Kdo chce bydlet a zároveň podnikat – tady se to přímo nabízí. A kdo jen chce mít místo na auto, motorku, kolo, zahradní traktor a ještě zásoby na zimu – tady to taky vyjde.\r\n\r\nDům je částečně podsklepený, má vlastní studnu s kvalitní vodou (a možnost napojení na veřejný vodovod), odpady svedené do septiku a půda je připravená pro případnou vestavbu.\r\n\r\nNová školka pár metrů od domu, obchod 300 m, zastávka autobusu 200 m, restaurace U Toflů pro ty správné příležitosti. Základka v Janovicích nebo ve Frýdlantě.\r\n\r\nA pro koho je tento dům? Pro toho, kdo chce opravdový venkov jako způsob života. Kdo ocení velké zázemí, Beskydy za plotem a klid, který se dnes hledá těžko.\r\nMajitelé se o dům starali s láskou přes dvě dekády. Teď přišel čas, aby dělal radost někomu dalšímu."
+      }
+    },
+    {
       "id": "realingo_24812381",
       "title": "Rodinny dum, Dobrá",
       "url": "https://www.realingo.cz/prodej/dum-rodinny-dobra/24812381",
@@ -1304,61 +1367,6 @@
         "listed_since": "2026-10-11",
         "old_price": null,
         "description": "Dům na kraji Frýdlantu, kde začínají Beskydy – velká zahrada, les a výhled na Lysou horu\r\n\t‌\r\nJsou místa, kde vás nejdřív zaujme dům. A pak jsou místa, kde se nejdřív zastavíte a rozhlédnete.\r\nPrávě takové místo nabízíme na samotném okraji Frýdlantu nad Ostravicí, v ulici Paseky, jen pár kroků od lesa. Otevírá se odsud krásný výhled směrem k Beskydům a jejich dominantě – Lysé hoře. Kolem je zeleň, klid a rozvolněná zástavba několika domů a rekreačních objektů. Přitom nejste někde daleko od civilizace – Frýdlant nad Ostravicí s kompletní občanskou vybaveností máte stále pohodlně na dosah.\r\n\t‌\r\nRodinný dům nabízí přibližně 120 m² obytné plochy a je určený k rekonstrukci. Není to tedy nemovitost pro někoho, kdo hledá hotový dům, kam se druhý den nastěhuje. Je to naopak příležitost pro člověka, který hledá dobré místo, velký kus zahrady a dům, který si může vytvořit podle sebe. K domu náleží rozlehlá zahrada a také samostatný lesní pozemek o výměře přes 400 m². Právě velikost pozemku o výměře 2 887 m², kontakt s přírodou a poloha na okraji zástavby dávají nemovitosti úplně jiný charakter než běžnému domu ve městě.\r\n\t‌\r\nDům je v původním technickém stavu. Elektroinstalace je původní, odpad je řešen jímkou a voda je čerpána z vlastní studny. V domě není centrální vytápění – jednotlivé místnosti jsou vytápěny lokálními kamny.\r\nPraktickou součástí domu je také sklep se dvěma prostornými místnostmi, který nabízí dostatek místa pro uskladnění potravin, dřeva, nářadí, kol nebo dalšího vybavení. Za domem jsou dvě dřevěné kůlny na nářadí.\r\n\t‌\r\nRáno otevřít dveře a dívat se směrem k Lysé hoře. Mít kolem sebe téměř tři tisíce metrů zahrady, kousek vlastního lesa a přírodu doslova za domem. A přitom mít Frýdlant, školy, obchody, služby i spojení směrem na Frýdek-Místek stále v rozumném dosahu.\r\nDům může po rekonstrukci nabídnout příjemné celoroční rodinné bydlení, ale stejně dobře může oslovit někoho, kdo hledá chalupu či druhý domov v Beskydech, místo pro odpočinek nebo nemovitost, které chce postupně vrátit život.\r\n\t‌\r\nPokud nehledáte dokonalý dům, ale místo s atmosférou, prostorem a potenciálem, tady stojí za to se přijet podívat osobně.\r\n\t‌\r\nPozn: energetický štítek je G. Uvedená kupní cena je včetně zprostředkovatelského poplatku.\r\n"
-      }
-    },
-    {
-      "id": "idnes_6a2c130c9d12854bf00733e5",
-      "title": "prodej domu 300 m² s pozemkem 1 000 m²",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/janovice/6a2c130c9d12854bf00733e5/",
-      "portal": "idnes",
-      "price": 6800000,
-      "location": "Janovice",
-      "location_id": "janovice",
-      "added": "2026-12-01",
-      "price_history": [
-        {
-          "date": "2026-12-01",
-          "price": 6800000
-        }
-      ],
-      "area_m2": 1000,
-      "coordinates": [
-        49.61,
-        18.39
-      ],
-      "score": 55,
-      "reasons": [
-        "cena 6,80 mil. ~",
-        "užitná 300 m² ✗",
-        "pozemek 1 000 m² ✓",
-        "obec ✓"
-      ],
-      "match": false,
-      "new": false,
-      "details": {
-        "url": "https://reality.idnes.cz/detail/prodej/dum/janovice/6a2c130c9d12854bf00733e5/",
-        "fetched": "2026-12-01",
-        "ok": true,
-        "title": "Prodej domu 300 m² s pozemkem 1 000 m²",
-        "price": 6800000,
-        "location": "Janovice, okres Frýdek-Místek",
-        "usable_area": 300,
-        "plot_area": 1000,
-        "built_area": 464,
-        "rooms": null,
-        "disposition": null,
-        "year_built": 1945,
-        "condition": "dobrý stav",
-        "construction": "smíšená",
-        "heating": null,
-        "sewer": "septik / jímka",
-        "gas": null,
-        "penb": "G",
-        "agency": "STELAR reality",
-        "ref_number": "IDNES-2197",
-        "listed_since": null,
-        "old_price": null,
-        "description": "Prodej, rodinný dům, Janovice Rodinný dům Janovice – Bystré. Pravý venkov a pohoda. Jednopodlažní zděný dům stojí od roku 1945, ale v letech 2019–2020 si prošel pořádnou proměnou. Nová střecha (nový krov a plechová střešní krytina), plastová okna s dvojskly, zateplená půda (30 cm minerální vaty), fasáda zateplená polystyrénem, kromě jednoho pokoje jsou ve zbytku domu vylité betonové podlahy, betonový věnec, měděná elektroinstalace – prostě pořádný základ. Obvodové stěny mají 40 cm, takže léto i zimu necháte venku. A ta kombinace hnědé fasády s červenou střechou, hezky ladí. Teplo zajišťují elektrické nástěnné panely a v obýváku máme kamna na dřevo, které ne jen že skvěle vytopí většinu prostoru, ale hlavně dotvoří tu pravou atmosféru domova. Zahrada to je radost pohledět. Prostor pro bazén, skalky, skleník pro pěstitele-nadšence a kolem dokola vzrostlé túje a les hned za plotem. Totální soukromí. Sednete si na terasu s kávou, koukáte do zeleně a najednou pochopíte, proč tady majitelé žili přes 20 let. Klid trvá do chvíle, než vaše děti vyrazí do bazénu – ale to je přece ten nejlepší ,, hluk'' na světě. Zázemí, které ocení i ten nejnáročnější kutil nebo podnikatel. Dvě garáže, dílna, uzavřený vnitroblok s bránou na dálkové ovládání. Kdo chce bydlet a zároveň podnikat – tady se to přímo nabízí. A kdo jen chce mít místo na auto, motorku, kolo, zahradní traktor a ještě zásoby na zimu – tady to taky vyjde. Dům je částečně podsklepený, má vlastní studnu s kvalitní vodou (a možnost napojení na veřejný vodovod), odpady svedené do septiku a půda je připravená pro případnou vestavbu. Nová školka pár metrů od domu, obchod 300 m, zastávka autobusu 200 m, restaurace U Toflů pro ty správné příležitosti. Základka v Janovicích nebo ve Frýdlantě. A pro koho je tento dům? Pro toho, kdo chce opravdový venkov jako způsob života. Kdo ocení velké zázemí, Beskydy za plotem a klid, který se dnes hledá těžko. Majitelé se o dům starali s láskou přes dvě dekády. Teď přišel čas, aby dělal radost někomu dalšímu."
       }
     },
     {
@@ -1902,12 +1910,14 @@
     }
   ],
   "new_ids": [
+    "realingo_24519584",
     "sreality_700936268",
     "bazos_226592179",
     "sreality_3347513420",
     "sreality_546926668",
     "sreality_1806041164",
-    "sreality_4256657484"
+    "sreality_4256657484",
+    "sreality_4291555404"
   ],
   "notified_ids": [
     "bazos_223729497",
