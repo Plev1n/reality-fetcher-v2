@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T16:46:36.228101+00:00",
+  "generated": "2026-12-01T06:49:33.416629+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -1173,66 +1173,6 @@
       }
     },
     {
-      "id": "sreality_4291555404",
-      "title": "Prodej rodinného domu 300 m², pozemek 1000 m²",
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/janovice/4291555404",
-      "portal": "sreality",
-      "price": 6800000,
-      "location": "Janovice",
-      "location_id": "janovice",
-      "added": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 7200000
-        },
-        {
-          "date": "2026-11-19",
-          "price": 6800000
-        }
-      ],
-      "area_m2": 1000,
-      "coordinates": [
-        49.596102,
-        18.408246
-      ],
-      "score": 60,
-      "reasons": [
-        "cena 6,80 mil. ~",
-        "užitná 300 m² ✗",
-        "pozemek 1 000 m² ✓",
-        "4 pokoje ✓",
-        "obec ✓"
-      ],
-      "match": true,
-      "new": true,
-      "details": {
-        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/janovice/4291555404",
-        "fetched": "2026-11-19",
-        "ok": true,
-        "title": "Prodej rodinného domu 300 m², pozemek 1000 m²",
-        "price": 6800000,
-        "location": "Janovice",
-        "usable_area": 300,
-        "plot_area": 1000,
-        "built_area": 464,
-        "rooms": 4,
-        "disposition": null,
-        "year_built": 1945,
-        "condition": "velmi dobrý",
-        "construction": "smíšená",
-        "heating": "přímotop, krbová kamna",
-        "sewer": "septik, jímka",
-        "gas": false,
-        "penb": "G",
-        "agency": null,
-        "ref_number": "2197",
-        "listed_since": "2026-06-12",
-        "old_price": 7200000,
-        "description": "Rodinný dům Janovice – Bystré. Pravý venkov a pohoda.\r\n\r\nJednopodlažní zděný dům stojí od roku 1945, ale v letech 2019–2020 si prošel pořádnou proměnou. Nová střecha (nový krov a plechová střešní krytina), plastová okna s dvojskly, zateplená půda (30 cm minerální vaty), fasáda zateplená polystyrénem, kromě jednoho pokoje jsou ve zbytku domu vylité betonové podlahy, betonový věnec, měděná elektroinstalace – prostě pořádný základ. Obvodové stěny mají 40 cm, takže léto i zimu necháte venku. A ta kombinace hnědé fasády s červenou střechou, hezky ladí.\r\n\r\nTeplo zajišťují elektrické nástěnné panely a v obýváku máme kamna na dřevo, které ne jen že skvěle vytopí většinu prostoru, ale hlavně dotvoří tu pravou atmosféru domova. Zahrada to je radost pohledět. Prostor pro bazén, skalky, skleník pro pěstitele-nadšence a kolem dokola vzrostlé túje a les hned za plotem. Totální soukromí. Sednete si na terasu s kávou, koukáte do zeleně a najednou pochopíte, proč tady majitelé žili přes 20 let. Klid trvá do chvíle, než vaše děti vyrazí do bazénu – ale to je přece ten nejlepší ,,hluk'' na světě.\r\n\r\nZázemí, které ocení i ten nejnáročnější kutil nebo podnikatel. Dvě garáže, dílna, uzavřený vnitroblok s bránou na dálkové ovládání. Kdo chce bydlet a zároveň podnikat – tady se to přímo nabízí. A kdo jen chce mít místo na auto, motorku, kolo, zahradní traktor a ještě zásoby na zimu – tady to taky vyjde.\r\n\r\nDům je částečně podsklepený, má vlastní studnu s kvalitní vodou (a možnost napojení na veřejný vodovod), odpady svedené do septiku a půda je připravená pro případnou vestavbu.\r\n\r\nNová školka pár metrů od domu, obchod 300 m, zastávka autobusu 200 m, restaurace U Toflů pro ty správné příležitosti. Základka v Janovicích nebo ve Frýdlantě.\r\n\r\nA pro koho je tento dům? Pro toho, kdo chce opravdový venkov jako způsob života. Kdo ocení velké zázemí, Beskydy za plotem a klid, který se dnes hledá těžko.\r\nMajitelé se o dům starali s láskou přes dvě dekády. Teď přišel čas, aby dělal radost někomu dalšímu."
-      }
-    },
-    {
       "id": "realingo_24812381",
       "title": "Rodinny dum, Dobrá",
       "url": "https://www.realingo.cz/prodej/dum-rodinny-dobra/24812381",
@@ -1364,6 +1304,61 @@
         "listed_since": "2026-10-11",
         "old_price": null,
         "description": "Dům na kraji Frýdlantu, kde začínají Beskydy – velká zahrada, les a výhled na Lysou horu\r\n\t‌\r\nJsou místa, kde vás nejdřív zaujme dům. A pak jsou místa, kde se nejdřív zastavíte a rozhlédnete.\r\nPrávě takové místo nabízíme na samotném okraji Frýdlantu nad Ostravicí, v ulici Paseky, jen pár kroků od lesa. Otevírá se odsud krásný výhled směrem k Beskydům a jejich dominantě – Lysé hoře. Kolem je zeleň, klid a rozvolněná zástavba několika domů a rekreačních objektů. Přitom nejste někde daleko od civilizace – Frýdlant nad Ostravicí s kompletní občanskou vybaveností máte stále pohodlně na dosah.\r\n\t‌\r\nRodinný dům nabízí přibližně 120 m² obytné plochy a je určený k rekonstrukci. Není to tedy nemovitost pro někoho, kdo hledá hotový dům, kam se druhý den nastěhuje. Je to naopak příležitost pro člověka, který hledá dobré místo, velký kus zahrady a dům, který si může vytvořit podle sebe. K domu náleží rozlehlá zahrada a také samostatný lesní pozemek o výměře přes 400 m². Právě velikost pozemku o výměře 2 887 m², kontakt s přírodou a poloha na okraji zástavby dávají nemovitosti úplně jiný charakter než běžnému domu ve městě.\r\n\t‌\r\nDům je v původním technickém stavu. Elektroinstalace je původní, odpad je řešen jímkou a voda je čerpána z vlastní studny. V domě není centrální vytápění – jednotlivé místnosti jsou vytápěny lokálními kamny.\r\nPraktickou součástí domu je také sklep se dvěma prostornými místnostmi, který nabízí dostatek místa pro uskladnění potravin, dřeva, nářadí, kol nebo dalšího vybavení. Za domem jsou dvě dřevěné kůlny na nářadí.\r\n\t‌\r\nRáno otevřít dveře a dívat se směrem k Lysé hoře. Mít kolem sebe téměř tři tisíce metrů zahrady, kousek vlastního lesa a přírodu doslova za domem. A přitom mít Frýdlant, školy, obchody, služby i spojení směrem na Frýdek-Místek stále v rozumném dosahu.\r\nDům může po rekonstrukci nabídnout příjemné celoroční rodinné bydlení, ale stejně dobře může oslovit někoho, kdo hledá chalupu či druhý domov v Beskydech, místo pro odpočinek nebo nemovitost, které chce postupně vrátit život.\r\n\t‌\r\nPokud nehledáte dokonalý dům, ale místo s atmosférou, prostorem a potenciálem, tady stojí za to se přijet podívat osobně.\r\n\t‌\r\nPozn: energetický štítek je G. Uvedená kupní cena je včetně zprostředkovatelského poplatku.\r\n"
+      }
+    },
+    {
+      "id": "idnes_6a2c130c9d12854bf00733e5",
+      "title": "prodej domu 300 m² s pozemkem 1 000 m²",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/janovice/6a2c130c9d12854bf00733e5/",
+      "portal": "idnes",
+      "price": 6800000,
+      "location": "Janovice",
+      "location_id": "janovice",
+      "added": "2026-12-01",
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 6800000
+        }
+      ],
+      "area_m2": 1000,
+      "coordinates": [
+        49.61,
+        18.39
+      ],
+      "score": 55,
+      "reasons": [
+        "cena 6,80 mil. ~",
+        "užitná 300 m² ✗",
+        "pozemek 1 000 m² ✓",
+        "obec ✓"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://reality.idnes.cz/detail/prodej/dum/janovice/6a2c130c9d12854bf00733e5/",
+        "fetched": "2026-12-01",
+        "ok": true,
+        "title": "Prodej domu 300 m² s pozemkem 1 000 m²",
+        "price": 6800000,
+        "location": "Janovice, okres Frýdek-Místek",
+        "usable_area": 300,
+        "plot_area": 1000,
+        "built_area": 464,
+        "rooms": null,
+        "disposition": null,
+        "year_built": 1945,
+        "condition": "dobrý stav",
+        "construction": "smíšená",
+        "heating": null,
+        "sewer": "septik / jímka",
+        "gas": null,
+        "penb": "G",
+        "agency": "STELAR reality",
+        "ref_number": "IDNES-2197",
+        "listed_since": null,
+        "old_price": null,
+        "description": "Prodej, rodinný dům, Janovice Rodinný dům Janovice – Bystré. Pravý venkov a pohoda. Jednopodlažní zděný dům stojí od roku 1945, ale v letech 2019–2020 si prošel pořádnou proměnou. Nová střecha (nový krov a plechová střešní krytina), plastová okna s dvojskly, zateplená půda (30 cm minerální vaty), fasáda zateplená polystyrénem, kromě jednoho pokoje jsou ve zbytku domu vylité betonové podlahy, betonový věnec, měděná elektroinstalace – prostě pořádný základ. Obvodové stěny mají 40 cm, takže léto i zimu necháte venku. A ta kombinace hnědé fasády s červenou střechou, hezky ladí. Teplo zajišťují elektrické nástěnné panely a v obýváku máme kamna na dřevo, které ne jen že skvěle vytopí většinu prostoru, ale hlavně dotvoří tu pravou atmosféru domova. Zahrada to je radost pohledět. Prostor pro bazén, skalky, skleník pro pěstitele-nadšence a kolem dokola vzrostlé túje a les hned za plotem. Totální soukromí. Sednete si na terasu s kávou, koukáte do zeleně a najednou pochopíte, proč tady majitelé žili přes 20 let. Klid trvá do chvíle, než vaše děti vyrazí do bazénu – ale to je přece ten nejlepší ,, hluk'' na světě. Zázemí, které ocení i ten nejnáročnější kutil nebo podnikatel. Dvě garáže, dílna, uzavřený vnitroblok s bránou na dálkové ovládání. Kdo chce bydlet a zároveň podnikat – tady se to přímo nabízí. A kdo jen chce mít místo na auto, motorku, kolo, zahradní traktor a ještě zásoby na zimu – tady to taky vyjde. Dům je částečně podsklepený, má vlastní studnu s kvalitní vodou (a možnost napojení na veřejný vodovod), odpady svedené do septiku a půda je připravená pro případnou vestavbu. Nová školka pár metrů od domu, obchod 300 m, zastávka autobusu 200 m, restaurace U Toflů pro ty správné příležitosti. Základka v Janovicích nebo ve Frýdlantě. A pro koho je tento dům? Pro toho, kdo chce opravdový venkov jako způsob života. Kdo ocení velké zázemí, Beskydy za plotem a klid, který se dnes hledá těžko. Majitelé se o dům starali s láskou přes dvě dekády. Teď přišel čas, aby dělal radost někomu dalšímu."
       }
     },
     {
@@ -1855,57 +1850,6 @@
       }
     },
     {
-      "id": "sreality_3758346316",
-      "title": "Prodej rodinného domu 178 m², pozemek 2615 m²",
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/malenovice/3758346316",
-      "portal": "sreality",
-      "price": null,
-      "location": "Malenovice",
-      "location_id": "malenovice",
-      "added": "2026-11-02",
-      "price_history": [],
-      "area_m2": 2615,
-      "coordinates": [
-        49.5806027778,
-        18.3948
-      ],
-      "score": 39,
-      "reasons": [
-        "cena neuvedena",
-        "užitná 178 m² ✗",
-        "pozemek 2 615 m² ~",
-        "6 pokojů ~",
-        "obec ✓"
-      ],
-      "match": false,
-      "new": false,
-      "details": {
-        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/malenovice/3758346316",
-        "fetched": "2026-11-02",
-        "ok": true,
-        "title": "Prodej rodinného domu 178 m², pozemek 2615 m²",
-        "price": null,
-        "location": "Malenovice",
-        "usable_area": 178,
-        "plot_area": 2615,
-        "built_area": null,
-        "rooms": 6,
-        "disposition": null,
-        "year_built": null,
-        "condition": "velmi dobrý",
-        "construction": "cihlová",
-        "heating": null,
-        "sewer": null,
-        "gas": false,
-        "penb": "B",
-        "agency": null,
-        "ref_number": null,
-        "listed_since": "2026-08-02",
-        "old_price": null,
-        "description": "Nabízíme k prodeji jedinečný soubor nemovitostí v atraktivní lokalitě Malenovice, malebné beskydské obci nacházející se přímo pod vrcholem Lysé hory. Nemovitosti jsou situovány v centru obce a nabízejí krásné výhledy na panorama Beskyd.\n\nNa pozemku o celkové výměře 2 615 m² se nachází:\n\nstarší rodinný dům před rekonstrukcí s již realizovanou novou střešní konstrukcí,\nnovostavba budovy občanské vybavenosti s možností využití pro komfortní bydlení nebo nájemní účely.\nDispozice a výměry\n\nRodinný dům\n\n2 nadzemní podlaží\nzastavěná plocha cca 110 m²\n\nNovostavba\n\npřízemí + podkroví\nzastavěná plocha cca 68 m²\n\nDíky kombinaci dvou samostatných objektů nabízí nemovitost široké možnosti využití – rodinné bydlení spojené s podnikáním, vícegenerační bydlení nebo investici s možností pronájmu novostavby.\n\nMalenovice patří mezi vyhledávané lokality Beskyd díky své výjimečné poloze, okolní přírodě a širokým možnostem sportovního i rekreačního vyžití. Klidné horské prostředí, čistý vzduch a krásné výhledy vytvářejí ideální podmínky pro trvalé bydlení i rekreační využití.\n\nDoporučujeme osobní prohlídku této výjimečné nemovitosti."
-      }
-    },
-    {
       "id": "sreality_4222799948",
       "title": "Prodej rodinného domu 501 m², pozemek 9033 m²",
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/celadna/4222799948",
@@ -1963,8 +1907,7 @@
     "sreality_3347513420",
     "sreality_546926668",
     "sreality_1806041164",
-    "sreality_4256657484",
-    "sreality_4291555404"
+    "sreality_4256657484"
   ],
   "notified_ids": [
     "bazos_223729497",
