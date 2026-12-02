@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:38:07.242666+00:00",
+  "generated": "2026-12-02T13:56:56.173919+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -1236,6 +1236,57 @@
       }
     },
     {
+      "id": "realingo_24814893",
+      "title": "Rodinny dum, Ostravice",
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-ostravice-okres-frydek-mistek/24814893",
+      "portal": "realingo",
+      "price": null,
+      "location": "Ostravice",
+      "location_id": "ostravice",
+      "added": "2026-12-02",
+      "price_history": [],
+      "area_m2": null,
+      "coordinates": [
+        49.56,
+        18.37
+      ],
+      "score": 58,
+      "reasons": [
+        "cena neuvedena",
+        "užitná plocha neznámá",
+        "pozemek neznámý",
+        "obec ✓",
+        "čeká na detail inzerátu"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://www.realingo.cz/prodej/dum-rodinny-ostravice-okres-frydek-mistek/24814893",
+        "fetched": "2026-12-02",
+        "ok": true,
+        "title": null,
+        "price": null,
+        "location": null,
+        "usable_area": null,
+        "plot_area": null,
+        "built_area": null,
+        "rooms": null,
+        "disposition": null,
+        "year_built": null,
+        "condition": null,
+        "construction": null,
+        "heating": null,
+        "sewer": null,
+        "gas": null,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": null
+      }
+    },
+    {
       "id": "realingo_24812381",
       "title": "Rodinny dum, Dobrá",
       "url": "https://www.realingo.cz/prodej/dum-rodinny-dobra/24812381",
@@ -1367,6 +1418,62 @@
         "listed_since": "2026-10-11",
         "old_price": null,
         "description": "Dům na kraji Frýdlantu, kde začínají Beskydy – velká zahrada, les a výhled na Lysou horu\r\n\t‌\r\nJsou místa, kde vás nejdřív zaujme dům. A pak jsou místa, kde se nejdřív zastavíte a rozhlédnete.\r\nPrávě takové místo nabízíme na samotném okraji Frýdlantu nad Ostravicí, v ulici Paseky, jen pár kroků od lesa. Otevírá se odsud krásný výhled směrem k Beskydům a jejich dominantě – Lysé hoře. Kolem je zeleň, klid a rozvolněná zástavba několika domů a rekreačních objektů. Přitom nejste někde daleko od civilizace – Frýdlant nad Ostravicí s kompletní občanskou vybaveností máte stále pohodlně na dosah.\r\n\t‌\r\nRodinný dům nabízí přibližně 120 m² obytné plochy a je určený k rekonstrukci. Není to tedy nemovitost pro někoho, kdo hledá hotový dům, kam se druhý den nastěhuje. Je to naopak příležitost pro člověka, který hledá dobré místo, velký kus zahrady a dům, který si může vytvořit podle sebe. K domu náleží rozlehlá zahrada a také samostatný lesní pozemek o výměře přes 400 m². Právě velikost pozemku o výměře 2 887 m², kontakt s přírodou a poloha na okraji zástavby dávají nemovitosti úplně jiný charakter než běžnému domu ve městě.\r\n\t‌\r\nDům je v původním technickém stavu. Elektroinstalace je původní, odpad je řešen jímkou a voda je čerpána z vlastní studny. V domě není centrální vytápění – jednotlivé místnosti jsou vytápěny lokálními kamny.\r\nPraktickou součástí domu je také sklep se dvěma prostornými místnostmi, který nabízí dostatek místa pro uskladnění potravin, dřeva, nářadí, kol nebo dalšího vybavení. Za domem jsou dvě dřevěné kůlny na nářadí.\r\n\t‌\r\nRáno otevřít dveře a dívat se směrem k Lysé hoře. Mít kolem sebe téměř tři tisíce metrů zahrady, kousek vlastního lesa a přírodu doslova za domem. A přitom mít Frýdlant, školy, obchody, služby i spojení směrem na Frýdek-Místek stále v rozumném dosahu.\r\nDům může po rekonstrukci nabídnout příjemné celoroční rodinné bydlení, ale stejně dobře může oslovit někoho, kdo hledá chalupu či druhý domov v Beskydech, místo pro odpočinek nebo nemovitost, které chce postupně vrátit život.\r\n\t‌\r\nPokud nehledáte dokonalý dům, ale místo s atmosférou, prostorem a potenciálem, tady stojí za to se přijet podívat osobně.\r\n\t‌\r\nPozn: energetický štítek je G. Uvedená kupní cena je včetně zprostředkovatelského poplatku.\r\n"
+      }
+    },
+    {
+      "id": "bazos_227233538",
+      "title": "Prodej rodinného domu 4+1 po rozsáhlé rekonstrukci, pozemek",
+      "url": "https://reality.bazos.cz/inzerat/227233538/prodej-rodinneho-domu-41-po-rozsahle-rekonstrukci-pozemek.php",
+      "portal": "bazos",
+      "price": 6700000,
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "added": "2026-12-02",
+      "price_history": [
+        {
+          "date": "2026-12-02",
+          "price": 6700000
+        }
+      ],
+      "area_m2": 1440,
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "score": 55,
+      "reasons": [
+        "cena 6,70 mil. ~",
+        "užitná 247 m² ✗",
+        "pozemek 1 440 m² ✓",
+        "4+1 ✓",
+        "město ~"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://reality.bazos.cz/inzerat/227233538/prodej-rodinneho-domu-41-po-rozsahle-rekonstrukci-pozemek.php",
+        "fetched": "2026-12-02",
+        "ok": true,
+        "title": "Prodej rodinného domu 4+1 po rozsáhlé rekonstrukci, pozemek",
+        "price": null,
+        "location": null,
+        "usable_area": 247,
+        "plot_area": 1440,
+        "built_area": 99,
+        "rooms": 4,
+        "disposition": "4+1",
+        "year_built": null,
+        "condition": "po rekonstrukci",
+        "construction": null,
+        "heating": "domu je zajištěno kotlem na tuhá paliva značky OPOP, který je napojen na dvě akumulační nádrže umožňující efektivnější využití tepelné energie a její postupné u",
+        "sewer": null,
+        "gas": null,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": "Nabízíme k prodeji rodinný dům o dispozici 4+1, který se nachází v Třinci, v městské části Nebory, na pozemku o celkové výměře 1 440 m². Dům je dvoupodlažní, celopodsklepený a v roce 2025 prošel rozsáhlou rekonstrukcí, díky níž nabízí komfortní a příjemné rodinné bydlení. Dispoziční řešení domu: V přízemí se nacházejí dva pokoje, kuchyně s kuchyňskou linkou vyrobenou na míru, vybavenou vestavnými spotřebiči – troubou, sklokeramickou varnou deskou, myčkou nádobí a digestoří. Veškeré uvedené spotřebiče jsou součástí prodeje. Dále se zde nachází koupelna se sprchovým koutem a WC. V horním patře jsou k dispozici dva samostatné pokoje a nově vybudovaná koupelna s hydromasážní vanou, která nabízí příjemné místo pro relaxaci. V rámci rozsáhlé rekonstrukce v roce 2025 bylo provedeno: * kompletní zateplení domu polystyrenem o tloušťce 20 cm, * výměna střešní krytiny za novou plechovou, * výměna oken za plastová, * rekonstrukce elektroinstalace včetně jističů, * nové rozvody vytápění, * instalace nového kotle včetně dvou akumulačních nádrží, * nové omítky, výmalba a podlahové krytiny, * vybudování koupelny v horním patře, * instalace nové kuchyňské linky, * vybudování pergoly a oplocení pozemku, * instalace vlastní čistírny odpadních vod (ČOV). Vytápění domu je zajištěno kotlem na tuhá paliva značky OPOP, který je napojen na dvě akumulační nádrže umožňující efektivnější využití tepelné energie a její postupné uvolňování do topného systému. Kotelna i další technické zázemí jsou umístěny v suterénu domu. Zásobování vodou je řešeno vlastní studnou. Velkou předností nemovitosti je hospodářská budova se dvěma garážemi, která nabízí dostatek prostoru nejen pro parkování automobilů, ale také pro uskladnění zahradní techniky, nářadí či případné vybudování dílny. Prostorná oplocená zahrada poskytuje dostatek místa pro odpočinek, zahradničení i volnočasové aktivity celé rodiny. Příjemné venkovní posezení zajišťuje pergola. Nemovitost je ideální volbou pro ty, kteří hledají komfortní rodinné bydlení po rozsáhlé rekonstrukci, s velkorysým pozemkem, dostatkem úložných prostor a vlastním technickým zázemím. Pro více informací či sjednání osobní prohlídky mě neváhejte kontaktovat. Ráda vás touto nemovitostí osobně provedu. ev.č.: 31961 třída energetické náročnosti budovy: G - Mimořádně nehospodárná dle vyhlášky č.264/2020 Sb. poloha objektu: V bloku druh objektu: Cihlová stav objektu: Po rekonstrukci typ domu: Přízemní velikost: 5 a více pokojů zastavěná plocha (m2): 99 užitná plocha (m2): 247 plocha parcely (m2): 1440 počet podlaží objektu: 2"
       }
     },
     {
@@ -1529,57 +1636,6 @@
         "listed_since": "2025-09-12",
         "old_price": null,
         "description": "Hledáte dům na klidném okraji obce, ale zároveň chcete mít školu, obchod i služby pár minut pěšky? Nebo vás zajímá nemovitost s potenciálem pro bydlení i podnikání či investici? Pak by vás mohl zaujmout tento zděný dům v obci Dobrá u Frýdku-Místku.\r\n\r\nDispozice\r\n\r\nDům je dispozičně řešen tak, že přízemí slouží převážně jako technické/provozní a skladovací zázemí, zatímco hlavní obytná část se nachází v 1. patře a v podkroví ve formě prostorného mezonetu.\r\n\r\nPřízemí – technické a provozní zázemí\r\n• skladové a technické prostory\r\n• prostorná dílna / hobby zóna, případně zázemí pro podnikání\r\n• možnost vybudování wellness (v minulosti zvažovaná sauna včetně ochlazovacího bazénu)\r\n\r\n1. patro + podkroví – obytný mezonet\r\n• 4 pokoje, kuchyně, koupelna\r\n• několik WC\r\n• balkon v 1. patře\r\n• velká terasa v podkroví s příjemným výhledem do okolí\r\n\r\nPozemek a exteriér\r\n• prostorná oplocená rovinatá zahrada\r\n• zahradní domek\r\n• dost místa pro relax, dětské hřiště i užitkovou část\r\n\r\nDům prošel v minulosti částečnou rekonstrukcí; vhodný i pro modernizaci dle vlastních představ.\r\n\r\nInvestiční potenciál\r\n\r\nDíky své velikosti a členění nabízí dům zajímavý potenciál pro bydlení a podnikání. Navíc je zde možnost dokoupení sousedního dvougeneračního domu a vytvoření většího bytového či investičního celku.\r\n\r\nLokalita a dostupnost\r\n• kompletní občanská vybavenost v obci (škola, obchod, služby) - vše do cca 5 minut pěšky\r\n• autobusová zastávka u domu\r\n• vlakové nádraží cca 10 minut pěšky\r\n• výborná dostupnost na Frýdek-Místek i hlavní tahy \r\n\r\nPokud vás tato nemovitost zaujala, neváhejte mě kontaktovat pro více informací nebo sjednání termínu prohlídky."
-      }
-    },
-    {
-      "id": "realingo_24812043",
-      "title": "Rodinny dum, Místek, Frýdek-Místek",
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-ostravska-frydek-mistek/24812043",
-      "portal": "realingo",
-      "price": null,
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "added": "2026-11-30",
-      "price_history": [],
-      "area_m2": null,
-      "coordinates": [
-        49.68,
-        18.33
-      ],
-      "score": 48,
-      "reasons": [
-        "cena neuvedena",
-        "užitná plocha neznámá",
-        "pozemek neznámý",
-        "město ~",
-        "čeká na detail inzerátu"
-      ],
-      "match": false,
-      "new": false,
-      "details": {
-        "url": "https://www.realingo.cz/prodej/dum-rodinny-ostravska-frydek-mistek/24812043",
-        "fetched": "2026-11-30",
-        "ok": true,
-        "title": null,
-        "price": null,
-        "location": null,
-        "usable_area": null,
-        "plot_area": null,
-        "built_area": null,
-        "rooms": null,
-        "disposition": null,
-        "year_built": null,
-        "condition": null,
-        "construction": null,
-        "heating": null,
-        "sewer": null,
-        "gas": null,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": null,
-        "old_price": null,
-        "description": null
       }
     },
     {
