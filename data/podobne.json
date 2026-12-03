@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T04:49:50.925330+00:00",
+  "generated": "2026-12-03T18:15:00.071150+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -401,62 +401,6 @@
       }
     },
     {
-      "id": "sreality_3505721420",
-      "title": "Prodej rodinného domu 100 m², pozemek 1385 m²",
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/baska/3505721420",
-      "portal": "sreality",
-      "price": 4990000,
-      "location": "Baška",
-      "location_id": "baska",
-      "added": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 4990000
-        }
-      ],
-      "area_m2": 1385,
-      "coordinates": [
-        49.6458471650112,
-        18.3723370201315
-      ],
-      "score": 86,
-      "reasons": [
-        "cena 4,99 mil. ~",
-        "užitná 100 m² ~",
-        "pozemek 1 385 m² ✓",
-        "3 pokoje ~",
-        "obec ✓"
-      ],
-      "match": true,
-      "new": false,
-      "details": {
-        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/baska/3505721420",
-        "fetched": "2026-11-02",
-        "ok": true,
-        "title": "Prodej rodinného domu 100 m², pozemek 1385 m²",
-        "price": 4990000,
-        "location": "Baška",
-        "usable_area": 100,
-        "plot_area": 1385,
-        "built_area": 132,
-        "rooms": 3,
-        "disposition": null,
-        "year_built": 1945,
-        "condition": "před rekonstrukcí",
-        "construction": "cihlová",
-        "heating": null,
-        "sewer": "veřejná kanalizace",
-        "gas": false,
-        "penb": "G",
-        "agency": null,
-        "ref_number": "0008",
-        "listed_since": "2026-10-19",
-        "old_price": null,
-        "description": "Ve výhradním zastoupení majitele nabízíme k prodeji rodinný dům se zahradou v centru obce Baška u Frýdku-Místku, situovaný na rovinatém pozemku o celkové výměře 1 385 m².\r\nPředností této nabídky je spojení velkého pozemku, přímo v centru obce a současně dobré dostupnosti do okolních měst i nedalekých Beskyd.\r\n\r\nPozemek tvoří 416 m² zastavěné plochy a nádvoří a 969 m² zahrady, celkem tedy 1 385 m².\r\nSoučástí pozemku je rodinný dům a navazující vedlejší stavby (garáž, dílna). Dům se nachází ve slepé, neprůjezdné ulici, přitom v dosahu běžné občanské vybavenosti.\r\n\r\nStávající rodinný dům je určen ke kompletní rekonstrukci. Je potřeba počítat s celkovou obnovou technického stavu, zejména rozvodů a napojení elektřiny, vody a kanalizace, dále s výměnou oken, dveří, s opravou a zateplením střechy, a s dalšími stavebními zásahy. Na hranici pozemku je přiveden plyn, takže lze vybudovat do domu přípojku.\r\nSoučástí domu je také půdní prostor, který dnes slouží pouze jako sklad. Při kompletní rekonstrukci se nabízí možnost její přestavby a tím rozšíření obytné části domu o další místnosti. Konkrétní rozsah využití podkroví bude záviset na stavebně-technickém posouzení konstrukcí, dispozičním řešení a splnění příslušných stavebních požadavků.\r\n\r\nPrávě tento stav nemovitosti (ke kompletní rekonstrukci) však dává možnost pojmout budoucí bydlení skutečně od základu podle vlastních představ – bez nutnosti přizpůsobovat se stávající dispozici domu a z toho plynoucích kompromisů.\r\nTakže alternativou k rekonstrukci, může být i rozhodnutí o odstranění stávajícího domu a realizaci nového rodinného domu. Nemovitost se podle aktuálního Územního plánu nachází v ploše SV – smíšené obytné venkovské, kde jsou rodinné domy hlavním způsobem využití. Konkrétní nový stavební záměr by však podléhal příslušnému povolovacímu procesu a posouzení místních regulativů a ochranných pásem.\r\n\r\nVýhodou nabízené nemovitosti je samotná poloha v centru obce. V obci je dostupná obvyklá občanská vybavenost – obecní úřad, základní škola, mateřská škola, knihovna, obchod, praktický lékař a další běžné služby.\r\nObec Baška zároveň nabízí velmi dobrou polohu mezi Frýdkem-Místkem a Beskydami. Rychle dostupný je nejen Frýdek-Místek, ale také Frýdlant nad Ostravicí, nebo další oblíbené podhorské lokality, Čeladná a Ostravice.\r\nNedaleko pozemku se nachází oblíbená rekreační oblast - vodní nádrž Baška, vhodná ke koupání a vodním sportům. Procházky, nebo cykloturistika v okolí řeky Ostravice, která protéká obcí je dalším bonusem této lokality a během několika minut jízdy se dostanete přímo do Beskyd.\r\n\r\nTato nemovitost proto dává smysl především tomu, kdo nehledá hotový dům, ale zajímavé místo a dostatek prostoru, kde bude mít možnost vytvořit si budoucí bydlení přesně podle vlastních představ."
-      }
-    },
-    {
       "id": "sreality_546926668",
       "title": "Prodej rodinného domu 94 m², pozemek 1126 m²",
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydlant-nad-ostravici/546926668",
@@ -720,6 +664,66 @@
         "listed_since": null,
         "old_price": null,
         "description": "🏡 PRODEJ DVOUGENERAČNÍHO RODINNÉHO DOMU – FRÝDEK-MÍSTEK, STARÉ MĚSTO Cena: 6 500 000 Kč Prostorný dům se dvěma bytovými jednotkami, dvěma garážemi a pozemkem 1 241 m² Nabízíme k prodeji dvougenerační rodinný dům před rekonstrukcí v lokalitě Staré Město, Pod Křížovou 7, Frýdek-Místek. Dům o obytné ploše cca 200 m² stojí na pozemku o celkové výměře 1 241 m². Díky dvěma samostatným bytovým jednotkám nabízí zajímavé možnosti pro vícegenerační bydlení, větší rodinu nebo investiční využití. Nemovitost je určena ke kompletní rekonstrukci, což novému majiteli umožňuje upravit si dům podle vlastních představ a potřeb. Dispozice domu Přízemí – byt 4+1 - Kuchyně a spíž - Koupelna a samostatné WC - Veranda - Balkon s přístupem do zahrady 1. patro – byt 3+1 - Kuchyně a spíž - Koupelna a samostatné WC - Veranda a balkon - Místnost se vstupem na půdu Další přednosti nemovitosti - Pozemek o výměře 1 241 m² - Dvě garáže, z toho jedna podzemní - Dům je celý podsklepený - Hospodářská budova na pozemku - Všechny inženýrské sítě na pozemku - Prostorná zahrada s možností dalšího využití Potenciál pro nové majitele Nemovitost nabízí možnost vytvořit komfortní bydlení pro dvě generace, případně spojit vlastní bydlení s pronájmem druhé bytové jednotky. Velký pozemek, dvě garáže, kompletní podsklepení a hospodářská budova poskytují další praktické možnosti využití. Pokud hledáte prostorný dům s potenciálem a chcete si jej přizpůsobit podle vlastních představ, může být tato nabídka zajímavou příležitostí. Prodejní cena: 6 500 000 Kč Pro více informací a sjednání prohlídky nás neváhejte kontaktovat."
+      }
+    },
+    {
+      "id": "sreality_3505721420",
+      "title": "Prodej rodinného domu 100 m², pozemek 1385 m²",
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/baska/3505721420",
+      "portal": "sreality",
+      "price": 4790000,
+      "location": "Baška",
+      "location_id": "baska",
+      "added": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 4990000
+        },
+        {
+          "date": "2026-12-03",
+          "price": 4790000
+        }
+      ],
+      "area_m2": 1385,
+      "coordinates": [
+        49.6458471650112,
+        18.3723370201315
+      ],
+      "score": 76,
+      "reasons": [
+        "cena 4,79 mil. ~",
+        "užitná 100 m² ~",
+        "pozemek 1 385 m² ✓",
+        "3 pokoje ~",
+        "obec ✓"
+      ],
+      "match": true,
+      "new": false,
+      "details": {
+        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/baska/3505721420",
+        "fetched": "2026-11-02",
+        "ok": true,
+        "title": "Prodej rodinného domu 100 m², pozemek 1385 m²",
+        "price": 4990000,
+        "location": "Baška",
+        "usable_area": 100,
+        "plot_area": 1385,
+        "built_area": 132,
+        "rooms": 3,
+        "disposition": null,
+        "year_built": 1945,
+        "condition": "před rekonstrukcí",
+        "construction": "cihlová",
+        "heating": null,
+        "sewer": "veřejná kanalizace",
+        "gas": false,
+        "penb": "G",
+        "agency": null,
+        "ref_number": "0008",
+        "listed_since": "2026-10-19",
+        "old_price": null,
+        "description": "Ve výhradním zastoupení majitele nabízíme k prodeji rodinný dům se zahradou v centru obce Baška u Frýdku-Místku, situovaný na rovinatém pozemku o celkové výměře 1 385 m².\r\nPředností této nabídky je spojení velkého pozemku, přímo v centru obce a současně dobré dostupnosti do okolních měst i nedalekých Beskyd.\r\n\r\nPozemek tvoří 416 m² zastavěné plochy a nádvoří a 969 m² zahrady, celkem tedy 1 385 m².\r\nSoučástí pozemku je rodinný dům a navazující vedlejší stavby (garáž, dílna). Dům se nachází ve slepé, neprůjezdné ulici, přitom v dosahu běžné občanské vybavenosti.\r\n\r\nStávající rodinný dům je určen ke kompletní rekonstrukci. Je potřeba počítat s celkovou obnovou technického stavu, zejména rozvodů a napojení elektřiny, vody a kanalizace, dále s výměnou oken, dveří, s opravou a zateplením střechy, a s dalšími stavebními zásahy. Na hranici pozemku je přiveden plyn, takže lze vybudovat do domu přípojku.\r\nSoučástí domu je také půdní prostor, který dnes slouží pouze jako sklad. Při kompletní rekonstrukci se nabízí možnost její přestavby a tím rozšíření obytné části domu o další místnosti. Konkrétní rozsah využití podkroví bude záviset na stavebně-technickém posouzení konstrukcí, dispozičním řešení a splnění příslušných stavebních požadavků.\r\n\r\nPrávě tento stav nemovitosti (ke kompletní rekonstrukci) však dává možnost pojmout budoucí bydlení skutečně od základu podle vlastních představ – bez nutnosti přizpůsobovat se stávající dispozici domu a z toho plynoucích kompromisů.\r\nTakže alternativou k rekonstrukci, může být i rozhodnutí o odstranění stávajícího domu a realizaci nového rodinného domu. Nemovitost se podle aktuálního Územního plánu nachází v ploše SV – smíšené obytné venkovské, kde jsou rodinné domy hlavním způsobem využití. Konkrétní nový stavební záměr by však podléhal příslušnému povolovacímu procesu a posouzení místních regulativů a ochranných pásem.\r\n\r\nVýhodou nabízené nemovitosti je samotná poloha v centru obce. V obci je dostupná obvyklá občanská vybavenost – obecní úřad, základní škola, mateřská škola, knihovna, obchod, praktický lékař a další běžné služby.\r\nObec Baška zároveň nabízí velmi dobrou polohu mezi Frýdkem-Místkem a Beskydami. Rychle dostupný je nejen Frýdek-Místek, ale také Frýdlant nad Ostravicí, nebo další oblíbené podhorské lokality, Čeladná a Ostravice.\r\nNedaleko pozemku se nachází oblíbená rekreační oblast - vodní nádrž Baška, vhodná ke koupání a vodním sportům. Procházky, nebo cykloturistika v okolí řeky Ostravice, která protéká obcí je dalším bonusem této lokality a během několika minut jízdy se dostanete přímo do Beskyd.\r\n\r\nTato nemovitost proto dává smysl především tomu, kdo nehledá hotový dům, ale zajímavé místo a dostatek prostoru, kde bude mít možnost vytvořit si budoucí bydlení přesně podle vlastních představ."
       }
     },
     {
@@ -1335,6 +1339,57 @@
         "listed_since": "2026-06-12",
         "old_price": 7200000,
         "description": "Rodinný dům Janovice – Bystré. Pravý venkov a pohoda.\r\n\r\nJednopodlažní zděný dům stojí od roku 1945, ale v letech 2019–2020 si prošel pořádnou proměnou. Nová střecha (nový krov a plechová střešní krytina), plastová okna s dvojskly, zateplená půda (30 cm minerální vaty), fasáda zateplená polystyrénem, kromě jednoho pokoje jsou ve zbytku domu vylité betonové podlahy, betonový věnec, měděná elektroinstalace – prostě pořádný základ. Obvodové stěny mají 40 cm, takže léto i zimu necháte venku. A ta kombinace hnědé fasády s červenou střechou, hezky ladí.\r\n\r\nTeplo zajišťují elektrické nástěnné panely a v obýváku máme kamna na dřevo, které ne jen že skvěle vytopí většinu prostoru, ale hlavně dotvoří tu pravou atmosféru domova. Zahrada to je radost pohledět. Prostor pro bazén, skalky, skleník pro pěstitele-nadšence a kolem dokola vzrostlé túje a les hned za plotem. Totální soukromí. Sednete si na terasu s kávou, koukáte do zeleně a najednou pochopíte, proč tady majitelé žili přes 20 let. Klid trvá do chvíle, než vaše děti vyrazí do bazénu – ale to je přece ten nejlepší ,,hluk'' na světě.\r\n\r\nZázemí, které ocení i ten nejnáročnější kutil nebo podnikatel. Dvě garáže, dílna, uzavřený vnitroblok s bránou na dálkové ovládání. Kdo chce bydlet a zároveň podnikat – tady se to přímo nabízí. A kdo jen chce mít místo na auto, motorku, kolo, zahradní traktor a ještě zásoby na zimu – tady to taky vyjde.\r\n\r\nDům je částečně podsklepený, má vlastní studnu s kvalitní vodou (a možnost napojení na veřejný vodovod), odpady svedené do septiku a půda je připravená pro případnou vestavbu.\r\n\r\nNová školka pár metrů od domu, obchod 300 m, zastávka autobusu 200 m, restaurace U Toflů pro ty správné příležitosti. Základka v Janovicích nebo ve Frýdlantě.\r\n\r\nA pro koho je tento dům? Pro toho, kdo chce opravdový venkov jako způsob života. Kdo ocení velké zázemí, Beskydy za plotem a klid, který se dnes hledá těžko.\r\nMajitelé se o dům starali s láskou přes dvě dekády. Teď přišel čas, aby dělal radost někomu dalšímu."
+      }
+    },
+    {
+      "id": "realingo_24816090",
+      "title": "Rodinny dum, Staříč",
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-staric-staric-moravskoslezsky-kraj/24816090",
+      "portal": "realingo",
+      "price": null,
+      "location": "Staříč",
+      "location_id": "staric",
+      "added": "2026-12-03",
+      "price_history": [],
+      "area_m2": null,
+      "coordinates": [
+        49.68,
+        18.26
+      ],
+      "score": 58,
+      "reasons": [
+        "cena neuvedena",
+        "užitná plocha neznámá",
+        "pozemek neznámý",
+        "obec ✓",
+        "čeká na detail inzerátu"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://www.realingo.cz/prodej/dum-rodinny-staric-staric-moravskoslezsky-kraj/24816090",
+        "fetched": "2026-12-03",
+        "ok": true,
+        "title": null,
+        "price": null,
+        "location": null,
+        "usable_area": null,
+        "plot_area": null,
+        "built_area": null,
+        "rooms": null,
+        "disposition": null,
+        "year_built": null,
+        "condition": null,
+        "construction": null,
+        "heating": null,
+        "sewer": null,
+        "gas": null,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": null
       }
     },
     {
