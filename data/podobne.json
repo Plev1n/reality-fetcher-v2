@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T13:56:56.173919+00:00",
+  "generated": "2026-12-03T04:49:50.925330+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -120,61 +120,6 @@
         "listed_since": "2026-07-07",
         "old_price": null,
         "description": "Přímý majitel prodává rodinný dům s garáží v obci Staříč, č.p. 256, situovaný v centru obce, ale přitom ve velmi atraktivní poloze, kdy je dům vzdálen od hlavní silnice. Celková zastavěná plocha objektů je 222 m2 (dům 182 m2 + garáž 40 m2), plocha oplocené zahrady se vzrostlou zelení, která zaručuje intimitu a nádvoří s parkovacím stáním a s příjezdovou uličkou pak činí 1234 m2. \nV suterénu domu se nachází sklep o ploše 30 m2 se studnou. V 1. NP je bytová jednotka o dispozici 4+1 a obytné ploše 111 m2. Dále se v tomto podlaží nachází dalších 19 m2 nebytových prostor v podobě kotelny a zděné stodoly. Půda domu o ploše 136 m2 je nevyužitá, lze ji rovněž úpravami adaptovat k bydlení (vestavba/mezonet, světlá výška hřebene je 3,8 m a výška pozednic 1,1 m). Dále na pozemku stojí samostatná zděná garáž s navazující dílnou a hospodářskou částí o celkové užitné ploše 32 m2. Současný stav a dispozice domu nabízí budoucímu majiteli možnosti rekonstrukce i za účelem vzniku dvougeneračního bydlení. Dům je napojen na elektřinu, obecní vodovod a kanalizaci, na hranici pozemku je plynová přípojka. Ústřední vytápění radiátory pomocí automatického kotle na uhlí, ohřev užitkové vody zajišťuje nový elektrický bojler. Dům není zateplen, má původní okna, sedlová střecha je z původních pálených střešních tašek. \nStavba nemá v současnosti zpracován energetický štítek, proto uvedena energetická náročnost budovy ve třídě G. \nNemovitost lze ihned využívat. \nDalší informace rád poskytnu při prohlídce nemovitosti. \nNabídky RK ke spolupráci předem zdvořile odmítám. \nInzerát platí do smazání."
-      }
-    },
-    {
-      "id": "realingo_24519584",
-      "title": "Rodinny dum, Pržno",
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-przno/24519584",
-      "portal": "realingo",
-      "price": 5121000,
-      "location": "Pržno",
-      "location_id": "przno",
-      "added": "2026-04-23",
-      "price_history": [
-        {
-          "date": "2026-12-01",
-          "price": 5121000
-        }
-      ],
-      "area_m2": 989,
-      "coordinates": [
-        49.615180272769,
-        18.364931062637
-      ],
-      "score": 94,
-      "reasons": [
-        "cena 5,12 mil. ✓",
-        "užitná 120 m² ✓",
-        "pozemek 989 m² ~",
-        "obec ✓"
-      ],
-      "match": true,
-      "new": true,
-      "details": {
-        "url": "https://www.realingo.cz/prodej/dum-rodinny-przno/24519584",
-        "fetched": "2026-12-01",
-        "ok": true,
-        "title": "Rodinný dům, 120 m² , Pržno",
-        "price": null,
-        "location": null,
-        "usable_area": 120,
-        "plot_area": 989,
-        "built_area": 139,
-        "rooms": null,
-        "disposition": null,
-        "year_built": null,
-        "condition": "před rekonstrukcí",
-        "construction": null,
-        "heating": null,
-        "sewer": null,
-        "gas": null,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": null,
-        "old_price": null,
-        "description": null
       }
     },
     {
@@ -350,6 +295,61 @@
       }
     },
     {
+      "id": "realingo_24484254",
+      "title": "Rodinny dum, Lubno, Frýdlant nad Ostravicí",
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-lubno-frydlant-nad-ostravici/24484254",
+      "portal": "realingo",
+      "price": 6300000,
+      "location": "Frýdlant-Lubno",
+      "location_id": "frydlant_lubno",
+      "added": "2026-06-29",
+      "price_history": [
+        {
+          "date": "2026-06-29",
+          "price": 6300000
+        }
+      ],
+      "area_m2": 1553,
+      "coordinates": [
+        49.593261781164,
+        18.395893210462
+      ],
+      "score": 87,
+      "reasons": [
+        "cena 6,30 mil. ✓",
+        "užitná 150 m² ~",
+        "pozemek 1 553 m² ✓",
+        "obec ✓"
+      ],
+      "match": true,
+      "new": false,
+      "details": {
+        "url": "https://www.realingo.cz/prodej/dum-rodinny-lubno-frydlant-nad-ostravici/24484254",
+        "fetched": "2026-11-03",
+        "ok": true,
+        "title": "Rodinný dům, 150 m² , Frýdlant nad Ostravicí Lubno",
+        "price": null,
+        "location": null,
+        "usable_area": 150,
+        "plot_area": 1553,
+        "built_area": 300,
+        "rooms": null,
+        "disposition": null,
+        "year_built": null,
+        "condition": "před rekonstrukcí",
+        "construction": null,
+        "heating": null,
+        "sewer": "veřejná kanalizace",
+        "gas": null,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": null
+      }
+    },
+    {
       "id": "sreality_3347513420",
       "title": "Prodej rodinného domu 104 m², pozemek 1141 m²",
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydlant-nad-ostravici/3347513420",
@@ -510,6 +510,108 @@
         "listed_since": "2026-11-10",
         "old_price": null,
         "description": "Nabízíme k prodeji rozestavěný rodinný dům typu bungalov o dispozici 4+kk a užitné ploše 94,65 m², který se nachází v klidné části Nové Vsi u Frýdlantu nad Ostravicí. Dům stojí na pozemku o výměře 1 126 m² a nabízí příjemné zázemí pro rodinné bydlení v blízkosti přírody.\r\n\r\nProjekt počítá s praktickým uspořádáním, které tvoří obývací pokoj propojený s kuchyní, tři samostatné ložnice, koupelna s WC, samostatná toaleta, šatna a technická místnost. Na obytnou část navazuje plánovaná terasa, která nabídne prostor pro venkovní posezení.\r\n\r\nV současné době je dokončena základová deska, obvodové zdivo, střecha s antracitovou plechovou krytinou a osazena jsou plastová okna s trojskly a vstupní dveře. Dům je připraven na další fázi výstavby a dokončení podle představ nového majitele.\r\n\r\nProjekt počítá s tepelným čerpadlem, teplovodním podlahovým vytápěním a rekuperací. Zásobování vodou je plánováno z vrtané studny, na jejíž realizaci je vydáno povolení. Odpadní vody budou řešeny jímkou. Na pozemku se nachází elektrosloupek.\r\n\r\nK dispozici je projektová dokumentace a stavební povolení. Dokončení domu si nový majitel zajistí ve vlastní režii.\r\n\r\nPředností nemovitosti je klidné umístění v přírodním prostředí, dostatečně velký pozemek a možnost vytvořit si vlastní rodinné bydlení podle svých představ.\r\n\r\nV případě zájmu o bližší informace nebo prohlídku mě neváhejte kontaktovat. Rádi vám také zdarma zajistíme financování prostřednictvím našeho hypotečního specialisty."
+      }
+    },
+    {
+      "id": "sreality_47013964",
+      "title": "Prodej rodinného domu 117 m², pozemek 2099 m²",
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/pstruzi/47013964",
+      "portal": "sreality",
+      "price": null,
+      "location": "Pstruží",
+      "location_id": "pstruzi",
+      "added": "2026-12-03",
+      "price_history": [],
+      "area_m2": 2099,
+      "coordinates": [
+        49.5742741433554,
+        18.3435224049285
+      ],
+      "score": 79,
+      "reasons": [
+        "cena neuvedena",
+        "užitná 117 m² ✓",
+        "pozemek 2 099 m² ~",
+        "4 pokoje ✓",
+        "obec ✓"
+      ],
+      "match": true,
+      "new": true,
+      "details": {
+        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/pstruzi/47013964",
+        "fetched": "2026-12-03",
+        "ok": true,
+        "title": "Prodej rodinného domu 117 m², pozemek 2099 m²",
+        "price": null,
+        "location": "Pstruží",
+        "usable_area": 117,
+        "plot_area": 2099,
+        "built_area": 71,
+        "rooms": 4,
+        "disposition": null,
+        "year_built": 2009,
+        "condition": "velmi dobrý",
+        "construction": "cihlová",
+        "heating": null,
+        "sewer": null,
+        "gas": false,
+        "penb": "G",
+        "agency": null,
+        "ref_number": "N05078",
+        "listed_since": "2026-12-02",
+        "old_price": null,
+        "description": "Hledáte místo, kde se ráno probudíte do naprostého ticha a první, co uvidíte, je nerušené panorama Moravskoslezských Beskyd v čele s Lysou horou? \r\nPředmětem prodeje je rodinný dům na výjimečném místě na adrese Pstruží č.p. 302, které spojuje absolutní soukromí polosamoty s perfektní dostupností veškeré občanské vybavenosti. \r\nDům stojí na pozemku o výměře 2.099 m2 a je zasazen do malebné krajiny na svahu Ondřejníku, obklopený otevřenými loukami a vzrostlými stromy. Díky své poloze nabízí maximální míru klidu a soukromí bez bezprostředních sousedů, a je tak ideální volbou pro náročné zájemce, kteří hledají únik z městského shonu, ale nechtějí se vzdát moderního komfortu skvělé dostupnosti blízkého města - do centra Frýdlantu nad Ostravicí s veškerou občanskou vybaveností (cca 3 km) dojedete autem za pár minut. \r\nPříroda je přímo za domem - lokalita v podhůří Ondřejníku je rájem pro milovníky pěší turistiky, cyklistiky, golfu (nedaleká Čeladná a Ostravice) i zimních sportů, pozemek bezprostředně navazuje na volnou krajinu a lesík, což zaručuje klidovou zónu pro relaxaci na terase i bezpečný prostor pro rodinu.\r\nV případě zájmu je možno koupit vedlejší stavební pozemek o výměře cca 3.000 m2 a navazující louku o výměře cca 1.400 m. \r\nDispozice domu:\r\n1. NP – toaleta, koupelna, obývací pokoj s kuchyňským koutem, technická místnost, předsíň.\r\n2. NP – koupelna s toaletou, 3 pokoje, chodba.\r\n\r\nDům byl kolaudován v r. 2009.\r\nPřipojen na vodovodní řád a elektrickou energii, domovní ČOV, plyn ne."
+      }
+    },
+    {
+      "id": "sreality_3182166860",
+      "title": "Prodej rodinného domu 150 m², pozemek 1553 m²",
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydlant-nad-ostravici/3182166860",
+      "portal": "sreality",
+      "price": null,
+      "location": "Frýdlant-Lubno",
+      "location_id": "frydlant_lubno",
+      "added": "2026-12-03",
+      "price_history": [],
+      "area_m2": 1553,
+      "coordinates": [
+        49.6013053984481,
+        18.3762343042657
+      ],
+      "score": 79,
+      "reasons": [
+        "cena neuvedena",
+        "užitná 150 m² ~",
+        "pozemek 1 553 m² ✓",
+        "5 pokojů ✓",
+        "obec ✓"
+      ],
+      "match": true,
+      "new": true,
+      "details": {
+        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydlant-nad-ostravici/3182166860",
+        "fetched": "2026-12-03",
+        "ok": true,
+        "title": "Prodej rodinného domu 150 m², pozemek 1553 m²",
+        "price": null,
+        "location": "Frýdlant nad Ostravicí - Lubno",
+        "usable_area": 150,
+        "plot_area": 1553,
+        "built_area": 300,
+        "rooms": 5,
+        "disposition": null,
+        "year_built": null,
+        "condition": "před rekonstrukcí",
+        "construction": "cihlová",
+        "heating": null,
+        "sewer": "septik",
+        "gas": false,
+        "penb": "G",
+        "agency": null,
+        "ref_number": "01015",
+        "listed_since": "2026-01-13",
+        "old_price": null,
+        "description": "Nabízíme k prodeji starší rodinný dům v původním stavu před rekonstrukcí, byl vyhotoven znalecký posudek k domu odbornou firmou která je schopna na domě udělat celkovou rekonstrukci a nebo na daném místě postavt zcela nový dům kde je možnost využít 480 m2, zastavěnosti. Dům se nachází v klidné lokalitě s výhledem jak na Lysou horu tak na Ondřejník, lokalita s dobrým příjezdem po obecní komunikaci. Velký pozemek se zastavěnou plochu p.č - 154,  485 m2 a dvě parcelní čísla 457/2 1553 m2, a 457/3 400 m2, vedené jsou jako zahrada, celkem tedy 2438 m2, zahrada je udržovaná s ovocnými stromy. Jinak střecha v dobrém stavu, půdní prostor lze využít jako bytovou jednotku. Na pozemku stojí stodola která se taky dá využít nebo předělat k bydlení (garáž). Tato velmi zajímavá nemovitost s krásným výhledem na hory v klidné lokalitě s velkým pozemkem čeká na nového majitele k vybudování rodinného zázemí. Podrobnější informace u makléře."
       }
     },
     {
@@ -1236,6 +1338,57 @@
       }
     },
     {
+      "id": "realingo_24815193",
+      "title": "Rodinny dum, Pstruží",
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-pstruzi/24815193",
+      "portal": "realingo",
+      "price": null,
+      "location": "Pstruží",
+      "location_id": "pstruzi",
+      "added": "2026-12-03",
+      "price_history": [],
+      "area_m2": null,
+      "coordinates": [
+        49.57,
+        18.34
+      ],
+      "score": 58,
+      "reasons": [
+        "cena neuvedena",
+        "užitná plocha neznámá",
+        "pozemek neznámý",
+        "obec ✓",
+        "čeká na detail inzerátu"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://www.realingo.cz/prodej/dum-rodinny-pstruzi/24815193",
+        "fetched": "2026-12-03",
+        "ok": true,
+        "title": null,
+        "price": null,
+        "location": null,
+        "usable_area": null,
+        "plot_area": null,
+        "built_area": null,
+        "rooms": null,
+        "disposition": null,
+        "year_built": null,
+        "condition": null,
+        "construction": null,
+        "heating": null,
+        "sewer": null,
+        "gas": null,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": null
+      }
+    },
+    {
       "id": "realingo_24814893",
       "title": "Rodinny dum, Ostravice",
       "url": "https://www.realingo.cz/prodej/dum-rodinny-ostravice-okres-frydek-mistek/24814893",
@@ -1263,57 +1416,6 @@
       "details": {
         "url": "https://www.realingo.cz/prodej/dum-rodinny-ostravice-okres-frydek-mistek/24814893",
         "fetched": "2026-12-02",
-        "ok": true,
-        "title": null,
-        "price": null,
-        "location": null,
-        "usable_area": null,
-        "plot_area": null,
-        "built_area": null,
-        "rooms": null,
-        "disposition": null,
-        "year_built": null,
-        "condition": null,
-        "construction": null,
-        "heating": null,
-        "sewer": null,
-        "gas": null,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": null,
-        "old_price": null,
-        "description": null
-      }
-    },
-    {
-      "id": "realingo_24812381",
-      "title": "Rodinny dum, Dobrá",
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-dobra/24812381",
-      "portal": "realingo",
-      "price": null,
-      "location": "Dobrá",
-      "location_id": "dobra",
-      "added": "2026-11-30",
-      "price_history": [],
-      "area_m2": null,
-      "coordinates": [
-        49.67,
-        18.41
-      ],
-      "score": 58,
-      "reasons": [
-        "cena neuvedena",
-        "užitná plocha neznámá",
-        "pozemek neznámý",
-        "obec ✓",
-        "čeká na detail inzerátu"
-      ],
-      "match": false,
-      "new": false,
-      "details": {
-        "url": "https://www.realingo.cz/prodej/dum-rodinny-dobra/24812381",
-        "fetched": "2026-11-30",
         "ok": true,
         "title": null,
         "price": null,
@@ -1966,11 +2068,12 @@
     }
   ],
   "new_ids": [
-    "realingo_24519584",
     "sreality_700936268",
     "bazos_226592179",
     "sreality_3347513420",
     "sreality_546926668",
+    "sreality_47013964",
+    "sreality_3182166860",
     "sreality_1806041164",
     "sreality_4256657484",
     "sreality_4291555404"
