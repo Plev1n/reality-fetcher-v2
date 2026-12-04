@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T05:57:48.216396+00:00",
+  "generated": "2026-12-04T23:19:04.517707+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -1393,108 +1393,6 @@
       }
     },
     {
-      "id": "realingo_24815193",
-      "title": "Rodinny dum, Pstruží",
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-pstruzi/24815193",
-      "portal": "realingo",
-      "price": null,
-      "location": "Pstruží",
-      "location_id": "pstruzi",
-      "added": "2026-12-03",
-      "price_history": [],
-      "area_m2": null,
-      "coordinates": [
-        49.57,
-        18.34
-      ],
-      "score": 58,
-      "reasons": [
-        "cena neuvedena",
-        "užitná plocha neznámá",
-        "pozemek neznámý",
-        "obec ✓",
-        "čeká na detail inzerátu"
-      ],
-      "match": false,
-      "new": false,
-      "details": {
-        "url": "https://www.realingo.cz/prodej/dum-rodinny-pstruzi/24815193",
-        "fetched": "2026-12-03",
-        "ok": true,
-        "title": null,
-        "price": null,
-        "location": null,
-        "usable_area": null,
-        "plot_area": null,
-        "built_area": null,
-        "rooms": null,
-        "disposition": null,
-        "year_built": null,
-        "condition": null,
-        "construction": null,
-        "heating": null,
-        "sewer": null,
-        "gas": null,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": null,
-        "old_price": null,
-        "description": null
-      }
-    },
-    {
-      "id": "realingo_24814893",
-      "title": "Rodinny dum, Ostravice",
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-ostravice-okres-frydek-mistek/24814893",
-      "portal": "realingo",
-      "price": null,
-      "location": "Ostravice",
-      "location_id": "ostravice",
-      "added": "2026-12-02",
-      "price_history": [],
-      "area_m2": null,
-      "coordinates": [
-        49.56,
-        18.37
-      ],
-      "score": 58,
-      "reasons": [
-        "cena neuvedena",
-        "užitná plocha neznámá",
-        "pozemek neznámý",
-        "obec ✓",
-        "čeká na detail inzerátu"
-      ],
-      "match": false,
-      "new": false,
-      "details": {
-        "url": "https://www.realingo.cz/prodej/dum-rodinny-ostravice-okres-frydek-mistek/24814893",
-        "fetched": "2026-12-02",
-        "ok": true,
-        "title": null,
-        "price": null,
-        "location": null,
-        "usable_area": null,
-        "plot_area": null,
-        "built_area": null,
-        "rooms": null,
-        "disposition": null,
-        "year_built": null,
-        "condition": null,
-        "construction": null,
-        "heating": null,
-        "sewer": null,
-        "gas": null,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": null,
-        "old_price": null,
-        "description": null
-      }
-    },
-    {
       "id": "eurobydleni_10039554",
       "title": "3+1 os. vl., zahrádka, cihlový dům",
       "url": "https://www.eurobydleni.cz/31-os-vl-zahradka-cihlovy-dum/detail/10039554/",
@@ -2124,6 +2022,57 @@
         "listed_since": "2026-10-12",
         "old_price": null,
         "description": "Kousek od nemocnice ve Frýdku-Místku stojí prvorepubliková vila, která čeká na nového majitele a citlivou rekonstrukci. \r\n\r\nNemovitost nabízí jedinečnou příležitost jak pro vytvoření výjimečného rodinného bydlení, tak pro vybudování reprezentativního sídla podnikání.\r\n\r\nDíky své poloze v blízkosti nemocnice se nabízí využití například jako soukromá lékařská ordinace, fyzioterapeutické centrum, advokátní kancelář, účetní či daňová firma, architektonické studio nebo sídlo společnosti, která chce své klienty přivítat na prestižní adrese s charakterem.\r\n\r\nSoučástí nabídky je pozemek o celkové výměře 1 168 m², který poskytuje dostatek prostoru nejen pro zahradu a odpočinkovou zónu, ale také pro pohodlné parkování klientů, návštěv i zaměstnanců. \r\n\r\nVýznamnou přidanou hodnotou je také blízkost zeleně a lesních cest, které nabízejí příjemné místo k relaxaci, procházkám nebo načerpání energie během pracovního dne.\r\n\r\nAť už hledáte místo pro život, podnikání nebo kombinaci obojího, tato vila představuje příležitost vytvořit něco skutečně jedinečného. Nemovitost s historií, charakterem a potenciálem stát se prestižní adresou pro další generace.\r\n\r\nDomy se prodávají každý den. Takové příležitosti jen výjimečně. Do konce října 2026 nabízíme prostřednictvím našeho partnera úrokové sazby od 5,19 % p.a. Více informací Vám sdělí náš specialista na prohlídce."
+      }
+    },
+    {
+      "id": "sreality_3758346316",
+      "title": "Prodej rodinného domu 178 m², pozemek 2615 m²",
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/malenovice/3758346316",
+      "portal": "sreality",
+      "price": null,
+      "location": "Malenovice",
+      "location_id": "malenovice",
+      "added": "2026-11-02",
+      "price_history": [],
+      "area_m2": 2615,
+      "coordinates": [
+        49.5806027778,
+        18.3948
+      ],
+      "score": 39,
+      "reasons": [
+        "cena neuvedena",
+        "užitná 178 m² ✗",
+        "pozemek 2 615 m² ~",
+        "6 pokojů ~",
+        "obec ✓"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/malenovice/3758346316",
+        "fetched": "2026-11-02",
+        "ok": true,
+        "title": "Prodej rodinného domu 178 m², pozemek 2615 m²",
+        "price": null,
+        "location": "Malenovice",
+        "usable_area": 178,
+        "plot_area": 2615,
+        "built_area": null,
+        "rooms": 6,
+        "disposition": null,
+        "year_built": null,
+        "condition": "velmi dobrý",
+        "construction": "cihlová",
+        "heating": null,
+        "sewer": null,
+        "gas": false,
+        "penb": "B",
+        "agency": null,
+        "ref_number": null,
+        "listed_since": "2026-08-02",
+        "old_price": null,
+        "description": "Nabízíme k prodeji jedinečný soubor nemovitostí v atraktivní lokalitě Malenovice, malebné beskydské obci nacházející se přímo pod vrcholem Lysé hory. Nemovitosti jsou situovány v centru obce a nabízejí krásné výhledy na panorama Beskyd.\n\nNa pozemku o celkové výměře 2 615 m² se nachází:\n\nstarší rodinný dům před rekonstrukcí s již realizovanou novou střešní konstrukcí,\nnovostavba budovy občanské vybavenosti s možností využití pro komfortní bydlení nebo nájemní účely.\nDispozice a výměry\n\nRodinný dům\n\n2 nadzemní podlaží\nzastavěná plocha cca 110 m²\n\nNovostavba\n\npřízemí + podkroví\nzastavěná plocha cca 68 m²\n\nDíky kombinaci dvou samostatných objektů nabízí nemovitost široké možnosti využití – rodinné bydlení spojené s podnikáním, vícegenerační bydlení nebo investici s možností pronájmu novostavby.\n\nMalenovice patří mezi vyhledávané lokality Beskyd díky své výjimečné poloze, okolní přírodě a širokým možnostem sportovního i rekreačního vyžití. Klidné horské prostředí, čistý vzduch a krásné výhledy vytvářejí ideální podmínky pro trvalé bydlení i rekreační využití.\n\nDoporučujeme osobní prohlídku této výjimečné nemovitosti."
       }
     },
     {
