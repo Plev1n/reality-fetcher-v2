@@ -1076,7 +1076,7 @@
   },
   "eurobydleni_10039554": {
     "url": "https://www.eurobydleni.cz/31-os-vl-zahradka-cihlovy-dum/detail/10039554/",
-    "fetched": "2026-12-03",
+    "fetched": "2026-12-04",
     "ok": false,
     "title": null,
     "price": null,
@@ -2423,5 +2423,30 @@
     "listed_since": null,
     "old_price": null,
     "description": null
+  },
+  "bazos_227296382": {
+    "url": "https://reality.bazos.cz/inzerat/227296382/dvougeneracni-dum-lhotka-u-frydku-mistku.php",
+    "fetched": "2026-12-04",
+    "ok": true,
+    "title": "Dvougenerační dům Lhotka u Frýdku - Místku",
+    "price": null,
+    "location": null,
+    "usable_area": 217,
+    "plot_area": 1257,
+    "built_area": null,
+    "rooms": 3,
+    "disposition": "3+1",
+    "year_built": null,
+    "condition": null,
+    "construction": null,
+    "heating": "– kotel na uhlí",
+    "sewer": "septik / jímka",
+    "gas": null,
+    "penb": "G",
+    "agency": null,
+    "ref_number": null,
+    "listed_since": null,
+    "old_price": null,
+    "description": "Prodej rodinného domu 3+1 a 2+1 – Lhotka pod Ondřejníkem Nabízíme k prodeji rodinný dům v atraktivní lokalitě pod Ondřejníkem, v obci Lhotka. Nemovitost je určena k rekonstrukci dle vlastních představ a díky svému dispozičnímu řešení nabízí také možnost dvougeneračního bydlení. Základní informace: Celková plocha pozemku: 1 257 m² Celková užitná plocha: cca 217 m² Užitná plocha obytných podlaží: cca 125 m² NP: dispozice 3+1 (75 m²) NP: dispozice 2+1 (50 m²) Celopodsklepený dům včetně garáže Prostorná terasa s krásným výhledem Plastová okna Ústřední vytápění – kotel na uhlí Veřejný vodovod a vlastní studna Žumpa Vedlejší hospodářská stavba PENB: G Součástí nemovitosti je prostorná zahrada se vzrostlými ovocnými stromy. Velkým benefitem je samotná lokalita, která nabízí klidné bydlení, krásné výhledy a bezprostřední kontakt s beskydskou přírodou. V blízkosti se nachází oblíbené Wellness & Restaurant U Fandy, turistické stezky, cyklotrasy i mateřská škola. Interiér domu můžete změnit a přizpůsobit svým představám. Lokalitu, okolní přírodu a výhledy si však dodatečně nevytvoříte. A právě v tom spočívá kouzlo této nemovitosti. V případě zájmu o bližší informace či osobní prohlídku mě neváhejte kontaktovat. Ráda Vás nemovitostí provedu. 731501476 Mgr. Kateřina Hálková Barbora Blažková REALITY"
   }
 }

@@ -1,128 +1,36 @@
 {
-  "generated": "2026-12-03T18:14:58.752885+00:00",
+  "generated": "2026-12-04T05:57:43.923606+00:00",
   "area": {
     "name": "Frýdek-Místek",
     "slug": "fm"
   },
   "listings": [
     {
-      "id": "sreality_754737228",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 2030 m²",
-      "location": "Paskov",
-      "location_id": "paskov",
-      "coordinates": [
-        49.7317895123593,
-        18.2903709435733
-      ],
-      "area_m2": 2030,
-      "price": 3451000,
-      "price_per_m2": 1700,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/paskov/754737228",
-      "portal": "sreality",
-      "added": "2026-12-03",
-      "updated": "2026-12-03",
-      "price_history": [
-        {
-          "date": "2026-12-03",
-          "price": 3451000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_2906415180",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 2099 m²",
-      "location": "Pstruží",
-      "location_id": "pstruzi",
-      "coordinates": [
-        49.5742741433554,
-        18.3435224049285
-      ],
-      "area_m2": 2099,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/2906415180",
-      "portal": "sreality",
-      "added": "2026-12-03",
-      "updated": "2026-12-03",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_3361497164",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 3000 m²",
-      "location": "Pstruží",
-      "location_id": "pstruzi",
-      "coordinates": [
-        49.5742741433554,
-        18.3435224049285
-      ],
-      "area_m2": 3000,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/3361497164",
-      "portal": "sreality",
-      "added": "2026-12-03",
-      "updated": "2026-12-03",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "realingo_24816090",
+      "id": "bazos_227296382",
       "status": "active",
       "type": "dum",
-      "title": "Rodinny dum, Staříč",
-      "location": "Staříč",
-      "location_id": "staric",
+      "title": "Dvougenerační dům Lhotka u Frýdku - Místku",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
       "coordinates": [
-        49.68,
-        18.26
+        49.6878,
+        18.3498
       ],
       "area_m2": null,
-      "price": null,
+      "price": 4590000,
       "price_per_m2": null,
-      "price_unknown": true,
+      "price_unknown": false,
       "area_unknown": true,
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-staric-staric-moravskoslezsky-kraj/24816090",
-      "portal": "realingo",
-      "added": "2026-12-03",
-      "updated": "2026-12-03",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "eurobydleni_10231083",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Vyjímečný stavební pozemek cca 3000 m2, na polosamotě, s panoramatickým výhledem na Beskydy, Pstruží",
-      "location": "Pstruží",
-      "location_id": "pstruzi",
-      "coordinates": [
-        49.58,
-        18.38
+      "url": "https://reality.bazos.cz/inzerat/227296382/dvougeneracni-dum-lhotka-u-frydku-mistku.php",
+      "portal": "bazos",
+      "added": "2026-12-04",
+      "updated": "2026-12-04",
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price": 4590000
+        }
       ],
-      "area_m2": 3000,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.eurobydleni.cz/vyjimecny-stavebni-pozemek-cca-3000-m2-na-polosamote-s-panoramatickym-vyhledem-na-beskydy-pstruzi/detail/10231083/",
-      "portal": "eurobydleni",
-      "added": "2026-12-03",
-      "updated": "2026-12-03",
-      "price_history": [],
       "removed_date": null
     },
     {
@@ -158,65 +66,29 @@
       "removed_date": null
     },
     {
-      "id": "sreality_4023906380",
+      "id": "sreality_754737228",
       "status": "active",
       "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1201 m²",
+      "title": "Prodej stavebního pozemku 2030 m²",
       "location": "Paskov",
       "location_id": "paskov",
       "coordinates": [
         49.7317895123593,
         18.2903709435733
       ],
-      "area_m2": 1201,
-      "price": 1290000,
-      "price_per_m2": 1074,
+      "area_m2": 2030,
+      "price": 3451000,
+      "price_per_m2": 1700,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/paskov/4023906380",
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/paskov/754737228",
       "portal": "sreality",
-      "added": "2026-11-02",
+      "added": "2026-12-03",
       "updated": "2026-12-03",
       "price_history": [
         {
-          "date": "2026-11-02",
-          "price": 1790000
-        },
-        {
           "date": "2026-12-03",
-          "price": 1290000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_3505721420",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 100 m², pozemek 1385 m²",
-      "location": "Baška",
-      "location_id": "baska",
-      "coordinates": [
-        49.6458471650112,
-        18.3723370201315
-      ],
-      "area_m2": 1385,
-      "price": 4790000,
-      "price_per_m2": 3458,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/baska/3505721420",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-12-03",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 4990000
-        },
-        {
-          "date": "2026-12-03",
-          "price": 4790000
+          "price": 3451000
         }
       ],
       "removed_date": null
@@ -275,6 +147,52 @@
           "price": 3500000
         }
       ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_2906415180",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 2099 m²",
+      "location": "Pstruží",
+      "location_id": "pstruzi",
+      "coordinates": [
+        49.5742741433554,
+        18.3435224049285
+      ],
+      "area_m2": 2099,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/2906415180",
+      "portal": "sreality",
+      "added": "2026-12-03",
+      "updated": "2026-12-03",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3361497164",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 3000 m²",
+      "location": "Pstruží",
+      "location_id": "pstruzi",
+      "coordinates": [
+        49.5742741433554,
+        18.3435224049285
+      ],
+      "area_m2": 3000,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/3361497164",
+      "portal": "sreality",
+      "added": "2026-12-03",
+      "updated": "2026-12-03",
+      "price_history": [],
       "removed_date": null
     },
     {
@@ -2861,6 +2779,38 @@
       "removed_date": null
     },
     {
+      "id": "sreality_4023906380",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1201 m²",
+      "location": "Paskov",
+      "location_id": "paskov",
+      "coordinates": [
+        49.7317895123593,
+        18.2903709435733
+      ],
+      "area_m2": 1201,
+      "price": 1290000,
+      "price_per_m2": 1074,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/paskov/4023906380",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-12-03",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 1790000
+        },
+        {
+          "date": "2026-12-03",
+          "price": 1290000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "sreality_648933452",
       "status": "active",
       "type": "pozemek",
@@ -3158,6 +3108,38 @@
         {
           "date": "2026-12-02",
           "price": 9000000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3505721420",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 100 m², pozemek 1385 m²",
+      "location": "Baška",
+      "location_id": "baska",
+      "coordinates": [
+        49.6458471650112,
+        18.3723370201315
+      ],
+      "area_m2": 1385,
+      "price": 4790000,
+      "price_per_m2": 3458,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/baska/3505721420",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-12-03",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 4990000
+        },
+        {
+          "date": "2026-12-03",
+          "price": 4790000
         }
       ],
       "removed_date": null
@@ -6075,6 +6057,29 @@
       "removed_date": null
     },
     {
+      "id": "realingo_24816090",
+      "status": "active",
+      "type": "dum",
+      "title": "Rodinny dum, Staříč",
+      "location": "Staříč",
+      "location_id": "staric",
+      "coordinates": [
+        49.68,
+        18.26
+      ],
+      "area_m2": null,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": true,
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-staric-staric-moravskoslezsky-kraj/24816090",
+      "portal": "realingo",
+      "added": "2026-12-03",
+      "updated": "2026-12-03",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
       "id": "realingo_24815193",
       "status": "active",
       "type": "dum",
@@ -6342,6 +6347,52 @@
       "removed_date": null
     },
     {
+      "id": "eurobydleni_10039554",
+      "status": "active",
+      "type": "dum",
+      "title": "3+1 os. vl., zahrádka, cihlový dům",
+      "location": "Sedliště",
+      "location_id": "sedliste",
+      "coordinates": [
+        49.7097,
+        18.37
+      ],
+      "area_m2": null,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": true,
+      "url": "https://www.eurobydleni.cz/31-os-vl-zahradka-cihlovy-dum/detail/10039554/",
+      "portal": "eurobydleni",
+      "added": "2026-04-04",
+      "updated": "2026-04-04",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
+      "id": "eurobydleni_10231083",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Vyjímečný stavební pozemek cca 3000 m2, na polosamotě, s panoramatickým výhledem na Beskydy, Pstruží",
+      "location": "Pstruží",
+      "location_id": "pstruzi",
+      "coordinates": [
+        49.58,
+        18.38
+      ],
+      "area_m2": 3000,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.eurobydleni.cz/vyjimecny-stavebni-pozemek-cca-3000-m2-na-polosamote-s-panoramatickym-vyhledem-na-beskydy-pstruzi/detail/10231083/",
+      "portal": "eurobydleni",
+      "added": "2026-12-03",
+      "updated": "2026-12-03",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
       "id": "eurobydleni_10229124",
       "status": "active",
       "type": "pozemek",
@@ -6423,29 +6474,6 @@
           "price": 3250000
         }
       ],
-      "removed_date": null
-    },
-    {
-      "id": "eurobydleni_10039554",
-      "status": "active",
-      "type": "dum",
-      "title": "3+1 os. vl., zahrádka, cihlový dům",
-      "location": "Sedliště",
-      "location_id": "sedliste",
-      "coordinates": [
-        49.7097,
-        18.37
-      ],
-      "area_m2": null,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": true,
-      "url": "https://www.eurobydleni.cz/31-os-vl-zahradka-cihlovy-dum/detail/10039554/",
-      "portal": "eurobydleni",
-      "added": "2026-04-04",
-      "updated": "2026-04-04",
-      "price_history": [],
       "removed_date": null
     },
     {
