@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T16:25:34.527881+00:00",
+  "generated": "2026-12-09T02:02:18.915679+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -10,62 +10,6 @@
     ]
   },
   "matches": [
-    {
-      "id": "realingo_24571523",
-      "title": "Rodinny dum, Pržno",
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-przno/24571523",
-      "portal": "realingo",
-      "price": 5500000,
-      "location": "Pržno",
-      "location_id": "przno",
-      "added": "2026-12-08",
-      "price_history": [
-        {
-          "date": "2026-12-08",
-          "price": 5500000
-        }
-      ],
-      "area_m2": 1375,
-      "coordinates": [
-        49.615180272769,
-        18.364931062637
-      ],
-      "score": 100,
-      "reasons": [
-        "cena 5,50 mil. ✓",
-        "užitná 135 m² ✓",
-        "pozemek 1 375 m² ✓",
-        "5+kk ✓",
-        "obec ✓"
-      ],
-      "match": true,
-      "new": true,
-      "details": {
-        "url": "https://www.realingo.cz/prodej/dum-rodinny-przno/24571523",
-        "fetched": "2026-12-08",
-        "ok": true,
-        "title": "Rodinný dům, 135 m² , Pržno",
-        "price": null,
-        "location": null,
-        "usable_area": 135,
-        "plot_area": 1375,
-        "built_area": 100,
-        "rooms": 5,
-        "disposition": "5+kk",
-        "year_built": null,
-        "condition": "před rekonstrukcí",
-        "construction": null,
-        "heating": "na tuhá paliva",
-        "sewer": "veřejná kanalizace",
-        "gas": null,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": null,
-        "old_price": null,
-        "description": null
-      }
-    },
     {
       "id": "sreality_926474316",
       "title": "Prodej rodinného domu 111 m², pozemek 1456 m²",
@@ -402,6 +346,62 @@
       }
     },
     {
+      "id": "idnes_6b00bdea7012d9ce030b401b",
+      "title": "prodej domu 119 m² s pozemkem 1 806 m²",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/metylovice/6b00bdea7012d9ce030b401b/",
+      "portal": "idnes",
+      "price": 6750000,
+      "location": "Metylovice",
+      "location_id": "metylovice",
+      "added": "2026-12-09",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 6750000
+        }
+      ],
+      "area_m2": 1806,
+      "coordinates": [
+        49.6,
+        18.34
+      ],
+      "score": 84,
+      "reasons": [
+        "cena 6,75 mil. ~",
+        "užitná 119 m² ✓",
+        "pozemek 1 806 m² ~",
+        "4+kk ✓",
+        "obec ✓"
+      ],
+      "match": true,
+      "new": true,
+      "details": {
+        "url": "https://reality.idnes.cz/detail/prodej/dum/metylovice/6b00bdea7012d9ce030b401b/",
+        "fetched": "2026-12-09",
+        "ok": true,
+        "title": "Prodej domu 119 m² s pozemkem 1 806 m²",
+        "price": 6750000,
+        "location": "Metylovice, okres Frýdek-Místek",
+        "usable_area": 119,
+        "plot_area": 1806,
+        "built_area": 119,
+        "rooms": 4,
+        "disposition": "4+kk",
+        "year_built": null,
+        "condition": "ve výstavbě",
+        "construction": "cihlová",
+        "heating": "prostřednictvím tepelného čerpadla a komfortním podlahovým vytápěním",
+        "sewer": "veřejná kanalizace",
+        "gas": null,
+        "penb": "G",
+        "agency": "RK Chlebek",
+        "ref_number": "IDNES-0904",
+        "listed_since": null,
+        "old_price": null,
+        "description": "Prodej rodinného domu 119 m², pozemek 1806 m² Hledáte nové bydlení v klidném prostředí Beskyd, obklopené přírodou a s dostatkem prostoru pro celou rodinu? Právě pro vás může být zajímavou příležitostí tento přízemní rodinný dům o dispozici 4+kk, který se nachází v obci Metylovice, v místní části Metylovičky. Dům je situován na pozemku o celkové výměře 1 806 m² a nabízí užitnou plochu 91 m². Díky přízemnímu řešení je bydlení praktické a pohodlné pro rodiny s dětmi i pro ty, kteří preferují život bez schodiště. Dominantou domu je prostorný obývací pokoj propojený s kuchyňským koutem, který vytváří přirozené centrum rodinného života. Dále jsou k dispozici tři samostatné pokoje, které lze využít jako ložnici, dětské pokoje či pracovnu. Součástí projektu je koupelna s vanou, sprchovým koutem a WC a dále také samostatná toaleta situovaná u zádveří. Přístup k pozemku je zajištěn po obecní příjezdové komunikaci. Projektová dokumentace počítá s moderním způsobem vytápění prostřednictvím tepelného čerpadla a komfortním podlahovým vytápěním. Atmosféru domova může doplnit také krbová kamna. Ohřev teplé vody je navržen prostřednictvím elektrického bojleru. Okna jsou navržena plastová, antracitové barvy z vnější strany a bílé barvy z vnitřní strany. Velkou předností této nabídky je pozemek o výměře 1 806 m², který poskytuje dostatek prostoru pro zahradu, odpočinkovou zónu, dětské zázemí nebo další využití podle představ budoucích majitelů. Metylovičky jsou vyhledávanou lokalitou pro ty, kteří chtějí žít v příjemném venkovském prostředí, mít kolem sebe přírodu a zároveň zůstat v rozumném dosahu občanské vybavenosti a měst Frýdek-Místek a Frýdlant nad Ostravicí. Okolní krajina s výhledy na beskydské kopce nabízí ideální podmínky pro procházky, cyklistiku i další volnočasové aktivity. Kupní cena odpovídá domu v jeho aktuálním stavu rozestavěnosti. Pro zájemce, kteří preferují bydlení dokončené bez nutnosti zajišťovat další stavební práce, je po individuální dohodě s prodávajícím možné sjednat také dokončení domu. Rozsah a podmínky dokončovacích prací budou předmětem vzájemné dohody. Pokud hledáte rodinné bydlení s velkým pozemkem v krásném prostředí podhůří Beskyd, neváhejte mě kontaktovat. Rád vám poskytnu bližší informace a domluvím osobní prohlídku."
+      }
+    },
+    {
       "id": "sreality_546926668",
       "title": "Prodej rodinného domu 94 m², pozemek 1126 m²",
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydlant-nad-ostravici/546926668",
@@ -557,62 +557,6 @@
         "listed_since": null,
         "old_price": null,
         "description": null
-      }
-    },
-    {
-      "id": "sreality_4043333708",
-      "title": "Prodej rodinného domu 140 m², pozemek 1050 m²",
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/baska/4043333708",
-      "portal": "sreality",
-      "price": 4599000,
-      "location": "Baška",
-      "location_id": "baska",
-      "added": "2026-12-08",
-      "price_history": [
-        {
-          "date": "2026-12-08",
-          "price": 4599000
-        }
-      ],
-      "area_m2": 1050,
-      "coordinates": [
-        49.6458471650112,
-        18.3723370201315
-      ],
-      "score": 80,
-      "reasons": [
-        "cena 4,60 mil. ~",
-        "užitná 140 m² ✓",
-        "pozemek 1 050 m² ✓",
-        "5 pokojů ✓",
-        "obec ✓"
-      ],
-      "match": true,
-      "new": true,
-      "details": {
-        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/baska/4043333708",
-        "fetched": "2026-12-08",
-        "ok": true,
-        "title": "Prodej rodinného domu 140 m², pozemek 1050 m²",
-        "price": 4599000,
-        "location": "Baška",
-        "usable_area": 140,
-        "plot_area": 1050,
-        "built_area": 112,
-        "rooms": 5,
-        "disposition": null,
-        "year_built": 1960,
-        "condition": "dobrý",
-        "construction": "smíšená",
-        "heating": "plynový kotel",
-        "sewer": "veřejná kanalizace",
-        "gas": true,
-        "penb": "G",
-        "agency": null,
-        "ref_number": "0917",
-        "listed_since": "2026-12-08",
-        "old_price": null,
-        "description": "Nabízíme k prodeji prostorný rodinný dům o užitné ploše 140 m² v oblíbené a vyhledávané lokalitě obce Baška, nedaleko Frýdku-Místku.\r\n\r\nNemovitost se nachází v původním stavu a je určena k celkové rekonstrukci, což novému majiteli nabízí ideální příležitost vytvořit si bydlení přesně podle vlastních představ a potřeb.\r\n\r\nVelkou předností domu je prostorná zahrada, dvojgaráž, celkové podsklepení a možnost úpravy na dvougenerační bydlení.\r\n\r\nDispozice domu\r\n\r\n1.⁠ ⁠nadzemní podlaží:\r\n\r\n•⁠  ⁠Zádveří a vstupní chodba\r\n•⁠  ⁠Samostatná kuchyň\r\n•⁠  ⁠Obývací pokoj s možností umístění krbových kamen\r\n•⁠  ⁠Další samostatný pokoj\r\n•⁠  ⁠Koupelna s WC\r\n\r\n2.⁠ ⁠nadzemní podlaží:\r\n\r\n•⁠  ⁠Tři samostatné pokoje\r\n•⁠  ⁠Prostor s možností vybudování druhé kuchyně\r\n\r\nDíky dispozičnímu řešení nabízí nemovitost zajímavý potenciál pro dvougenerační bydlení, případně vytvoření dvou samostatných obytných částí.\r\n\r\nDům je celopodsklepený, což poskytuje dostatek prostoru pro skladování, technické zázemí, dílnu nebo další využití podle potřeb nového majitele.\r\n\r\nSoučástí nemovitosti je také garáž s parkováním pro dva automobily.\r\n\r\nZahrada a lokalita\r\n\r\nK domu náleží rozlehlá zahrada, která poskytuje dostatek prostoru pro relaxaci, rodinné aktivity, zahradničení nebo vybudování příjemného venkovního posezení.\r\n\r\nObec Baška patří mezi vyhledávané lokality díky kombinaci klidného bydlení, blízkosti přírody a výborné dostupnosti do Frýdku-Místku. Okolí nabízí možnosti procházek, cykloturistiky i rekreace u přehrady Baška. Výhodou je rovněž dobrá dostupnost směrem do Beskyd.\r\n\r\nTato nemovitost je ideální volbou pro zájemce, kteří hledají prostorný rodinný dům s velkým pozemkem, potenciálem dvougeneračního bydlení a možností rekonstrukce podle vlastních představ.\r\n\r\nPro více informací nebo sjednání osobní prohlídky mě neváhejte kontaktovat. Rád vás nemovitostí osobně provedu."
       }
     },
     {
@@ -832,6 +776,61 @@
         "listed_since": "2026-10-19",
         "old_price": null,
         "description": "Ve výhradním zastoupení majitele nabízíme k prodeji rodinný dům se zahradou v centru obce Baška u Frýdku-Místku, situovaný na rovinatém pozemku o celkové výměře 1 385 m².\r\nPředností této nabídky je spojení velkého pozemku, přímo v centru obce a současně dobré dostupnosti do okolních měst i nedalekých Beskyd.\r\n\r\nPozemek tvoří 416 m² zastavěné plochy a nádvoří a 969 m² zahrady, celkem tedy 1 385 m².\r\nSoučástí pozemku je rodinný dům a navazující vedlejší stavby (garáž, dílna). Dům se nachází ve slepé, neprůjezdné ulici, přitom v dosahu běžné občanské vybavenosti.\r\n\r\nStávající rodinný dům je určen ke kompletní rekonstrukci. Je potřeba počítat s celkovou obnovou technického stavu, zejména rozvodů a napojení elektřiny, vody a kanalizace, dále s výměnou oken, dveří, s opravou a zateplením střechy, a s dalšími stavebními zásahy. Na hranici pozemku je přiveden plyn, takže lze vybudovat do domu přípojku.\r\nSoučástí domu je také půdní prostor, který dnes slouží pouze jako sklad. Při kompletní rekonstrukci se nabízí možnost její přestavby a tím rozšíření obytné části domu o další místnosti. Konkrétní rozsah využití podkroví bude záviset na stavebně-technickém posouzení konstrukcí, dispozičním řešení a splnění příslušných stavebních požadavků.\r\n\r\nPrávě tento stav nemovitosti (ke kompletní rekonstrukci) však dává možnost pojmout budoucí bydlení skutečně od základu podle vlastních představ – bez nutnosti přizpůsobovat se stávající dispozici domu a z toho plynoucích kompromisů.\r\nTakže alternativou k rekonstrukci, může být i rozhodnutí o odstranění stávajícího domu a realizaci nového rodinného domu. Nemovitost se podle aktuálního Územního plánu nachází v ploše SV – smíšené obytné venkovské, kde jsou rodinné domy hlavním způsobem využití. Konkrétní nový stavební záměr by však podléhal příslušnému povolovacímu procesu a posouzení místních regulativů a ochranných pásem.\r\n\r\nVýhodou nabízené nemovitosti je samotná poloha v centru obce. V obci je dostupná obvyklá občanská vybavenost – obecní úřad, základní škola, mateřská škola, knihovna, obchod, praktický lékař a další běžné služby.\r\nObec Baška zároveň nabízí velmi dobrou polohu mezi Frýdkem-Místkem a Beskydami. Rychle dostupný je nejen Frýdek-Místek, ale také Frýdlant nad Ostravicí, nebo další oblíbené podhorské lokality, Čeladná a Ostravice.\r\nNedaleko pozemku se nachází oblíbená rekreační oblast - vodní nádrž Baška, vhodná ke koupání a vodním sportům. Procházky, nebo cykloturistika v okolí řeky Ostravice, která protéká obcí je dalším bonusem této lokality a během několika minut jízdy se dostanete přímo do Beskyd.\r\n\r\nTato nemovitost proto dává smysl především tomu, kdo nehledá hotový dům, ale zajímavé místo a dostatek prostoru, kde bude mít možnost vytvořit si budoucí bydlení přesně podle vlastních představ."
+      }
+    },
+    {
+      "id": "idnes_6b1803c6e8c7af5c0f09bc9c",
+      "title": "prodej domu 140 m² s pozemkem 1 050 m²",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/baska/6b1803c6e8c7af5c0f09bc9c/",
+      "portal": "idnes",
+      "price": 4599000,
+      "location": "Baška",
+      "location_id": "baska",
+      "added": "2026-12-09",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 4599000
+        }
+      ],
+      "area_m2": 1050,
+      "coordinates": [
+        49.6422,
+        18.3553
+      ],
+      "score": 75,
+      "reasons": [
+        "cena 4,60 mil. ~",
+        "užitná 140 m² ✓",
+        "pozemek 1 050 m² ✓",
+        "obec ✓"
+      ],
+      "match": true,
+      "new": true,
+      "details": {
+        "url": "https://reality.idnes.cz/detail/prodej/dum/baska/6b1803c6e8c7af5c0f09bc9c/",
+        "fetched": "2026-12-09",
+        "ok": true,
+        "title": "Prodej domu 140 m² s pozemkem 1 050 m²",
+        "price": 4599000,
+        "location": "Baška, okres Frýdek-Místek",
+        "usable_area": 140,
+        "plot_area": 1050,
+        "built_area": 112,
+        "rooms": null,
+        "disposition": null,
+        "year_built": 1960,
+        "condition": "dobrý stav",
+        "construction": "smíšená",
+        "heating": null,
+        "sewer": "veřejná kanalizace",
+        "gas": null,
+        "penb": "G",
+        "agency": "RK Chlebek",
+        "ref_number": "IDNES-0917",
+        "listed_since": null,
+        "old_price": null,
+        "description": "Prodej rodinného domu 160 m², pozemek 1050m² Baška, Frýdek-Místek Nabízíme k prodeji prostorný rodinný dům o užitné ploše 140 m² v oblíbené a vyhledávané lokalitě obce Baška, nedaleko Frýdku-Místku. Nemovitost se nachází v původním stavu a je určena k celkové rekonstrukci, což novému majiteli nabízí ideální příležitost vytvořit si bydlení přesně podle vlastních představ a potřeb. Velkou předností domu je prostorná zahrada, dvojgaráž, celkové podsklepení a možnost úpravy na dvougenerační bydlení. Dispozice domu 1. ⁠ ⁠nadzemní podlaží: •⁠ ⁠Zádveří a vstupní chodba •⁠ ⁠Samostatná kuchyň •⁠ ⁠Obývací pokoj s možností umístění krbových kamen •⁠ ⁠Další samostatný pokoj •⁠ ⁠Koupelna s WC 2. ⁠ ⁠nadzemní podlaží: •⁠ ⁠Tři samostatné pokoje •⁠ ⁠Prostor s možností vybudování druhé kuchyně Díky dispozičnímu řešení nabízí nemovitost zajímavý potenciál pro dvougenerační bydlení, případně vytvoření dvou samostatných obytných částí. Dům je celopodsklepený, což poskytuje dostatek prostoru pro skladování, technické zázemí, dílnu nebo další využití podle potřeb nového majitele. Součástí nemovitosti je také garáž s parkováním pro dva automobily. Zahrada a lokalita K domu náleží rozlehlá zahrada, která poskytuje dostatek prostoru pro relaxaci, rodinné aktivity, zahradničení nebo vybudování příjemného venkovního posezení. Obec Baška patří mezi vyhledávané lokality díky kombinaci klidného bydlení, blízkosti přírody a výborné dostupnosti do Frýdku-Místku. Okolí nabízí možnosti procházek, cykloturistiky i rekreace u přehrady Baška. Výhodou je rovněž dobrá dostupnost směrem do Beskyd. Tato nemovitost je ideální volbou pro zájemce, kteří hledají prostorný rodinný dům s velkým pozemkem, potenciálem dvougeneračního bydlení a možností rekonstrukce podle vlastních představ. Pro více informací nebo sjednání osobní prohlídky mě neváhejte kontaktovat. Rád vás nemovitostí osobně provedu."
       }
     },
     {
@@ -1336,62 +1335,6 @@
         "listed_since": "2026-09-14",
         "old_price": null,
         "description": "ROYAL VISION Reality exkluzivně nabízí k prodeji rodinný dům v obci Žabeň s velkorysým pozemkem o celkové výměře 2 612 m².\r\n\r\nRozlehlý pozemek nabízí nejen prostor pro vlastní bydlení a zahradu, ale také potenciál získat část kupní ceny zpět. Dle územního plánu je zařazen do ploch smíšených obytných všeobecných, a proto stojí za prověření možnost oddělení a následného prodeje jeho části – například pro financování rekonstrukce domu. Konkrétní možnosti rozdělení a dalšího využití pozemku bude potřeba konzultovat s projektantem a příslušnými úřady.\r\n\r\nDům má užitnou plochu přibližně 92 m² nabízí kuchyni, tři pokoje, koupelnu s WC, verandu, kotelnu a půdní prostor. Jeho atmosféru dotvářejí klenbové stropy. Na pozemku se nachází také hospodářská budova, která v budoucnu může sloužit jako dílna, sklad nebo klidně místo pro relaxaci.\r\n\r\nDům i vedlejší stavba jsou určeny k celkové rekonstrukci, díky čemuž si nový majitel může nemovitost upravit podle vlastních představ. V roce 2011 byla vyměněna okna za plastová a v následujících letech došlo k modernizaci části technického vybavení domu včetně elektřiny, radiátorů a kotle.\r\n\r\nVelkou předností je rovinatý a oplocený pozemek, který nabízí dostatek prostoru pro zahradu, odpočinek i další využití. Dům je napojen na elektřinu, vodovod a kanalizaci, k dispozici je také studna na užitkovou vodu.\r\n\r\nŽabeň nabízí klidné venkovské bydlení s dobrou dostupností do Frýdku-Místku a Ostravy. Přímo v obci se nachází mateřská a základní škola, sportovní hala, kulturní dům, knihovna a restaurace.\r\n\r\nNemovitost je vhodná pro zájemce, kteří hledají dům s velkým pozemkem a potenciálem vytvořit si bydlení podle vlastních představ. Pro více informací nebo sjednání prohlídky mě neváhejte kontaktovat.\r\n\r\nPoužité vizualizace znázorňují, jak může nemovitost vypadat po rekonstrukci. Půdorys i uvedené rozměry jsou orientační. Průkaz energetické náročnosti budovy se připravuje, proto je nemovitost prozatím inzerována v energetické třídě G."
-      }
-    },
-    {
-      "id": "sreality_4256657484",
-      "title": "Prodej rodinného domu 91 m², pozemek 1806 m²",
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/metylovice/4256657484",
-      "portal": "sreality",
-      "price": 6750000,
-      "location": "Metylovice",
-      "location_id": "metylovice",
-      "added": "2026-11-20",
-      "price_history": [
-        {
-          "date": "2026-11-20",
-          "price": 6750000
-        }
-      ],
-      "area_m2": 1806,
-      "coordinates": [
-        49.6066588043964,
-        18.3391167574802
-      ],
-      "score": 60,
-      "reasons": [
-        "cena 6,75 mil. ~",
-        "užitná 91 m² ~",
-        "pozemek 1 806 m² ~",
-        "4 pokoje ✓",
-        "obec ✓"
-      ],
-      "match": true,
-      "new": true,
-      "details": {
-        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/metylovice/4256657484",
-        "fetched": "2026-11-20",
-        "ok": true,
-        "title": "Prodej rodinného domu 91 m², pozemek 1806 m²",
-        "price": 6750000,
-        "location": "Metylovice",
-        "usable_area": 91,
-        "plot_area": 1806,
-        "built_area": 119,
-        "rooms": 4,
-        "disposition": null,
-        "year_built": null,
-        "condition": "ve výstavbě",
-        "construction": "cihlová",
-        "heating": "tepelné čerpadlo, krbová kamna",
-        "sewer": "veřejná kanalizace",
-        "gas": false,
-        "penb": "G",
-        "agency": null,
-        "ref_number": "0904",
-        "listed_since": "2026-11-20",
-        "old_price": null,
-        "description": "Hledáte nové bydlení v klidném prostředí Beskyd, obklopené přírodou a s dostatkem prostoru pro celou rodinu? Právě pro vás může být zajímavou příležitostí tento přízemní rodinný dům o dispozici 4+kk, který se nachází v obci Metylovice, v místní části Metylovičky.\r\n\r\nDům je situován na pozemku o celkové výměře 1 806 m² a nabízí užitnou plochu 91 m². Díky přízemnímu řešení je bydlení praktické a pohodlné pro rodiny s dětmi i pro ty, kteří preferují život bez schodiště. Dominantou domu je prostorný obývací pokoj propojený s kuchyňským koutem, který vytváří přirozené centrum rodinného života. Dále jsou k dispozici tři samostatné pokoje, které lze využít jako ložnici, dětské pokoje či pracovnu. Součástí projektu je koupelna s vanou, sprchovým koutem a WC a dále také samostatná toaleta situovaná u zádveří.\r\n\r\nPřístup k pozemku je zajištěn po obecní příjezdové komunikaci.\r\n\r\nProjektová dokumentace počítá s moderním způsobem vytápění prostřednictvím tepelného čerpadla a komfortním podlahovým vytápěním. Atmosféru domova může doplnit také krbová kamna. Ohřev teplé vody je navržen prostřednictvím elektrického bojleru. Okna jsou navržena plastová, antracitové barvy z vnější strany a bílé barvy z vnitřní strany.\r\n\r\nVelkou předností této nabídky je pozemek o výměře 1 806 m², který poskytuje dostatek prostoru pro zahradu, odpočinkovou zónu, dětské zázemí nebo další využití podle představ budoucích majitelů. Metylovičky jsou vyhledávanou lokalitou pro ty, kteří chtějí žít v příjemném venkovském prostředí, mít kolem sebe přírodu a zároveň zůstat v rozumném dosahu občanské vybavenosti a měst Frýdek-Místek a Frýdlant nad Ostravicí. Okolní krajina s výhledy na beskydské kopce nabízí ideální podmínky pro procházky, cyklistiku i další volnočasové aktivity.\r\n\r\nKupní cena odpovídá domu v jeho aktuálním stavu rozestavěnosti. Pro zájemce, kteří preferují bydlení dokončené bez nutnosti zajišťovat další stavební práce, je po individuální dohodě s prodávajícím možné sjednat také dokončení domu. Rozsah a podmínky dokončovacích prací budou předmětem vzájemné dohody.\r\n\r\nPokud hledáte rodinné bydlení s velkým pozemkem v krásném prostředí podhůří Beskyd, neváhejte mě kontaktovat. Rád vám poskytnu bližší informace a domluvím osobní prohlídku."
       }
     },
     {
@@ -2394,19 +2337,18 @@
     }
   ],
   "new_ids": [
-    "realingo_24571523",
     "sreality_3182166860",
     "sreality_700936268",
     "sreality_3347513420",
     "bazos_227457781",
+    "idnes_6b00bdea7012d9ce030b401b",
     "sreality_546926668",
     "sreality_316694604",
     "realingo_23940324",
-    "sreality_4043333708",
     "sreality_47013964",
+    "idnes_6b1803c6e8c7af5c0f09bc9c",
     "sreality_1806041164",
     "sreality_2665635916",
-    "sreality_4256657484",
     "sreality_4291555404"
   ],
   "notified_ids": [
