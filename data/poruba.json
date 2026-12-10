@@ -1,10 +1,38 @@
 {
-  "generated": "2026-12-09T18:57:46.537391+00:00",
+  "generated": "2026-12-10T06:26:06.502407+00:00",
   "area": {
     "name": "Ostrava-Poruba",
     "slug": "poruba"
   },
   "listings": [
+    {
+      "id": "sreality_2155962444",
+      "status": "active",
+      "type": "byt",
+      "title": "Prodej bytu 1+1 39 m²",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.8344749849391,
+        18.1841650197857
+      ],
+      "area_m2": 139,
+      "price": 3450000,
+      "price_per_m2": 24820,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/2155962444",
+      "portal": "sreality",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "price_history": [
+        {
+          "date": "2026-12-10",
+          "price": 3450000
+        }
+      ],
+      "removed_date": null
+    },
     {
       "id": "sreality_1026818124",
       "status": "active",
