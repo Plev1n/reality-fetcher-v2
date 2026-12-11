@@ -1,130 +1,38 @@
 {
-  "generated": "2026-12-10T20:45:45.754614+00:00",
+  "generated": "2026-12-11T08:14:54.162181+00:00",
   "area": {
     "name": "Ostrava-Poruba",
     "slug": "poruba"
   },
   "listings": [
     {
-      "id": "bazos_227439349",
+      "id": "sreality_1745477708",
       "status": "active",
       "type": "byt",
-      "title": "Světlý byt 3+kk po rekonstrukci, cihla - Ostrava Poruba",
+      "title": "Prodej bytu 3+1 65 m²",
       "location": "Ostrava-Poruba",
       "location_id": "poruba",
       "coordinates": [
-        49.8361,
-        18.1694
+        49.8460944194344,
+        18.1771948692754
       ],
-      "area_m2": 49,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://reality.bazos.cz/inzerat/227439349/svetly-byt-3kk-po-rekonstrukci-cihla-ostrava-poruba.php",
-      "portal": "bazos",
-      "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "bazos_227243322",
-      "status": "active",
-      "type": "byt",
-      "title": "Prodej bytu 4+kk, 97 m², Ostrava, ul. 17. listopadu",
-      "location": "Ostrava-Poruba",
-      "location_id": "poruba",
-      "coordinates": [
-        49.8361,
-        18.1694
-      ],
-      "area_m2": 97,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://reality.bazos.cz/inzerat/227243322/prodej-bytu-4kk-97-m-ostrava-ul-17-listopadu.php",
-      "portal": "bazos",
-      "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "bazos_226843840",
-      "status": "active",
-      "type": "byt",
-      "title": "Byt 1+1",
-      "location": "Ostrava-Poruba",
-      "location_id": "poruba",
-      "coordinates": [
-        49.8361,
-        18.1694
-      ],
-      "area_m2": null,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": true,
-      "url": "https://reality.bazos.cz/inzerat/226843840/byt-11.php",
-      "portal": "bazos",
-      "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "bazos_226354473",
-      "status": "active",
-      "type": "byt",
-      "title": "Byt 2+1 Ostrava-Poruba",
-      "location": "Ostrava-Poruba",
-      "location_id": "poruba",
-      "coordinates": [
-        49.8361,
-        18.1694
-      ],
-      "area_m2": null,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": true,
-      "url": "https://reality.bazos.cz/inzerat/226354473/byt-21-ostrava-poruba.php",
-      "portal": "bazos",
-      "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_365215820",
-      "status": "active",
-      "type": "byt",
-      "title": "Prodej bytu 2+1 60 m²",
-      "location": "Ostrava-Poruba",
-      "location_id": "poruba",
-      "coordinates": [
-        49.8287983460238,
-        18.1791129181563
-      ],
-      "area_m2": 160,
-      "price": 3399000,
-      "price_per_m2": 21244,
+      "area_m2": 165,
+      "price": 3340000,
+      "price_per_m2": 20242,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/365215820",
+      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/1745477708",
       "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-12-10",
+      "added": "2026-11-03",
+      "updated": "2026-11-28",
       "price_history": [
         {
-          "date": "2026-11-02",
-          "price": 3499000
+          "date": "2026-11-03",
+          "price": 3540000
         },
         {
-          "date": "2026-12-10",
-          "price": 3399000
+          "date": "2026-11-28",
+          "price": 3340000
         }
       ],
       "removed_date": null
@@ -269,33 +177,33 @@
       "removed_date": null
     },
     {
-      "id": "sreality_1745477708",
+      "id": "sreality_365215820",
       "status": "active",
       "type": "byt",
-      "title": "Prodej bytu 3+1 65 m²",
+      "title": "Prodej bytu 2+1 60 m²",
       "location": "Ostrava-Poruba",
       "location_id": "poruba",
       "coordinates": [
-        49.8460944194344,
-        18.1771948692754
+        49.8287983460238,
+        18.1791129181563
       ],
-      "area_m2": 165,
-      "price": 3340000,
-      "price_per_m2": 20242,
+      "area_m2": 160,
+      "price": 3399000,
+      "price_per_m2": 21244,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/1745477708",
+      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/365215820",
       "portal": "sreality",
-      "added": "2026-11-03",
-      "updated": "2026-11-28",
+      "added": "2026-11-02",
+      "updated": "2026-12-10",
       "price_history": [
         {
-          "date": "2026-11-03",
-          "price": 3540000
+          "date": "2026-11-02",
+          "price": 3499000
         },
         {
-          "date": "2026-11-28",
-          "price": 3340000
+          "date": "2026-12-10",
+          "price": 3399000
         }
       ],
       "removed_date": null
@@ -621,54 +529,95 @@
       "removed_date": null
     },
     {
-      "id": "rksting_137258",
+      "id": "bazos_227439349",
       "status": "active",
       "type": "byt",
-      "title": "Prodej bytu 3+1",
+      "title": "Světlý byt 3+kk po rekonstrukci, cihla - Ostrava Poruba",
       "location": "Ostrava-Poruba",
       "location_id": "poruba",
       "coordinates": [
         49.8361,
         18.1694
       ],
-      "area_m2": 68,
+      "area_m2": 49,
       "price": null,
       "price_per_m2": null,
       "price_unknown": true,
       "area_unknown": false,
-      "url": "https://www.rksting.cz/prodej-byty-ostrava-poruba-137258/",
-      "portal": "rksting",
-      "added": "2026-12-07",
-      "updated": "2026-12-07",
+      "url": "https://reality.bazos.cz/inzerat/227439349/svetly-byt-3kk-po-rekonstrukci-cihla-ostrava-poruba.php",
+      "portal": "bazos",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
       "price_history": [],
       "removed_date": null
     },
     {
-      "id": "rksting_136764",
+      "id": "bazos_227243322",
       "status": "active",
       "type": "byt",
-      "title": "Prodej bytu 1+1",
+      "title": "Prodej bytu 4+kk, 97 m², Ostrava, ul. 17. listopadu",
       "location": "Ostrava-Poruba",
       "location_id": "poruba",
       "coordinates": [
         49.8361,
         18.1694
       ],
-      "area_m2": 36,
-      "price": 2640000,
-      "price_per_m2": 73333,
-      "price_unknown": false,
+      "area_m2": 97,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
       "area_unknown": false,
-      "url": "https://www.rksting.cz/prodej-byty-ostrava-poruba-136764/",
-      "portal": "rksting",
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "price_history": [
-        {
-          "date": "2026-11-23",
-          "price": 2640000
-        }
+      "url": "https://reality.bazos.cz/inzerat/227243322/prodej-bytu-4kk-97-m-ostrava-ul-17-listopadu.php",
+      "portal": "bazos",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
+      "id": "bazos_226843840",
+      "status": "active",
+      "type": "byt",
+      "title": "Byt 1+1",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.8361,
+        18.1694
       ],
+      "area_m2": null,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": true,
+      "url": "https://reality.bazos.cz/inzerat/226843840/byt-11.php",
+      "portal": "bazos",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
+      "id": "bazos_226354473",
+      "status": "active",
+      "type": "byt",
+      "title": "Byt 2+1 Ostrava-Poruba",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.8361,
+        18.1694
+      ],
+      "area_m2": null,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": true,
+      "url": "https://reality.bazos.cz/inzerat/226354473/byt-21-ostrava-poruba.php",
+      "portal": "bazos",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "price_history": [],
       "removed_date": null
     },
     {
@@ -6988,6 +6937,57 @@
         }
       ],
       "removed_date": "2026-12-08"
+    },
+    {
+      "id": "rksting_137258",
+      "status": "removed",
+      "type": "byt",
+      "title": "Prodej bytu 3+1",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.8361,
+        18.1694
+      ],
+      "area_m2": 68,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.rksting.cz/prodej-byty-ostrava-poruba-137258/",
+      "portal": "rksting",
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "price_history": [],
+      "removed_date": "2026-12-11"
+    },
+    {
+      "id": "rksting_136764",
+      "status": "removed",
+      "type": "byt",
+      "title": "Prodej bytu 1+1",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.8361,
+        18.1694
+      ],
+      "area_m2": 36,
+      "price": 2640000,
+      "price_per_m2": 73333,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.rksting.cz/prodej-byty-ostrava-poruba-136764/",
+      "portal": "rksting",
+      "added": "2026-11-23",
+      "updated": "2026-11-23",
+      "price_history": [
+        {
+          "date": "2026-11-23",
+          "price": 2640000
+        }
+      ],
+      "removed_date": "2026-12-11"
     }
   ]
 }
