@@ -1,34 +1,38 @@
 {
-  "generated": "2026-12-12T20:34:59.371179+00:00",
+  "generated": "2026-12-13T06:33:34.651798+00:00",
   "area": {
     "name": "Frýdek-Místek",
     "slug": "fm"
   },
   "listings": [
     {
-      "id": "idnes_6a577ae7bdebb323db0cbd4a",
+      "id": "sreality_1772712012",
       "status": "active",
       "type": "dum",
-      "title": "prodej domu 140 m² s pozemkem 1 254 m²",
-      "location": "Malenovice",
-      "location_id": "malenovice",
+      "title": "Prodej rodinného domu 148 m², pozemek 781 m²",
+      "location": "Dobrá",
+      "location_id": "dobra",
       "coordinates": [
-        49.61,
-        18.44
+        49.675446,
+        18.405658
       ],
-      "area_m2": 1254,
-      "price": 8600000,
-      "price_per_m2": 6858,
+      "area_m2": 781,
+      "price": 7290000,
+      "price_per_m2": 9334,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://reality.idnes.cz/detail/prodej/dum/malenovice/6a577ae7bdebb323db0cbd4a/",
-      "portal": "idnes",
-      "added": "2026-12-12",
-      "updated": "2026-12-12",
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/dobra/1772712012",
+      "portal": "sreality",
+      "added": "2026-11-10",
+      "updated": "2026-12-13",
       "price_history": [
         {
-          "date": "2026-12-12",
-          "price": 8600000
+          "date": "2026-11-10",
+          "price": 7500000
+        },
+        {
+          "date": "2026-12-13",
+          "price": 7290000
         }
       ],
       "removed_date": null
@@ -1464,62 +1468,6 @@
         {
           "date": "2026-11-09",
           "price": 4490000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_1304978252",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1025 m²",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6853688105877,
-        18.3483797447825
-      ],
-      "area_m2": 1025,
-      "price": 3225000,
-      "price_per_m2": 3146,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1304978252",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3225000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_1070097228",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1028 m²",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6853688105877,
-        18.3483797447825
-      ],
-      "area_m2": 1028,
-      "price": 3235000,
-      "price_per_m2": 3147,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1070097228",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3235000
         }
       ],
       "removed_date": null
@@ -2978,6 +2926,38 @@
       "removed_date": null
     },
     {
+      "id": "sreality_1508192332",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 92 m², pozemek 2612 m²",
+      "location": "Žabeň",
+      "location_id": "zaben",
+      "coordinates": [
+        49.708779900753,
+        18.304210029374
+      ],
+      "area_m2": 2612,
+      "price": 6490000,
+      "price_per_m2": 2485,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/zaben/1508192332",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-04",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 6790000
+        },
+        {
+          "date": "2026-11-04",
+          "price": 6490000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "sreality_3347513420",
       "status": "active",
       "type": "dum",
@@ -3683,6 +3663,34 @@
       "removed_date": null
     },
     {
+      "id": "sreality_687284300",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 140 m², pozemek 1254 m²",
+      "location": "Malenovice",
+      "location_id": "malenovice",
+      "coordinates": [
+        49.5810239618137,
+        18.386482320413087
+      ],
+      "area_m2": 1254,
+      "price": 8600000,
+      "price_per_m2": 6858,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/malenovice/687284300",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 8600000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "sreality_47013964",
       "status": "active",
       "type": "dum",
@@ -3703,38 +3711,6 @@
       "added": "2026-12-03",
       "updated": "2026-12-03",
       "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_1508192332",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 92 m², pozemek 2612 m²",
-      "location": "Žabeň",
-      "location_id": "zaben",
-      "coordinates": [
-        49.708779900753,
-        18.304210029374
-      ],
-      "area_m2": 2612,
-      "price": 6490000,
-      "price_per_m2": 2485,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/zaben/1508192332",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-04",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 6790000
-        },
-        {
-          "date": "2026-11-04",
-          "price": 6490000
-        }
-      ],
       "removed_date": null
     },
     {
@@ -3890,6 +3866,62 @@
       "removed_date": null
     },
     {
+      "id": "sreality_4256657484",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 91 m², pozemek 1806 m²",
+      "location": "Metylovice",
+      "location_id": "metylovice",
+      "coordinates": [
+        49.6066588043964,
+        18.3391167574802
+      ],
+      "area_m2": 1806,
+      "price": 6750000,
+      "price_per_m2": 3738,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/metylovice/4256657484",
+      "portal": "sreality",
+      "added": "2026-11-20",
+      "updated": "2026-11-20",
+      "price_history": [
+        {
+          "date": "2026-11-20",
+          "price": 6750000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3524976716",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 166 m², pozemek 800 m²",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6848112444741,
+        18.3705580463198
+      ],
+      "area_m2": 800,
+      "price": 7500000,
+      "price_per_m2": 9375,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/3524976716",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 7500000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "sreality_1752183372",
       "status": "active",
       "type": "dum",
@@ -3910,6 +3942,34 @@
       "added": "2026-11-02",
       "updated": "2026-11-02",
       "price_history": [],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1874301004",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 91 m², pozemek 812 m²",
+      "location": "Metylovice",
+      "location_id": "metylovice",
+      "coordinates": [
+        49.6066588043964,
+        18.3391167574802
+      ],
+      "area_m2": 812,
+      "price": 9890000,
+      "price_per_m2": 12180,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/metylovice/1874301004",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 9890000
+        }
+      ],
       "removed_date": null
     },
     {
@@ -4127,34 +4187,6 @@
       "removed_date": null
     },
     {
-      "id": "sreality_1544921932",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 198 m², pozemek 986 m²",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6615381,
-        18.3311289
-      ],
-      "area_m2": 986,
-      "price": 9900000,
-      "price_per_m2": 10041,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/1544921932",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 9900000
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "sreality_2260537420",
       "status": "active",
       "type": "dum",
@@ -4346,34 +4378,6 @@
       "removed_date": null
     },
     {
-      "id": "idnes_6b00bdea7012d9ce030b401b",
-      "status": "active",
-      "type": "dum",
-      "title": "prodej domu 119 m² s pozemkem 1 806 m²",
-      "location": "Metylovice",
-      "location_id": "metylovice",
-      "coordinates": [
-        49.6,
-        18.34
-      ],
-      "area_m2": 1806,
-      "price": 6750000,
-      "price_per_m2": 3738,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.idnes.cz/detail/prodej/dum/metylovice/6b00bdea7012d9ce030b401b/",
-      "portal": "idnes",
-      "added": "2026-12-09",
-      "updated": "2026-12-09",
-      "price_history": [
-        {
-          "date": "2026-12-09",
-          "price": 6750000
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "idnes_6afd91216a2e80da8d0c0b4c",
       "status": "active",
       "type": "dum",
@@ -4397,66 +4401,6 @@
         {
           "date": "2026-11-18",
           "price": 2870000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "idnes_6af238bd65217049fc0aeff7",
-      "status": "active",
-      "type": "dum",
-      "title": "prodej domu 148 m² s pozemkem 781 m²",
-      "location": "Dobrá",
-      "location_id": "dobra",
-      "coordinates": [
-        49.67,
-        18.41
-      ],
-      "area_m2": 781,
-      "price": 7290000,
-      "price_per_m2": 9334,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.idnes.cz/detail/prodej/dum/dobra/6af238bd65217049fc0aeff7/",
-      "portal": "idnes",
-      "added": "2026-12-09",
-      "updated": "2026-12-12",
-      "price_history": [
-        {
-          "date": "2026-12-09",
-          "price": 7500000
-        },
-        {
-          "date": "2026-12-12",
-          "price": 7290000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "idnes_6a0ff2eaeb9bc8d0580be4f9",
-      "status": "active",
-      "type": "dum",
-      "title": "prodej domu 91 m² s pozemkem 812 m²",
-      "location": "Metylovice",
-      "location_id": "metylovice",
-      "coordinates": [
-        49.6,
-        18.34
-      ],
-      "area_m2": 812,
-      "price": 9890000,
-      "price_per_m2": 12180,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.idnes.cz/detail/prodej/dum/metylovice/6a0ff2eaeb9bc8d0580be4f9/",
-      "portal": "idnes",
-      "added": "2026-12-09",
-      "updated": "2026-12-09",
-      "price_history": [
-        {
-          "date": "2026-12-09",
-          "price": 9890000
         }
       ],
       "removed_date": null
@@ -28278,118 +28222,6 @@
       "removed_date": "2026-12-12"
     },
     {
-      "id": "sreality_4256657484",
-      "status": "removed",
-      "type": "dum",
-      "title": "Prodej rodinného domu 91 m², pozemek 1806 m²",
-      "location": "Metylovice",
-      "location_id": "metylovice",
-      "coordinates": [
-        49.6066588043964,
-        18.3391167574802
-      ],
-      "area_m2": 1806,
-      "price": 6750000,
-      "price_per_m2": 3738,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/metylovice/4256657484",
-      "portal": "sreality",
-      "added": "2026-11-20",
-      "updated": "2026-11-20",
-      "price_history": [
-        {
-          "date": "2026-11-20",
-          "price": 6750000
-        }
-      ],
-      "removed_date": "2026-12-12"
-    },
-    {
-      "id": "sreality_1772712012",
-      "status": "removed",
-      "type": "dum",
-      "title": "Prodej rodinného domu 148 m², pozemek 781 m²",
-      "location": "Dobrá",
-      "location_id": "dobra",
-      "coordinates": [
-        49.675446,
-        18.405658
-      ],
-      "area_m2": 781,
-      "price": 7500000,
-      "price_per_m2": 9603,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/dobra/1772712012",
-      "portal": "sreality",
-      "added": "2026-11-10",
-      "updated": "2026-11-10",
-      "price_history": [
-        {
-          "date": "2026-11-10",
-          "price": 7500000
-        }
-      ],
-      "removed_date": "2026-12-12"
-    },
-    {
-      "id": "sreality_3524976716",
-      "status": "removed",
-      "type": "dum",
-      "title": "Prodej rodinného domu 166 m², pozemek 800 m²",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6848112444741,
-        18.3705580463198
-      ],
-      "area_m2": 800,
-      "price": 7500000,
-      "price_per_m2": 9375,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/3524976716",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 7500000
-        }
-      ],
-      "removed_date": "2026-12-12"
-    },
-    {
-      "id": "sreality_1874301004",
-      "status": "removed",
-      "type": "dum",
-      "title": "Prodej rodinného domu 91 m², pozemek 812 m²",
-      "location": "Metylovice",
-      "location_id": "metylovice",
-      "coordinates": [
-        49.6066588043964,
-        18.3391167574802
-      ],
-      "area_m2": 812,
-      "price": 9890000,
-      "price_per_m2": 12180,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/metylovice/1874301004",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 9890000
-        }
-      ],
-      "removed_date": "2026-12-12"
-    },
-    {
       "id": "idnes_6a2c130c9d12854bf00733e5",
       "status": "removed",
       "type": "dum",
@@ -28552,34 +28384,6 @@
         {
           "date": "2026-11-19",
           "price": 6800000
-        }
-      ],
-      "removed_date": "2026-12-12"
-    },
-    {
-      "id": "sreality_687284300",
-      "status": "removed",
-      "type": "dum",
-      "title": "Prodej rodinného domu 140 m², pozemek 1254 m²",
-      "location": "Malenovice",
-      "location_id": "malenovice",
-      "coordinates": [
-        49.5810239618137,
-        18.386482320413087
-      ],
-      "area_m2": 1254,
-      "price": 8600000,
-      "price_per_m2": 6858,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/malenovice/687284300",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 8600000
         }
       ],
       "removed_date": "2026-12-12"
@@ -28898,6 +28702,206 @@
         }
       ],
       "removed_date": "2026-12-12"
+    },
+    {
+      "id": "idnes_6a577ae7bdebb323db0cbd4a",
+      "status": "removed",
+      "type": "dum",
+      "title": "prodej domu 140 m² s pozemkem 1 254 m²",
+      "location": "Malenovice",
+      "location_id": "malenovice",
+      "coordinates": [
+        49.61,
+        18.44
+      ],
+      "area_m2": 1254,
+      "price": 8600000,
+      "price_per_m2": 6858,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.idnes.cz/detail/prodej/dum/malenovice/6a577ae7bdebb323db0cbd4a/",
+      "portal": "idnes",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "price_history": [
+        {
+          "date": "2026-12-12",
+          "price": 8600000
+        }
+      ],
+      "removed_date": "2026-12-13"
+    },
+    {
+      "id": "sreality_1304978252",
+      "status": "removed",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1025 m²",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6853688105877,
+        18.3483797447825
+      ],
+      "area_m2": 1025,
+      "price": 3225000,
+      "price_per_m2": 3146,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1304978252",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3225000
+        }
+      ],
+      "removed_date": "2026-12-13"
+    },
+    {
+      "id": "sreality_1070097228",
+      "status": "removed",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1028 m²",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6853688105877,
+        18.3483797447825
+      ],
+      "area_m2": 1028,
+      "price": 3235000,
+      "price_per_m2": 3147,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1070097228",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3235000
+        }
+      ],
+      "removed_date": "2026-12-13"
+    },
+    {
+      "id": "sreality_1544921932",
+      "status": "removed",
+      "type": "dum",
+      "title": "Prodej rodinného domu 198 m², pozemek 986 m²",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6615381,
+        18.3311289
+      ],
+      "area_m2": 986,
+      "price": 9900000,
+      "price_per_m2": 10041,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydek-mistek/1544921932",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 9900000
+        }
+      ],
+      "removed_date": "2026-12-13"
+    },
+    {
+      "id": "idnes_6b00bdea7012d9ce030b401b",
+      "status": "removed",
+      "type": "dum",
+      "title": "prodej domu 119 m² s pozemkem 1 806 m²",
+      "location": "Metylovice",
+      "location_id": "metylovice",
+      "coordinates": [
+        49.6,
+        18.34
+      ],
+      "area_m2": 1806,
+      "price": 6750000,
+      "price_per_m2": 3738,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.idnes.cz/detail/prodej/dum/metylovice/6b00bdea7012d9ce030b401b/",
+      "portal": "idnes",
+      "added": "2026-12-09",
+      "updated": "2026-12-09",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 6750000
+        }
+      ],
+      "removed_date": "2026-12-13"
+    },
+    {
+      "id": "idnes_6af238bd65217049fc0aeff7",
+      "status": "removed",
+      "type": "dum",
+      "title": "prodej domu 148 m² s pozemkem 781 m²",
+      "location": "Dobrá",
+      "location_id": "dobra",
+      "coordinates": [
+        49.67,
+        18.41
+      ],
+      "area_m2": 781,
+      "price": 7290000,
+      "price_per_m2": 9334,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.idnes.cz/detail/prodej/dum/dobra/6af238bd65217049fc0aeff7/",
+      "portal": "idnes",
+      "added": "2026-12-09",
+      "updated": "2026-12-12",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 7500000
+        },
+        {
+          "date": "2026-12-12",
+          "price": 7290000
+        }
+      ],
+      "removed_date": "2026-12-13"
+    },
+    {
+      "id": "idnes_6a0ff2eaeb9bc8d0580be4f9",
+      "status": "removed",
+      "type": "dum",
+      "title": "prodej domu 91 m² s pozemkem 812 m²",
+      "location": "Metylovice",
+      "location_id": "metylovice",
+      "coordinates": [
+        49.6,
+        18.34
+      ],
+      "area_m2": 812,
+      "price": 9890000,
+      "price_per_m2": 12180,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.idnes.cz/detail/prodej/dum/metylovice/6a0ff2eaeb9bc8d0580be4f9/",
+      "portal": "idnes",
+      "added": "2026-12-09",
+      "updated": "2026-12-09",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 9890000
+        }
+      ],
+      "removed_date": "2026-12-13"
     }
   ]
 }
