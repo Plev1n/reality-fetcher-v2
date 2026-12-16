@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T12:44:34.773193+00:00",
+  "generated": "2026-12-16T01:08:24.890089+00:00",
   "area": {
     "name": "Ostrava-Poruba",
     "slug": "poruba"
@@ -177,38 +177,6 @@
         {
           "date": "2026-12-10",
           "price": 3450000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_365215820",
-      "status": "active",
-      "type": "byt",
-      "title": "Prodej bytu 2+1 60 m²",
-      "location": "Ostrava-Poruba",
-      "location_id": "poruba",
-      "coordinates": [
-        49.8287983460238,
-        18.1791129181563
-      ],
-      "area_m2": 160,
-      "price": 3399000,
-      "price_per_m2": 21244,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/365215820",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-12-10",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3499000
-        },
-        {
-          "date": "2026-12-10",
-          "price": 3399000
         }
       ],
       "removed_date": null
@@ -7084,6 +7052,38 @@
         }
       ],
       "removed_date": "2026-12-14"
+    },
+    {
+      "id": "sreality_365215820",
+      "status": "removed",
+      "type": "byt",
+      "title": "Prodej bytu 2+1 60 m²",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.8287983460238,
+        18.1791129181563
+      ],
+      "area_m2": 160,
+      "price": 3399000,
+      "price_per_m2": 21244,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/365215820",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-12-10",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3499000
+        },
+        {
+          "date": "2026-12-10",
+          "price": 3399000
+        }
+      ],
+      "removed_date": "2026-12-16"
     }
   ]
 }
