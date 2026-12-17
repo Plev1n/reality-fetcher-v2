@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:41:57.907432+00:00",
+  "generated": "2026-12-17T20:39:50.431013+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -10,6 +10,62 @@
     ]
   },
   "matches": [
+    {
+      "id": "sreality_1965641804",
+      "title": "Prodej rodinného domu 125 m², pozemek 1009 m²",
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/janovice/1965641804",
+      "portal": "sreality",
+      "price": 5990000,
+      "location": "Janovice",
+      "location_id": "janovice",
+      "added": "2026-12-17",
+      "price_history": [
+        {
+          "date": "2026-12-17",
+          "price": 5990000
+        }
+      ],
+      "area_m2": 1009,
+      "coordinates": [
+        49.621408992368,
+        18.4060198846009
+      ],
+      "score": 100,
+      "reasons": [
+        "cena 5,99 mil. ✓",
+        "užitná 125 m² ✓",
+        "pozemek 1 009 m² ✓",
+        "4 pokoje ✓",
+        "obec ✓"
+      ],
+      "match": true,
+      "new": true,
+      "details": {
+        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/janovice/1965641804",
+        "fetched": "2026-12-17",
+        "ok": true,
+        "title": "Prodej rodinného domu 125 m², pozemek 1009 m²",
+        "price": 5990000,
+        "location": "Janovice",
+        "usable_area": 125,
+        "plot_area": 1009,
+        "built_area": 300,
+        "rooms": 4,
+        "disposition": null,
+        "year_built": null,
+        "condition": "dobrý",
+        "construction": "cihlová",
+        "heating": "lokální tuhá paliva, lokální elektrické",
+        "sewer": null,
+        "gas": false,
+        "penb": "G",
+        "agency": null,
+        "ref_number": "326",
+        "listed_since": "2026-12-17",
+        "old_price": null,
+        "description": "Hledáte klidné rodinné bydlení s dostatkem soukromí, krásným výhledem do zeleně a skvělým zázemím pro koníčky nebo podnikání? Nabízíme k prodeji přízemní rodinný dům o dispozici 4+kk v žádané obci Janovice  část Bystré. Dům prošel v letech 2019 - 2020 rozsáhlou rekonstrukcí a je připraven k okamžitému nastěhování.\r\n\r\nDispozice, konstrukce a stav domu\r\n\r\nZděný dům z roku 1945 (zdivo 40 cm) o užitné ploše 125 m2 je částečně podsklepený a esteticky sladěný v kombinaci hnědé dřevěné fasády a červené střechy.\r\n\r\nRekonstrukce: nová střecha, zateplení fasády polystyrenem, betonový věnec, plastová okna s dvojskly, měděná elektroinstalace, voda je již v plastu.\r\n\r\nMožnost rozšíření: půdní prostor je zateplený (30 cm minerální vaty) a připravený pro případnou půdní vestavbu.\r\n\r\nVytápění a inženýrské sítě\r\n\r\nKombinace elektrických nástěnných panelů a útulných krbových kamen na dřevo v obývacím pokoji. Nový majitel má možnost doplnit dům o kompletní rozvody topení s napojením na tepelné čerpadlo či jiný zdroj vytápění podle vlastních preferencí. Rádi vám k tomuto řešení poskytneme orientační cenový rozpočet a doporučíme ověřenou realizační firmu. \r\n\r\nVoda a odpady: vlastní studna (s možností napojení na veřejný vodovod, který je cca 3 metrů od domu), odpad sveden do septiku.\r\n\r\nPozemek a nadstandardní zázemí\r\n\r\nK domu náleží pozemek o celkové výměře 1 009 m2 se skleníkem, okrasnými skalkami a bazénem.\r\n\r\nO naprosté soukromí se starají vzrostlé túje a přímo navazující les.\r\n\r\nParkování a dílna: uzavřený dvůr s vjezdem na dálkové ovládání, dvě garáže a dílna  ideální zázemí jak pro početnou rodinu, tak pro domácí kutily či drobné podnikání.\r\n\r\nLokalita a občanská vybavenost\r\n\r\nJanovice nabízí ideální spojení přírody a dostupnosti veškerých služeb. V bezprostřední blízkosti se nachází: nová mateřská škola, autobusová zastávka (cca 200 m), obchod s potravinami (cca 300 m) a oblíbená restaurace U Toflů.\r\n\r\nDevítiletá základní škola je snadno dostupná v Janovicích nebo v nedalekém Frýdlantu nad Ostravicí.\r\n\r\nPřijďte nasát atmosféru tohoto místa naživo. Rádi vám tuto nemovitost osobně ukážu. Neváhejte nás kontaktovat pro domluvení termínu prohlídky."
+      }
+    },
     {
       "id": "sreality_926474316",
       "title": "Prodej rodinného domu 111 m², pozemek 1456 m²",
@@ -1114,63 +1170,6 @@
       }
     },
     {
-      "id": "bazos_226696573",
-      "title": "Prodej rodinného domu, Frýdek-Místek",
-      "url": "https://reality.bazos.cz/inzerat/226696573/prodej-rodinneho-domu-frydek-mistek.php",
-      "portal": "bazos",
-      "price": 4950000,
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "added": "2026-11-20",
-      "price_history": [
-        {
-          "date": "2026-11-20",
-          "price": 4950000
-        }
-      ],
-      "area_m2": null,
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "score": 62,
-      "reasons": [
-        "cena 4,95 mil. ~",
-        "užitná plocha neznámá",
-        "pozemek neznámý",
-        "5+1 ✓",
-        "město ~",
-        "čeká na detail inzerátu"
-      ],
-      "match": false,
-      "new": false,
-      "details": {
-        "url": "https://reality.bazos.cz/inzerat/226696573/prodej-rodinneho-domu-frydek-mistek.php",
-        "fetched": "2026-11-20",
-        "ok": true,
-        "title": "Prodej rodinného domu, Frýdek-Místek",
-        "price": null,
-        "location": null,
-        "usable_area": null,
-        "plot_area": null,
-        "built_area": null,
-        "rooms": 5,
-        "disposition": "5+1",
-        "year_built": null,
-        "condition": null,
-        "construction": null,
-        "heating": null,
-        "sewer": null,
-        "gas": null,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": null,
-        "old_price": null,
-        "description": "Dovolujeme si Vám nabídnout celopodsklepený rodinný dům 5+1 s garáží na ul. J. Opletala v Místku, nedaleko centra města. Dům má velmi dobré dispoziční řešení, v přízemí se nachází kuchyň, 2 místnosti, které jsou nyní spojeny v jednu, WC, ve 2. NP se nachází 3 pokoje, koupelna a WC. V suterénu domu jsou velké prostory, které lze využít jako dílny, úložné prostory nebo obytné místnosti. Součástí domu je garáž s kanálem. Dům je připraven k rekonstrukci dle představ nového majitele. Dům má skvělou polohu, do centra Místku cca 10 min. pěšky, kde je veškerá občanská vybavenost. Díky své poloze je také vhodný jako sídlo firmy, nebo služby např. lékaři apod. Lokalita: J. Opletala, Místek Evidenční číslo: 961572 Energetická náročnost : Třída G - Mimořádně nehospodárná"
-      }
-    },
-    {
       "id": "sreality_2665635916",
       "title": "Prodej rodinného domu 160 m², pozemek 817 m²",
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydlant-nad-ostravici/2665635916",
@@ -1557,6 +1556,63 @@
       }
     },
     {
+      "id": "bazos_227883384",
+      "title": "Prodej rodinného domu, Frýdek-Místek",
+      "url": "https://reality.bazos.cz/inzerat/227883384/prodej-rodinneho-domu-frydek-mistek.php",
+      "portal": "bazos",
+      "price": 4790000,
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "added": "2026-12-17",
+      "price_history": [
+        {
+          "date": "2026-12-17",
+          "price": 4790000
+        }
+      ],
+      "area_m2": null,
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "score": 54,
+      "reasons": [
+        "cena 4,79 mil. ~",
+        "užitná plocha neznámá",
+        "pozemek neznámý",
+        "5+1 ✓",
+        "město ~",
+        "čeká na detail inzerátu"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://reality.bazos.cz/inzerat/227883384/prodej-rodinneho-domu-frydek-mistek.php",
+        "fetched": "2026-12-17",
+        "ok": true,
+        "title": "Prodej rodinného domu, Frýdek-Místek",
+        "price": null,
+        "location": null,
+        "usable_area": null,
+        "plot_area": null,
+        "built_area": null,
+        "rooms": 5,
+        "disposition": "5+1",
+        "year_built": null,
+        "condition": null,
+        "construction": null,
+        "heating": null,
+        "sewer": null,
+        "gas": null,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": "Dovolujeme si Vám nabídnout celopodsklepený rodinný dům 5+1 s garáží na ul. J. Opletala v Místku, nedaleko centra města. Dům má velmi dobré dispoziční řešení, v přízemí se nachází kuchyň, 2 místnosti, které jsou nyní spojeny v jednu, WC, ve 2. NP se nachází 3 pokoje, koupelna a WC. V suterénu domu jsou velké prostory, které lze využít jako dílny, úložné prostory nebo obytné místnosti. Součástí domu je garáž s kanálem. Dům je připraven k rekonstrukci dle představ nového majitele. Dům má skvělou polohu, do centra Místku cca 10 min. pěšky, kde je veškerá občanská vybavenost. Díky své poloze je také vhodný jako sídlo firmy, nebo služby např. lékaři apod. Lokalita: J. Opletala, Místek Evidenční číslo: 961572 Energetická náročnost : Třída G - Mimořádně nehospodárná"
+      }
+    },
+    {
       "id": "bazos_227853158",
       "title": "Bydlení nebo rekreace bez kompromisů – zrekonstruovaný dům v",
       "url": "https://reality.bazos.cz/inzerat/227853158/bydleni-nebo-rekreace-bez-kompromisu-zrekonstruovany-dum-v.php",
@@ -1721,6 +1777,57 @@
         "listed_since": "2025-09-12",
         "old_price": null,
         "description": "Hledáte dům na klidném okraji obce, ale zároveň chcete mít školu, obchod i služby pár minut pěšky? Nebo vás zajímá nemovitost s potenciálem pro bydlení i podnikání či investici? Pak by vás mohl zaujmout tento zděný dům v obci Dobrá u Frýdku-Místku.\r\n\r\nDispozice\r\n\r\nDům je dispozičně řešen tak, že přízemí slouží převážně jako technické/provozní a skladovací zázemí, zatímco hlavní obytná část se nachází v 1. patře a v podkroví ve formě prostorného mezonetu.\r\n\r\nPřízemí – technické a provozní zázemí\r\n• skladové a technické prostory\r\n• prostorná dílna / hobby zóna, případně zázemí pro podnikání\r\n• možnost vybudování wellness (v minulosti zvažovaná sauna včetně ochlazovacího bazénu)\r\n\r\n1. patro + podkroví – obytný mezonet\r\n• 4 pokoje, kuchyně, koupelna\r\n• několik WC\r\n• balkon v 1. patře\r\n• velká terasa v podkroví s příjemným výhledem do okolí\r\n\r\nPozemek a exteriér\r\n• prostorná oplocená rovinatá zahrada\r\n• zahradní domek\r\n• dost místa pro relax, dětské hřiště i užitkovou část\r\n\r\nDům prošel v minulosti částečnou rekonstrukcí; vhodný i pro modernizaci dle vlastních představ.\r\n\r\nInvestiční potenciál\r\n\r\nDíky své velikosti a členění nabízí dům zajímavý potenciál pro bydlení a podnikání. Navíc je zde možnost dokoupení sousedního dvougeneračního domu a vytvoření většího bytového či investičního celku.\r\n\r\nLokalita a dostupnost\r\n• kompletní občanská vybavenost v obci (škola, obchod, služby) - vše do cca 5 minut pěšky\r\n• autobusová zastávka u domu\r\n• vlakové nádraží cca 10 minut pěšky\r\n• výborná dostupnost na Frýdek-Místek i hlavní tahy \r\n\r\nPokud vás tato nemovitost zaujala, neváhejte mě kontaktovat pro více informací nebo sjednání termínu prohlídky."
+      }
+    },
+    {
+      "id": "realingo_24844217",
+      "title": "Rodinny dum, Místek, Frýdek-Místek",
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-frydek-mistek-mistek/24844217",
+      "portal": "realingo",
+      "price": null,
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "added": "2026-12-17",
+      "price_history": [],
+      "area_m2": null,
+      "coordinates": [
+        49.68,
+        18.34
+      ],
+      "score": 48,
+      "reasons": [
+        "cena neuvedena",
+        "užitná plocha neznámá",
+        "pozemek neznámý",
+        "město ~",
+        "čeká na detail inzerátu"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://www.realingo.cz/prodej/dum-rodinny-frydek-mistek-mistek/24844217",
+        "fetched": "2026-12-17",
+        "ok": true,
+        "title": "Premium nabídka: Prodej rodinného domu - Místek, Frýdek-Místek",
+        "price": null,
+        "location": null,
+        "usable_area": null,
+        "plot_area": null,
+        "built_area": null,
+        "rooms": null,
+        "disposition": null,
+        "year_built": null,
+        "condition": null,
+        "construction": null,
+        "heating": null,
+        "sewer": null,
+        "gas": null,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": null
       }
     },
     {
@@ -1996,6 +2103,57 @@
       }
     },
     {
+      "id": "sreality_3758346316",
+      "title": "Prodej rodinného domu 178 m², pozemek 2615 m²",
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/malenovice/3758346316",
+      "portal": "sreality",
+      "price": null,
+      "location": "Malenovice",
+      "location_id": "malenovice",
+      "added": "2026-11-02",
+      "price_history": [],
+      "area_m2": 2615,
+      "coordinates": [
+        49.5806027778,
+        18.3948
+      ],
+      "score": 39,
+      "reasons": [
+        "cena neuvedena",
+        "užitná 178 m² ✗",
+        "pozemek 2 615 m² ~",
+        "6 pokojů ~",
+        "obec ✓"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/malenovice/3758346316",
+        "fetched": "2026-11-02",
+        "ok": true,
+        "title": "Prodej rodinného domu 178 m², pozemek 2615 m²",
+        "price": null,
+        "location": "Malenovice",
+        "usable_area": 178,
+        "plot_area": 2615,
+        "built_area": null,
+        "rooms": 6,
+        "disposition": null,
+        "year_built": null,
+        "condition": "velmi dobrý",
+        "construction": "cihlová",
+        "heating": null,
+        "sewer": null,
+        "gas": false,
+        "penb": "B",
+        "agency": null,
+        "ref_number": null,
+        "listed_since": "2026-08-02",
+        "old_price": null,
+        "description": "Nabízíme k prodeji jedinečný soubor nemovitostí v atraktivní lokalitě Malenovice, malebné beskydské obci nacházející se přímo pod vrcholem Lysé hory. Nemovitosti jsou situovány v centru obce a nabízejí krásné výhledy na panorama Beskyd.\n\nNa pozemku o celkové výměře 2 615 m² se nachází:\n\nstarší rodinný dům před rekonstrukcí s již realizovanou novou střešní konstrukcí,\nnovostavba budovy občanské vybavenosti s možností využití pro komfortní bydlení nebo nájemní účely.\nDispozice a výměry\n\nRodinný dům\n\n2 nadzemní podlaží\nzastavěná plocha cca 110 m²\n\nNovostavba\n\npřízemí + podkroví\nzastavěná plocha cca 68 m²\n\nDíky kombinaci dvou samostatných objektů nabízí nemovitost široké možnosti využití – rodinné bydlení spojené s podnikáním, vícegenerační bydlení nebo investici s možností pronájmu novostavby.\n\nMalenovice patří mezi vyhledávané lokality Beskyd díky své výjimečné poloze, okolní přírodě a širokým možnostem sportovního i rekreačního vyžití. Klidné horské prostředí, čistý vzduch a krásné výhledy vytvářejí ideální podmínky pro trvalé bydlení i rekreační využití.\n\nDoporučujeme osobní prohlídku této výjimečné nemovitosti."
+      }
+    },
+    {
       "id": "sreality_4222799948",
       "title": "Prodej rodinného domu 501 m², pozemek 9033 m²",
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/celadna/4222799948",
@@ -2199,6 +2357,7 @@
     }
   ],
   "new_ids": [
+    "sreality_1965641804",
     "sreality_3182166860",
     "sreality_3347513420",
     "sreality_1059270732",
