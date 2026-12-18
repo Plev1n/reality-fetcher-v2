@@ -1,34 +1,57 @@
 {
-  "generated": "2026-12-18T11:12:25.256573+00:00",
+  "generated": "2026-12-18T20:40:22.400651+00:00",
   "area": {
     "name": "Frýdek-Místek",
     "slug": "fm"
   },
   "listings": [
     {
-      "id": "realingo_24842637",
+      "id": "bazos_227908513",
       "status": "active",
       "type": "dum",
-      "title": "Rodinny dum, Frýdlant nad Ostravicí, 739 11",
-      "location": "Frýdlant nad Ostravicí",
-      "location_id": "frydlant",
+      "title": "dům vse stavebním pozemkem, v Třinci Neborech",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
       "coordinates": [
-        49.594912,
-        18.362274
+        49.6878,
+        18.3498
       ],
-      "area_m2": null,
-      "price": 2640000,
+      "area_m2": 4154,
+      "price": null,
       "price_per_m2": null,
-      "price_unknown": false,
-      "area_unknown": true,
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-frydlant-nad-ostravici-739-11/24842637",
-      "portal": "realingo",
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://reality.bazos.cz/inzerat/227908513/dum-v-neborech.php",
+      "portal": "bazos",
       "added": "2026-12-18",
       "updated": "2026-12-18",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1244364876",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1875 m²",
+      "location": "Janovice",
+      "location_id": "janovice",
+      "coordinates": [
+        49.62335,
+        18.390603
+      ],
+      "area_m2": 1875,
+      "price": 3990000,
+      "price_per_m2": 2128,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/janovice/1244364876",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
       "price_history": [
         {
-          "date": "2026-12-18",
-          "price": 2640000
+          "date": "2026-11-02",
+          "price": 3990000
         }
       ],
       "removed_date": null
@@ -476,34 +499,6 @@
         {
           "date": "2026-12-14",
           "price": 4499000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_1244364876",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1875 m²",
-      "location": "Janovice",
-      "location_id": "janovice",
-      "coordinates": [
-        49.62335,
-        18.390603
-      ],
-      "area_m2": 1875,
-      "price": 3990000,
-      "price_per_m2": 2128,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/janovice/1244364876",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3990000
         }
       ],
       "removed_date": null
@@ -2982,6 +2977,108 @@
       "removed_date": null
     },
     {
+      "id": "sreality_4222799948",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 501 m², pozemek 9033 m²",
+      "location": "Čeladná",
+      "location_id": "celadna",
+      "coordinates": [
+        49.5573508246249,
+        18.3343316980891
+      ],
+      "area_m2": 9033,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/celadna/4222799948",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3347513420",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 104 m², pozemek 1141 m²",
+      "location": "Frýdlant nad Ostravicí",
+      "location_id": "frydlant",
+      "coordinates": [
+        49.565713,
+        18.357162
+      ],
+      "area_m2": 1141,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydlant-nad-ostravici/3347513420",
+      "portal": "sreality",
+      "added": "2026-11-03",
+      "updated": "2026-11-03",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3654168652",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 207 m², pozemek 2459 m²",
+      "location": "Bruzovice",
+      "location_id": "bruzovice",
+      "coordinates": [
+        49.7203886254285,
+        18.4278219938278
+      ],
+      "area_m2": 2459,
+      "price": 9490000,
+      "price_per_m2": 3859,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/bruzovice/3654168652",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 9490000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_311550796",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 212 m², pozemek 1270 m²",
+      "location": "Dobrá",
+      "location_id": "dobra",
+      "coordinates": [
+        49.6742031795,
+        18.4038681439
+      ],
+      "area_m2": 1270,
+      "price": 4500000,
+      "price_per_m2": 3543,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/dobra/311550796",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 4500000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "sreality_1965641804",
       "status": "active",
       "type": "dum",
@@ -3099,29 +3196,6 @@
           "price": 9000000
         }
       ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_4222799948",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 501 m², pozemek 9033 m²",
-      "location": "Čeladná",
-      "location_id": "celadna",
-      "coordinates": [
-        49.5573508246249,
-        18.3343316980891
-      ],
-      "area_m2": 9033,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/celadna/4222799948",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [],
       "removed_date": null
     },
     {
@@ -3411,57 +3485,6 @@
         {
           "date": "2026-11-04",
           "price": 6490000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_3347513420",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 104 m², pozemek 1141 m²",
-      "location": "Frýdlant nad Ostravicí",
-      "location_id": "frydlant",
-      "coordinates": [
-        49.565713,
-        18.357162
-      ],
-      "area_m2": 1141,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydlant-nad-ostravici/3347513420",
-      "portal": "sreality",
-      "added": "2026-11-03",
-      "updated": "2026-11-03",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_3654168652",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 207 m², pozemek 2459 m²",
-      "location": "Bruzovice",
-      "location_id": "bruzovice",
-      "coordinates": [
-        49.7203886254285,
-        18.4278219938278
-      ],
-      "area_m2": 2459,
-      "price": 9490000,
-      "price_per_m2": 3859,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/bruzovice/3654168652",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 9490000
         }
       ],
       "removed_date": null
@@ -3829,34 +3852,6 @@
         {
           "date": "2026-12-05",
           "price": 8690000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_311550796",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 212 m², pozemek 1270 m²",
-      "location": "Dobrá",
-      "location_id": "dobra",
-      "coordinates": [
-        49.6742031795,
-        18.4038681439
-      ],
-      "area_m2": 1270,
-      "price": 4500000,
-      "price_per_m2": 3543,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/dobra/311550796",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 4500000
         }
       ],
       "removed_date": null
@@ -6167,6 +6162,34 @@
       "removed_date": null
     },
     {
+      "id": "realingo_24842637",
+      "status": "active",
+      "type": "dum",
+      "title": "Rodinny dum, Frýdlant nad Ostravicí, 739 11",
+      "location": "Frýdlant nad Ostravicí",
+      "location_id": "frydlant",
+      "coordinates": [
+        49.594912,
+        18.362274
+      ],
+      "area_m2": null,
+      "price": 2640000,
+      "price_per_m2": null,
+      "price_unknown": false,
+      "area_unknown": true,
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-frydlant-nad-ostravici-739-11/24842637",
+      "portal": "realingo",
+      "added": "2026-12-18",
+      "updated": "2026-12-18",
+      "price_history": [
+        {
+          "date": "2026-12-18",
+          "price": 2640000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "realingo_24841570",
       "status": "active",
       "type": "dum",
@@ -6271,29 +6294,6 @@
           "price": 2250000
         }
       ],
-      "removed_date": null
-    },
-    {
-      "id": "realingo_24842854",
-      "status": "active",
-      "type": "dum",
-      "title": "Rodinny dum, Dobrá",
-      "location": "Dobrá",
-      "location_id": "dobra",
-      "coordinates": [
-        49.67,
-        18.41
-      ],
-      "area_m2": null,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": true,
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-dobra/24842854",
-      "portal": "realingo",
-      "added": "2026-12-16",
-      "updated": "2026-12-16",
-      "price_history": [],
       "removed_date": null
     },
     {
@@ -29513,6 +29513,29 @@
           "price": 9490000
         }
       ],
+      "removed_date": "2026-12-18"
+    },
+    {
+      "id": "realingo_24842854",
+      "status": "removed",
+      "type": "dum",
+      "title": "Rodinny dum, Dobrá",
+      "location": "Dobrá",
+      "location_id": "dobra",
+      "coordinates": [
+        49.67,
+        18.41
+      ],
+      "area_m2": null,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": true,
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-dobra/24842854",
+      "portal": "realingo",
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "price_history": [],
       "removed_date": "2026-12-18"
     }
   ]
