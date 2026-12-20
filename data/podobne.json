@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T19:49:43.596044+00:00",
+  "generated": "2026-12-20T10:50:17.527347+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -1115,58 +1115,6 @@
         "listed_since": "2026-10-21",
         "old_price": null,
         "description": "Rezidence Lysůvky 104\nŠest pokojů, dvě kuchyně a 1 239 m² vlastního klidu. Dům, kde si představíte celou rodinu u jednoho stolu. Nebo vizitku vlastní firmy.\nSamostatně stojící dům v klidných Lysůvkách, kousek od centra Frýdku-Místku, obklopený vlastní zahradou o výměře 1 115 m². Tři podlaží s velkou půdou, dva vchody, garáž a vedlejší stavba. Podkroví po celkové rekonstrukci. Pozemek této velikosti tak blízko města se na trhu objevuje jen zřídka."
-      }
-    },
-    {
-      "id": "sreality_1527742540",
-      "title": "Prodej rodinného domu 0 m², pozemek 0 m²",
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/sedliste/1527742540",
-      "portal": "sreality",
-      "price": null,
-      "location": "Sedliště",
-      "location_id": "sedliste",
-      "added": "2026-11-05",
-      "price_history": [],
-      "area_m2": null,
-      "coordinates": [
-        49.71836511592695,
-        18.368690478191663
-      ],
-      "score": 62,
-      "reasons": [
-        "cena neuvedena",
-        "užitná plocha neznámá",
-        "pozemek neznámý",
-        "4 pokoje ✓",
-        "obec ✓",
-        "čeká na detail inzerátu"
-      ],
-      "match": false,
-      "new": false,
-      "details": {
-        "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/sedliste/1527742540",
-        "fetched": "2026-11-05",
-        "ok": true,
-        "title": "Prodej rodinného domu 0 m², pozemek 0 m²",
-        "price": null,
-        "location": "Sedliště",
-        "usable_area": null,
-        "plot_area": 0,
-        "built_area": null,
-        "rooms": 4,
-        "disposition": null,
-        "year_built": null,
-        "condition": "novostavba",
-        "construction": "cihlová",
-        "heating": null,
-        "sewer": null,
-        "gas": false,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": "2026-05-31",
-        "old_price": null,
-        "description": "Prodej novostavby rodinného domu – Sedliště u Frýdku-Místku\n\nNabízíme k prodeji moderní novostavbu rodinného domu v atraktivní a klidné lokalitě Sedliště, pouhé 3 km od Frýdek-Místek.\n\nDům stojí na prostorném pozemku o výměře 1 700 m², který poskytuje dostatek soukromí i prostoru pro relaxaci, zahradu či rodinné aktivity.\n\nHlavní přednosti nemovitosti\n\n* moderní novostavba v klidné lokalitě v blízkosti města\n* pozemek 1 700 m² s velkorysým prostorem\n* fotovoltaická elektrárna 7,7 kWp (střídač GoodWe 8 kW, panely 550 Wp)\n* kvalitní okna s izolačními trojskly\n* 4 parkovací stání přímo u domu\n* výborná dostupnost do Frýdku-Místku a kompletní občanská vybavenost v dosahu\n\nVelkou výhodou je kombinace klidného bydlení v přírodě s rychlou dostupností do města.\n¨\nZkolaudováno 12.10 2026 \n\nZastavěná plocha : 142 m2\nUžitková plocha : 115 m2\n\n\n\n\nNa vedlejší parcele nabízíme k prodeji hrubou stavbu totožného projektu za cenu 7 800 000 Kč. Jedná se o stejný dům se stejnou dispozicí a architektonickým řešením, který si nový majitel může dokončit podle vlastních představ"
       }
     },
     {
