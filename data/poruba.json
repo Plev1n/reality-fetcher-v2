@@ -1,42 +1,10 @@
 {
-  "generated": "2026-12-20T10:50:17.504915+00:00",
+  "generated": "2026-12-20T20:09:38.427246+00:00",
   "area": {
     "name": "Ostrava-Poruba",
     "slug": "poruba"
   },
   "listings": [
-    {
-      "id": "sreality_1091965004",
-      "status": "active",
-      "type": "byt",
-      "title": "Prodej bytu 1+kk 25 m²",
-      "location": "Ostrava-Poruba",
-      "location_id": "poruba",
-      "coordinates": [
-        49.827016,
-        18.192998
-      ],
-      "area_m2": 25,
-      "price": 2590000,
-      "price_per_m2": 103600,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/1091965004",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-12",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 2750000
-        },
-        {
-          "date": "2026-11-12",
-          "price": 2590000
-        }
-      ],
-      "removed_date": null
-    },
     {
       "id": "sreality_1026818124",
       "status": "active",
@@ -65,6 +33,38 @@
         {
           "date": "2026-12-12",
           "price": 2890000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1091965004",
+      "status": "active",
+      "type": "byt",
+      "title": "Prodej bytu 1+kk 25 m²",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.827016,
+        18.192998
+      ],
+      "area_m2": 25,
+      "price": 2590000,
+      "price_per_m2": 103600,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/1091965004",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-12",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 2750000
+        },
+        {
+          "date": "2026-11-12",
+          "price": 2590000
         }
       ],
       "removed_date": null
