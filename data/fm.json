@@ -1,94 +1,10 @@
 {
-  "generated": "2026-12-22T12:38:29.176307+00:00",
+  "generated": "2026-12-22T21:35:29.996907+00:00",
   "area": {
     "name": "Frýdek-Místek",
     "slug": "fm"
   },
   "listings": [
-    {
-      "id": "bazos_228056570",
-      "status": "active",
-      "type": "pozemek",
-      "title": "stavební pozemky",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": null,
-      "price": 3190,
-      "price_per_m2": null,
-      "price_unknown": false,
-      "area_unknown": true,
-      "url": "https://reality.bazos.cz/inzerat/228056570/stavebni-pozemky.php",
-      "portal": "bazos",
-      "added": "2026-12-22",
-      "updated": "2026-12-22",
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 3190
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "bazos_228048865",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Stavební pozemek Dobrá Frýdek Místek",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": 1044,
-      "price": 1990000,
-      "price_per_m2": 1906,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.bazos.cz/inzerat/228048865/stavebni-pozemek-dobra-frydek-mistek.php",
-      "portal": "bazos",
-      "added": "2026-12-22",
-      "updated": "2026-12-22",
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 1990000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "realingo_24832221",
-      "status": "active",
-      "type": "dum",
-      "title": "Rodinny dum, Frýdlant nad Ostravicí - Lubno, okres Frýdek-Místek",
-      "location": "Frýdlant nad Ostravicí",
-      "location_id": "frydlant",
-      "coordinates": [
-        49.6013068221,
-        18.3762377374
-      ],
-      "area_m2": 756,
-      "price": 3477700,
-      "price_per_m2": 4600,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-frydlant-nad-ostravici-lubno-okres-frydek-mistek/24832221",
-      "portal": "realingo",
-      "added": "2026-12-09",
-      "updated": "2026-12-22",
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 3477700
-        }
-      ],
-      "removed_date": null
-    },
     {
       "id": "sreality_1562251340",
       "status": "active",
@@ -956,6 +872,29 @@
           "price": 3100
         }
       ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_771776588",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 22266 m²",
+      "location": "Čeladná",
+      "location_id": "celadna",
+      "coordinates": [
+        49.5487309952681,
+        18.3375918140113
+      ],
+      "area_m2": 22266,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/celadna/771776588",
+      "portal": "sreality",
+      "added": "2026-12-08",
+      "updated": "2026-12-08",
+      "price_history": [],
       "removed_date": null
     },
     {
@@ -4560,6 +4499,62 @@
       "removed_date": null
     },
     {
+      "id": "bazos_228056570",
+      "status": "active",
+      "type": "pozemek",
+      "title": "stavební pozemky",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": null,
+      "price": 3190,
+      "price_per_m2": null,
+      "price_unknown": false,
+      "area_unknown": true,
+      "url": "https://reality.bazos.cz/inzerat/228056570/stavebni-pozemky.php",
+      "portal": "bazos",
+      "added": "2026-12-22",
+      "updated": "2026-12-22",
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 3190
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "bazos_228048865",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Stavební pozemek Dobrá Frýdek Místek",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 1044,
+      "price": 1990000,
+      "price_per_m2": 1906,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.bazos.cz/inzerat/228048865/stavebni-pozemek-dobra-frydek-mistek.php",
+      "portal": "bazos",
+      "added": "2026-12-22",
+      "updated": "2026-12-22",
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 1990000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "bazos_228017053",
       "status": "active",
       "type": "pozemek",
@@ -6154,29 +6149,6 @@
       "removed_date": null
     },
     {
-      "id": "realingo_24846594",
-      "status": "active",
-      "type": "dum",
-      "title": "Rodinny dum, Sedliště, Frýdek-Místek",
-      "location": "Sedliště",
-      "location_id": "sedliste",
-      "coordinates": [
-        49.72,
-        18.37
-      ],
-      "area_m2": null,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": true,
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-sedliste-okres-frydek-mistek/24846594",
-      "portal": "realingo",
-      "added": "2026-12-20",
-      "updated": "2026-12-20",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
       "id": "realingo_24842637",
       "status": "active",
       "type": "dum",
@@ -6718,34 +6690,6 @@
       "removed_date": null
     },
     {
-      "id": "sousede_3731871",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavební parcely 1 742 m² Frýdek-Místek",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": 1742,
-      "price": 6079580,
-      "price_per_m2": 3490,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-1-742-m2-3731871.html",
-      "portal": "sousede",
-      "added": "2026-04-09",
-      "updated": "2026-04-09",
-      "price_history": [
-        {
-          "date": "2026-04-09",
-          "price": 6079580
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "sousede_3760296",
       "status": "active",
       "type": "pozemek",
@@ -6774,29 +6718,29 @@
       "removed_date": null
     },
     {
-      "id": "sousede_3885795",
+      "id": "sousede_3731871",
       "status": "active",
       "type": "pozemek",
-      "title": "Prodej stavební parcely 936 m² Frýdek-Místek",
+      "title": "Prodej stavební parcely 1 742 m² Frýdek-Místek",
       "location": "Frýdek-Místek",
       "location_id": "frydek_mistek",
       "coordinates": [
         49.6878,
         18.3498
       ],
-      "area_m2": 936,
-      "price": 3641040,
-      "price_per_m2": 3890,
+      "area_m2": 1742,
+      "price": 6079580,
+      "price_per_m2": 3490,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-936-m2-3885795.html",
+      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-1-742-m2-3731871.html",
       "portal": "sousede",
-      "added": "2026-09-08",
-      "updated": "2026-09-08",
+      "added": "2026-04-09",
+      "updated": "2026-04-09",
       "price_history": [
         {
-          "date": "2026-09-08",
-          "price": 3641040
+          "date": "2026-04-09",
+          "price": 6079580
         }
       ],
       "removed_date": null
@@ -6825,6 +6769,34 @@
         {
           "date": "2026-09-08",
           "price": 4641780
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sousede_3885795",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavební parcely 936 m² Frýdek-Místek",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 936,
+      "price": 3641040,
+      "price_per_m2": 3890,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-936-m2-3885795.html",
+      "portal": "sousede",
+      "added": "2026-09-08",
+      "updated": "2026-09-08",
+      "price_history": [
+        {
+          "date": "2026-09-08",
+          "price": 3641040
         }
       ],
       "removed_date": null
@@ -29628,29 +29600,6 @@
       "removed_date": "2026-12-21"
     },
     {
-      "id": "sreality_771776588",
-      "status": "removed",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 22266 m²",
-      "location": "Čeladná",
-      "location_id": "celadna",
-      "coordinates": [
-        49.5487309952681,
-        18.3375918140113
-      ],
-      "area_m2": 22266,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/celadna/771776588",
-      "portal": "sreality",
-      "added": "2026-12-08",
-      "updated": "2026-12-08",
-      "price_history": [],
-      "removed_date": "2026-12-21"
-    },
-    {
       "id": "sreality_3518304332",
       "status": "removed",
       "type": "pozemek",
@@ -29848,6 +29797,57 @@
           "price": 1990000
         }
       ],
+      "removed_date": "2026-12-22"
+    },
+    {
+      "id": "realingo_24832221",
+      "status": "removed",
+      "type": "dum",
+      "title": "Rodinny dum, Frýdlant nad Ostravicí - Lubno, okres Frýdek-Místek",
+      "location": "Frýdlant nad Ostravicí",
+      "location_id": "frydlant",
+      "coordinates": [
+        49.6013068221,
+        18.3762377374
+      ],
+      "area_m2": 756,
+      "price": 3477700,
+      "price_per_m2": 4600,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-frydlant-nad-ostravici-lubno-okres-frydek-mistek/24832221",
+      "portal": "realingo",
+      "added": "2026-12-09",
+      "updated": "2026-12-22",
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 3477700
+        }
+      ],
+      "removed_date": "2026-12-22"
+    },
+    {
+      "id": "realingo_24846594",
+      "status": "removed",
+      "type": "dum",
+      "title": "Rodinny dum, Sedliště, Frýdek-Místek",
+      "location": "Sedliště",
+      "location_id": "sedliste",
+      "coordinates": [
+        49.72,
+        18.37
+      ],
+      "area_m2": null,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": true,
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-sedliste-okres-frydek-mistek/24846594",
+      "portal": "realingo",
+      "added": "2026-12-20",
+      "updated": "2026-12-20",
+      "price_history": [],
       "removed_date": "2026-12-22"
     }
   ]
