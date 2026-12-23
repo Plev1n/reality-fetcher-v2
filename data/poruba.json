@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T12:18:59.818757+00:00",
+  "generated": "2026-12-23T21:25:47.248332+00:00",
   "area": {
     "name": "Ostrava-Poruba",
     "slug": "poruba"
@@ -33,6 +33,34 @@
         {
           "date": "2026-12-12",
           "price": 2890000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_2651021388",
+      "status": "active",
+      "type": "byt",
+      "title": "Prodej bytu 2+1 44 m²",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.8230506721025,
+        18.1737888198127
+      ],
+      "area_m2": 144,
+      "price": 3490000,
+      "price_per_m2": 24236,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/2651021388",
+      "portal": "sreality",
+      "added": "2026-12-14",
+      "updated": "2026-12-14",
+      "price_history": [
+        {
+          "date": "2026-12-14",
+          "price": 3490000
         }
       ],
       "removed_date": null
@@ -153,34 +181,6 @@
         {
           "date": "2026-11-21",
           "price": 3999900
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_2651021388",
-      "status": "active",
-      "type": "byt",
-      "title": "Prodej bytu 2+1 44 m²",
-      "location": "Ostrava-Poruba",
-      "location_id": "poruba",
-      "coordinates": [
-        49.8230506721025,
-        18.1737888198127
-      ],
-      "area_m2": 144,
-      "price": 3490000,
-      "price_per_m2": 24236,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/2651021388",
-      "portal": "sreality",
-      "added": "2026-12-14",
-      "updated": "2026-12-14",
-      "price_history": [
-        {
-          "date": "2026-12-14",
-          "price": 3490000
         }
       ],
       "removed_date": null
