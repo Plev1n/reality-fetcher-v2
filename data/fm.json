@@ -1,10 +1,229 @@
 {
-  "generated": "2026-12-22T21:35:29.996907+00:00",
+  "generated": "2026-12-23T12:18:59.361158+00:00",
   "area": {
     "name": "Frýdek-Místek",
     "slug": "fm"
   },
   "listings": [
+    {
+      "id": "bazos_228078388",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Stavební pozemek 930 m², Bukovice u Dobratic, sítě na hranic",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 930,
+      "price": 2400000,
+      "price_per_m2": 2581,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.bazos.cz/inzerat/228078388/stavebni-pozemek-930-m-bukovice-u-dobratic-site-na-hranic.php",
+      "portal": "bazos",
+      "added": "2026-12-23",
+      "updated": "2026-12-23",
+      "price_history": [
+        {
+          "date": "2026-12-23",
+          "price": 2400000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "bazos_228091112",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej restaurace v Měrkovicích, investiční příležitost, mož",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": null,
+      "price": 8500000,
+      "price_per_m2": null,
+      "price_unknown": false,
+      "area_unknown": true,
+      "url": "https://reality.bazos.cz/inzerat/228091112/prodej-restaurace-v-merkovicich-investicni-prilezitost-moz.php",
+      "portal": "bazos",
+      "added": "2026-12-23",
+      "updated": "2026-12-23",
+      "price_history": [
+        {
+          "date": "2026-12-23",
+          "price": 8500000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_2309685324",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 2004 m²",
+      "location": "Chlebovice",
+      "location_id": "chlebovice",
+      "coordinates": [
+        49.6557453974167,
+        18.2836099364547
+      ],
+      "area_m2": 2004,
+      "price": 6212400,
+      "price_per_m2": 3100,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/2309685324",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 6212400
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3289055308",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1386 m²",
+      "location": "Chlebovice",
+      "location_id": "chlebovice",
+      "coordinates": [
+        49.6557453974167,
+        18.2836099364547
+      ],
+      "area_m2": 1386,
+      "price": 4712400,
+      "price_per_m2": 3400,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/3289055308",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 4712400
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_708509772",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 999 m²",
+      "location": "Chlebovice",
+      "location_id": "chlebovice",
+      "coordinates": [
+        49.6557453974167,
+        18.2836099364547
+      ],
+      "area_m2": 999,
+      "price": 3396600,
+      "price_per_m2": 3400,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/708509772",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3396600
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3929735244",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1005 m²",
+      "location": "Chlebovice",
+      "location_id": "chlebovice",
+      "coordinates": [
+        49.6557453974167,
+        18.2836099364547
+      ],
+      "area_m2": 1005,
+      "price": 3014000,
+      "price_per_m2": 2999,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/3929735244",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3014000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1306071116",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 35119 m²",
+      "location": "Pstruží",
+      "location_id": "pstruzi",
+      "coordinates": [
+        49.574475,
+        18.334303
+      ],
+      "area_m2": 35119,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/1306071116",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1140731980",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 6329 m²",
+      "location": "FM-Skalice",
+      "location_id": "fm_skalice",
+      "coordinates": [
+        49.6537616,
+        18.4033505
+      ],
+      "area_m2": 6329,
+      "price": 1990,
+      "price_per_m2": 0,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1140731980",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 1990
+        }
+      ],
+      "removed_date": null
+    },
     {
       "id": "sreality_1562251340",
       "status": "active",
@@ -31,29 +250,6 @@
           "price": 3190
         }
       ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_1306071116",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 35119 m²",
-      "location": "Pstruží",
-      "location_id": "pstruzi",
-      "coordinates": [
-        49.574475,
-        18.334303
-      ],
-      "area_m2": 35119,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/1306071116",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [],
       "removed_date": null
     },
     {
@@ -168,118 +364,6 @@
         {
           "date": "2026-11-02",
           "price": 5599000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_2309685324",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 2004 m²",
-      "location": "Chlebovice",
-      "location_id": "chlebovice",
-      "coordinates": [
-        49.6557453974167,
-        18.2836099364547
-      ],
-      "area_m2": 2004,
-      "price": 6212400,
-      "price_per_m2": 3100,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/2309685324",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 6212400
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_3289055308",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1386 m²",
-      "location": "Chlebovice",
-      "location_id": "chlebovice",
-      "coordinates": [
-        49.6557453974167,
-        18.2836099364547
-      ],
-      "area_m2": 1386,
-      "price": 4712400,
-      "price_per_m2": 3400,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/3289055308",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 4712400
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_708509772",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 999 m²",
-      "location": "Chlebovice",
-      "location_id": "chlebovice",
-      "coordinates": [
-        49.6557453974167,
-        18.2836099364547
-      ],
-      "area_m2": 999,
-      "price": 3396600,
-      "price_per_m2": 3400,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/708509772",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3396600
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_3929735244",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1005 m²",
-      "location": "Chlebovice",
-      "location_id": "chlebovice",
-      "coordinates": [
-        49.6557453974167,
-        18.2836099364547
-      ],
-      "area_m2": 1005,
-      "price": 3014000,
-      "price_per_m2": 2999,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/3929735244",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3014000
         }
       ],
       "removed_date": null
@@ -921,34 +1005,6 @@
         {
           "date": "2026-11-02",
           "price": 3800000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_1140731980",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 6329 m²",
-      "location": "FM-Skalice",
-      "location_id": "fm_skalice",
-      "coordinates": [
-        49.6537616,
-        18.4033505
-      ],
-      "area_m2": 6329,
-      "price": 1990,
-      "price_per_m2": 0,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/1140731980",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 1990
         }
       ],
       "removed_date": null
@@ -2954,6 +3010,34 @@
       "removed_date": null
     },
     {
+      "id": "sreality_4276768844",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 106 m², pozemek 855 m²",
+      "location": "Dobrá",
+      "location_id": "dobra",
+      "coordinates": [
+        49.6738314343408,
+        18.4139307614521
+      ],
+      "area_m2": 855,
+      "price": 8200000,
+      "price_per_m2": 9591,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/dobra/4276768844",
+      "portal": "sreality",
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "price_history": [
+        {
+          "date": "2026-12-16",
+          "price": 8200000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "sreality_4222799948",
       "status": "active",
       "type": "dum",
@@ -3255,34 +3339,6 @@
         {
           "date": "2026-12-02",
           "price": 9000000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_4276768844",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 106 m², pozemek 855 m²",
-      "location": "Dobrá",
-      "location_id": "dobra",
-      "coordinates": [
-        49.6738314343408,
-        18.4139307614521
-      ],
-      "area_m2": 855,
-      "price": 8200000,
-      "price_per_m2": 9591,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/dobra/4276768844",
-      "portal": "sreality",
-      "added": "2026-12-16",
-      "updated": "2026-12-16",
-      "price_history": [
-        {
-          "date": "2026-12-16",
-          "price": 8200000
         }
       ],
       "removed_date": null
@@ -4662,34 +4718,6 @@
         {
           "date": "2026-12-17",
           "price": 2600000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "bazos_227811128",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Stavební pozemek 930 m², Bukovice u Dobratic, sítě na hranic",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": 930,
-      "price": 2400000,
-      "price_per_m2": 2581,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.bazos.cz/inzerat/227811128/stavebni-pozemek-930-m-bukovice-u-dobratic-site-na-hranic.php",
-      "portal": "bazos",
-      "added": "2026-12-16",
-      "updated": "2026-12-16",
-      "price_history": [
-        {
-          "date": "2026-12-16",
-          "price": 2400000
         }
       ],
       "removed_date": null
@@ -6746,34 +6774,6 @@
       "removed_date": null
     },
     {
-      "id": "sousede_3885811",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavební parcely 1 082 m² Frýdek-Místek",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": 1082,
-      "price": 4641780,
-      "price_per_m2": 4290,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-1-082-m2-3885811.html",
-      "portal": "sousede",
-      "added": "2026-09-08",
-      "updated": "2026-09-08",
-      "price_history": [
-        {
-          "date": "2026-09-08",
-          "price": 4641780
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "sousede_3885795",
       "status": "active",
       "type": "pozemek",
@@ -6797,6 +6797,34 @@
         {
           "date": "2026-09-08",
           "price": 3641040
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sousede_3885811",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavební parcely 1 082 m² Frýdek-Místek",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 1082,
+      "price": 4641780,
+      "price_per_m2": 4290,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-1-082-m2-3885811.html",
+      "portal": "sousede",
+      "added": "2026-09-08",
+      "updated": "2026-09-08",
+      "price_history": [
+        {
+          "date": "2026-09-08",
+          "price": 4641780
         }
       ],
       "removed_date": null
@@ -29849,6 +29877,34 @@
       "updated": "2026-12-20",
       "price_history": [],
       "removed_date": "2026-12-22"
+    },
+    {
+      "id": "bazos_227811128",
+      "status": "removed",
+      "type": "pozemek",
+      "title": "Stavební pozemek 930 m², Bukovice u Dobratic, sítě na hranic",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 930,
+      "price": 2400000,
+      "price_per_m2": 2581,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.bazos.cz/inzerat/227811128/stavebni-pozemek-930-m-bukovice-u-dobratic-site-na-hranic.php",
+      "portal": "bazos",
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "price_history": [
+        {
+          "date": "2026-12-16",
+          "price": 2400000
+        }
+      ],
+      "removed_date": "2026-12-23"
     }
   ]
 }
