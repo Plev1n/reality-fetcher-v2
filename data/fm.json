@@ -1,66 +1,10 @@
 {
-  "generated": "2026-12-24T12:21:19.403168+00:00",
+  "generated": "2026-12-24T21:22:54.932579+00:00",
   "area": {
     "name": "Frýdek-Místek",
     "slug": "fm"
   },
   "listings": [
-    {
-      "id": "sreality_1758351436",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej rodinného domu 100 m², pozemek 1168 m²",
-      "location": "Kunčičky u Bašky",
-      "location_id": "kuncicky_u_basky",
-      "coordinates": [
-        49.6450436862613,
-        18.3636317368151
-      ],
-      "area_m2": 1168,
-      "price": 5999000,
-      "price_per_m2": 5136,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/baska/1758351436",
-      "portal": "sreality",
-      "added": "2026-12-24",
-      "updated": "2026-12-24",
-      "price_history": [
-        {
-          "date": "2026-12-24",
-          "price": 5999000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "eurobydleni_10239440",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej domu 100 m, pozemek 1168 m Kunčičky u Bašky",
-      "location": "Kunčičky u Bašky",
-      "location_id": "kuncicky_u_basky",
-      "coordinates": [
-        49.635,
-        18.365
-      ],
-      "area_m2": 1168,
-      "price": 5999000,
-      "price_per_m2": 5136,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.eurobydleni.cz/prodej-domu-100-m-pozemek-1168-m-kuncicky-u-basky/detail/10239440/",
-      "portal": "eurobydleni",
-      "added": "2026-12-24",
-      "updated": "2026-12-24",
-      "price_history": [
-        {
-          "date": "2026-12-24",
-          "price": 5999000
-        }
-      ],
-      "removed_date": null
-    },
     {
       "id": "sreality_1306071116",
       "status": "active",
@@ -3070,6 +3014,34 @@
         {
           "date": "2026-11-02",
           "price": 9890000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1758351436",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 100 m², pozemek 1168 m²",
+      "location": "Kunčičky u Bašky",
+      "location_id": "kuncicky_u_basky",
+      "coordinates": [
+        49.6450436862613,
+        18.3636317368151
+      ],
+      "area_m2": 1168,
+      "price": 5999000,
+      "price_per_m2": 5136,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/baska/1758351436",
+      "portal": "sreality",
+      "added": "2026-12-24",
+      "updated": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "price": 5999000
         }
       ],
       "removed_date": null
@@ -6533,6 +6505,34 @@
       "removed_date": null
     },
     {
+      "id": "eurobydleni_10239440",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej domu 100 m, pozemek 1168 m Kunčičky u Bašky",
+      "location": "Kunčičky u Bašky",
+      "location_id": "kuncicky_u_basky",
+      "coordinates": [
+        49.635,
+        18.365
+      ],
+      "area_m2": 1168,
+      "price": 5999000,
+      "price_per_m2": 5136,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.eurobydleni.cz/prodej-domu-100-m-pozemek-1168-m-kuncicky-u-basky/detail/10239440/",
+      "portal": "eurobydleni",
+      "added": "2026-12-24",
+      "updated": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "price": 5999000
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "eurobydleni_10237470",
       "status": "active",
       "type": "pozemek",
@@ -6713,34 +6713,6 @@
       "removed_date": null
     },
     {
-      "id": "sousede_3760296",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavební parcely 990 m² Frýdek-Místek",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": 990,
-      "price": 3950100,
-      "price_per_m2": 3990,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-990-m2-3760296.html",
-      "portal": "sousede",
-      "added": "2026-05-05",
-      "updated": "2026-05-05",
-      "price_history": [
-        {
-          "date": "2026-05-05",
-          "price": 3950100
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "sousede_3731871",
       "status": "active",
       "type": "pozemek",
@@ -6769,29 +6741,57 @@
       "removed_date": null
     },
     {
-      "id": "sousede_3885811",
+      "id": "sousede_3760296",
       "status": "active",
       "type": "pozemek",
-      "title": "Prodej stavební parcely 1 082 m² Frýdek-Místek",
+      "title": "Prodej stavební parcely 990 m² Frýdek-Místek",
       "location": "Frýdek-Místek",
       "location_id": "frydek_mistek",
       "coordinates": [
         49.6878,
         18.3498
       ],
-      "area_m2": 1082,
-      "price": 4641780,
-      "price_per_m2": 4290,
+      "area_m2": 990,
+      "price": 3950100,
+      "price_per_m2": 3990,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-1-082-m2-3885811.html",
+      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-990-m2-3760296.html",
+      "portal": "sousede",
+      "added": "2026-05-05",
+      "updated": "2026-05-05",
+      "price_history": [
+        {
+          "date": "2026-05-05",
+          "price": 3950100
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sousede_3885793",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavební parcely 979 m² Frýdek-Místek",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 979,
+      "price": 3808310,
+      "price_per_m2": 3890,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-979-m2-3885793.html",
       "portal": "sousede",
       "added": "2026-09-08",
       "updated": "2026-09-08",
       "price_history": [
         {
           "date": "2026-09-08",
-          "price": 4641780
+          "price": 3808310
         }
       ],
       "removed_date": null
@@ -6825,29 +6825,29 @@
       "removed_date": null
     },
     {
-      "id": "sousede_3885793",
+      "id": "sousede_3885811",
       "status": "active",
       "type": "pozemek",
-      "title": "Prodej stavební parcely 979 m² Frýdek-Místek",
+      "title": "Prodej stavební parcely 1 082 m² Frýdek-Místek",
       "location": "Frýdek-Místek",
       "location_id": "frydek_mistek",
       "coordinates": [
         49.6878,
         18.3498
       ],
-      "area_m2": 979,
-      "price": 3808310,
-      "price_per_m2": 3890,
+      "area_m2": 1082,
+      "price": 4641780,
+      "price_per_m2": 4290,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-979-m2-3885793.html",
+      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-1-082-m2-3885811.html",
       "portal": "sousede",
       "added": "2026-09-08",
       "updated": "2026-09-08",
       "price_history": [
         {
           "date": "2026-09-08",
-          "price": 3808310
+          "price": 4641780
         }
       ],
       "removed_date": null
