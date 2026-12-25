@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T12:12:14.184572+00:00",
+  "generated": "2026-12-25T21:30:16.886570+00:00",
   "area": {
     "name": "Ostrava-Poruba",
     "slug": "poruba"
@@ -33,6 +33,38 @@
         {
           "date": "2026-12-12",
           "price": 2890000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1867513932",
+      "status": "active",
+      "type": "byt",
+      "title": "Prodej bytu 3+1 67 m²",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.8226598901105,
+        18.1883568902208
+      ],
+      "area_m2": 167,
+      "price": 3999900,
+      "price_per_m2": 23951,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/1867513932",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-21",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 4000000
+        },
+        {
+          "date": "2026-11-21",
+          "price": 3999900
         }
       ],
       "removed_date": null
@@ -149,38 +181,6 @@
         {
           "date": "2026-11-23",
           "price": 2390000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_1867513932",
-      "status": "active",
-      "type": "byt",
-      "title": "Prodej bytu 3+1 67 m²",
-      "location": "Ostrava-Poruba",
-      "location_id": "poruba",
-      "coordinates": [
-        49.8226598901105,
-        18.1883568902208
-      ],
-      "area_m2": 167,
-      "price": 3999900,
-      "price_per_m2": 23951,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/1867513932",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-21",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 4000000
-        },
-        {
-          "date": "2026-11-21",
-          "price": 3999900
         }
       ],
       "removed_date": null
