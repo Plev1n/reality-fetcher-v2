@@ -1,117 +1,34 @@
 {
-  "generated": "2026-12-26T20:12:05.172619+00:00",
+  "generated": "2026-12-27T11:46:14.139180+00:00",
   "area": {
     "name": "Frýdek-Místek",
     "slug": "fm"
   },
   "listings": [
     {
-      "id": "sreality_3344785484",
+      "id": "bazos_228192339",
       "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1371 m²",
-      "location": "Janovice",
-      "location_id": "janovice",
+      "type": "dum",
+      "title": "Prodej malebné chaty k celoročnímu užívání v Kozlovi, 135820",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
       "coordinates": [
-        49.621408992368,
-        18.4060198846009
+        49.6878,
+        18.3498
       ],
-      "area_m2": 1371,
-      "price": 2990000,
-      "price_per_m2": 2181,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/janovice/3344785484",
-      "portal": "sreality",
-      "added": "2026-12-02",
-      "updated": "2026-12-08",
-      "price_history": [
-        {
-          "date": "2026-12-02",
-          "price": 3200000
-        },
-        {
-          "date": "2026-12-08",
-          "price": 2990000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_1306071116",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 35119 m²",
-      "location": "Pstruží",
-      "location_id": "pstruzi",
-      "coordinates": [
-        49.574475,
-        18.334303
-      ],
-      "area_m2": 35119,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/1306071116",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_1244364876",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1875 m²",
-      "location": "Janovice",
-      "location_id": "janovice",
-      "coordinates": [
-        49.62335,
-        18.390603
-      ],
-      "area_m2": 1875,
+      "area_m2": null,
       "price": 3990000,
-      "price_per_m2": 2128,
+      "price_per_m2": null,
       "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/janovice/1244364876",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
+      "area_unknown": true,
+      "url": "https://reality.bazos.cz/inzerat/228192339/prodej-malebne-chaty-k-celorocnimu-uzivani-v-kozlovi-135820.php",
+      "portal": "bazos",
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
       "price_history": [
         {
-          "date": "2026-11-02",
+          "date": "2026-12-27",
           "price": 3990000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_2481939276",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 2715 m²",
-      "location": "Řepiště",
-      "location_id": "repiste",
-      "coordinates": [
-        49.7333779747656,
-        18.3170719350201
-      ],
-      "area_m2": 2715,
-      "price": 5900000,
-      "price_per_m2": 2173,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/repiste/2481939276",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 5900000
         }
       ],
       "removed_date": null
@@ -224,6 +141,117 @@
         {
           "date": "2026-11-02",
           "price": 3014000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1306071116",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 35119 m²",
+      "location": "Pstruží",
+      "location_id": "pstruzi",
+      "coordinates": [
+        49.574475,
+        18.334303
+      ],
+      "area_m2": 35119,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/pstruzi/1306071116",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_3344785484",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1371 m²",
+      "location": "Janovice",
+      "location_id": "janovice",
+      "coordinates": [
+        49.621408992368,
+        18.4060198846009
+      ],
+      "area_m2": 1371,
+      "price": 2990000,
+      "price_per_m2": 2181,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/janovice/3344785484",
+      "portal": "sreality",
+      "added": "2026-12-02",
+      "updated": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-02",
+          "price": 3200000
+        },
+        {
+          "date": "2026-12-08",
+          "price": 2990000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_1244364876",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1875 m²",
+      "location": "Janovice",
+      "location_id": "janovice",
+      "coordinates": [
+        49.62335,
+        18.390603
+      ],
+      "area_m2": 1875,
+      "price": 3990000,
+      "price_per_m2": 2128,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/janovice/1244364876",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3990000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_2481939276",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 2715 m²",
+      "location": "Řepiště",
+      "location_id": "repiste",
+      "coordinates": [
+        49.7333779747656,
+        18.3170719350201
+      ],
+      "area_m2": 2715,
+      "price": 5900000,
+      "price_per_m2": 2173,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/repiste/2481939276",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 5900000
         }
       ],
       "removed_date": null
@@ -876,29 +904,6 @@
           "price": 3100
         }
       ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_771776588",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 22266 m²",
-      "location": "Čeladná",
-      "location_id": "celadna",
-      "coordinates": [
-        49.5487309952681,
-        18.3375918140113
-      ],
-      "area_m2": 22266,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/celadna/771776588",
-      "portal": "sreality",
-      "added": "2026-12-08",
-      "updated": "2026-12-08",
-      "price_history": [],
       "removed_date": null
     },
     {
@@ -2260,6 +2265,34 @@
         {
           "date": "2026-11-02",
           "price": 2990000
+        }
+      ],
+      "removed_date": null
+    },
+    {
+      "id": "sreality_78975564",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 1256 m²",
+      "location": "FM-Lískovec",
+      "location_id": "fm_liskovec",
+      "coordinates": [
+        49.7098616116882,
+        18.3307702503812
+      ],
+      "area_m2": 1256,
+      "price": 2999000,
+      "price_per_m2": 2388,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/78975564",
+      "portal": "sreality",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 2999000
         }
       ],
       "removed_date": null
@@ -4340,6 +4373,29 @@
       "removed_date": null
     },
     {
+      "id": "sreality_1527742540",
+      "status": "active",
+      "type": "dum",
+      "title": "Prodej rodinného domu 0 m², pozemek 0 m²",
+      "location": "Sedliště",
+      "location_id": "sedliste",
+      "coordinates": [
+        49.71836511592695,
+        18.368690478191663
+      ],
+      "area_m2": null,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": true,
+      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/sedliste/1527742540",
+      "portal": "sreality",
+      "added": "2026-11-05",
+      "updated": "2026-11-05",
+      "price_history": [],
+      "removed_date": null
+    },
+    {
       "id": "sreality_2921726796",
       "status": "active",
       "type": "dum",
@@ -5843,34 +5899,6 @@
       "removed_date": null
     },
     {
-      "id": "bazos_225635343",
-      "status": "active",
-      "type": "dum",
-      "title": "Prodej malebné chaty k celoročnímu užívání v Kozlovi, 135820",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": null,
-      "price": 3990000,
-      "price_per_m2": null,
-      "price_unknown": false,
-      "area_unknown": true,
-      "url": "https://reality.bazos.cz/inzerat/225635343/prodej-malebne-chaty-k-celorocnimu-uzivani-v-kozlovi-135820.php",
-      "portal": "bazos",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3990000
-        }
-      ],
-      "removed_date": null
-    },
-    {
       "id": "bazos_226429678",
       "status": "active",
       "type": "dum",
@@ -6727,6 +6755,34 @@
       "removed_date": null
     },
     {
+      "id": "sousede_3760296",
+      "status": "active",
+      "type": "pozemek",
+      "title": "Prodej stavební parcely 990 m² Frýdek-Místek",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": 990,
+      "price": 3950100,
+      "price_per_m2": 3990,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-990-m2-3760296.html",
+      "portal": "sousede",
+      "added": "2026-05-05",
+      "updated": "2026-05-05",
+      "price_history": [
+        {
+          "date": "2026-05-05",
+          "price": 3950100
+        }
+      ],
+      "removed_date": null
+    },
+    {
       "id": "sousede_3731871",
       "status": "active",
       "type": "pozemek",
@@ -6755,29 +6811,29 @@
       "removed_date": null
     },
     {
-      "id": "sousede_3760296",
+      "id": "sousede_3885793",
       "status": "active",
       "type": "pozemek",
-      "title": "Prodej stavební parcely 990 m² Frýdek-Místek",
+      "title": "Prodej stavební parcely 979 m² Frýdek-Místek",
       "location": "Frýdek-Místek",
       "location_id": "frydek_mistek",
       "coordinates": [
         49.6878,
         18.3498
       ],
-      "area_m2": 990,
-      "price": 3950100,
-      "price_per_m2": 3990,
+      "area_m2": 979,
+      "price": 3808310,
+      "price_per_m2": 3890,
       "price_unknown": false,
       "area_unknown": false,
-      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-990-m2-3760296.html",
+      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-979-m2-3885793.html",
       "portal": "sousede",
-      "added": "2026-05-05",
-      "updated": "2026-05-05",
+      "added": "2026-09-08",
+      "updated": "2026-09-08",
       "price_history": [
         {
-          "date": "2026-05-05",
-          "price": 3950100
+          "date": "2026-09-08",
+          "price": 3808310
         }
       ],
       "removed_date": null
@@ -6834,34 +6890,6 @@
         {
           "date": "2026-09-08",
           "price": 4641780
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sousede_3885793",
-      "status": "active",
-      "type": "pozemek",
-      "title": "Prodej stavební parcely 979 m² Frýdek-Místek",
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "area_m2": 979,
-      "price": 3808310,
-      "price_per_m2": 3890,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://reality.sousede.cz/prodej/pozemky/stavebni-parcely/frydek-mistek/prodej-stavebni-parcely-979-m2-3885793.html",
-      "portal": "sousede",
-      "added": "2026-09-08",
-      "updated": "2026-09-08",
-      "price_history": [
-        {
-          "date": "2026-09-08",
-          "price": 3808310
         }
       ],
       "removed_date": null
@@ -29535,29 +29563,6 @@
       "removed_date": "2026-12-19"
     },
     {
-      "id": "sreality_1527742540",
-      "status": "removed",
-      "type": "dum",
-      "title": "Prodej rodinného domu 0 m², pozemek 0 m²",
-      "location": "Sedliště",
-      "location_id": "sedliste",
-      "coordinates": [
-        49.71836511592695,
-        18.368690478191663
-      ],
-      "area_m2": null,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": true,
-      "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/sedliste/1527742540",
-      "portal": "sreality",
-      "added": "2026-11-05",
-      "updated": "2026-11-05",
-      "price_history": [],
-      "removed_date": "2026-12-20"
-    },
-    {
       "id": "bazos_225334682",
       "status": "removed",
       "type": "pozemek",
@@ -29991,34 +29996,6 @@
       "removed_date": "2026-12-24"
     },
     {
-      "id": "sreality_78975564",
-      "status": "removed",
-      "type": "pozemek",
-      "title": "Prodej stavebního pozemku 1256 m²",
-      "location": "FM-Lískovec",
-      "location_id": "fm_liskovec",
-      "coordinates": [
-        49.7098616116882,
-        18.3307702503812
-      ],
-      "area_m2": 1256,
-      "price": 2999000,
-      "price_per_m2": 2388,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/frydek-mistek/78975564",
-      "portal": "sreality",
-      "added": "2026-11-02",
-      "updated": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 2999000
-        }
-      ],
-      "removed_date": "2026-12-24"
-    },
-    {
       "id": "idnes_6adf4c55c7483895930a6457",
       "status": "removed",
       "type": "dum",
@@ -30091,6 +30068,57 @@
       "updated": "2026-12-23",
       "price_history": [],
       "removed_date": "2026-12-25"
+    },
+    {
+      "id": "sreality_771776588",
+      "status": "removed",
+      "type": "pozemek",
+      "title": "Prodej stavebního pozemku 22266 m²",
+      "location": "Čeladná",
+      "location_id": "celadna",
+      "coordinates": [
+        49.5487309952681,
+        18.3375918140113
+      ],
+      "area_m2": 22266,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/celadna/771776588",
+      "portal": "sreality",
+      "added": "2026-12-08",
+      "updated": "2026-12-08",
+      "price_history": [],
+      "removed_date": "2026-12-27"
+    },
+    {
+      "id": "bazos_225635343",
+      "status": "removed",
+      "type": "dum",
+      "title": "Prodej malebné chaty k celoročnímu užívání v Kozlovi, 135820",
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "area_m2": null,
+      "price": 3990000,
+      "price_per_m2": null,
+      "price_unknown": false,
+      "area_unknown": true,
+      "url": "https://reality.bazos.cz/inzerat/225635343/prodej-malebne-chaty-k-celorocnimu-uzivani-v-kozlovi-135820.php",
+      "portal": "bazos",
+      "added": "2026-11-02",
+      "updated": "2026-11-02",
+      "price_history": [
+        {
+          "date": "2026-11-02",
+          "price": 3990000
+        }
+      ],
+      "removed_date": "2026-12-27"
     }
   ]
 }
