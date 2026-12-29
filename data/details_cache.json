@@ -3323,5 +3323,30 @@
     "listed_since": null,
     "old_price": null,
     "description": null
+  },
+  "realingo_24851459": {
+    "url": "https://www.realingo.cz/prodej/dum-rodinny-pod-kabatici-frydek-mistek-chlebovice/24851459",
+    "fetched": "2026-12-29",
+    "ok": true,
+    "title": "Premium nabídka: Prodej rodinného domu - Chlebovice, Frýdek-Místek",
+    "price": null,
+    "location": null,
+    "usable_area": null,
+    "plot_area": null,
+    "built_area": null,
+    "rooms": null,
+    "disposition": null,
+    "year_built": null,
+    "condition": null,
+    "construction": null,
+    "heating": null,
+    "sewer": null,
+    "gas": null,
+    "penb": null,
+    "agency": null,
+    "ref_number": null,
+    "listed_since": null,
+    "old_price": null,
+    "description": null
   }
 }

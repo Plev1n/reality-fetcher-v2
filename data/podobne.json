@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T14:02:24.734127+00:00",
+  "generated": "2026-12-29T00:44:00.162951+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -1454,6 +1454,57 @@
       }
     },
     {
+      "id": "realingo_24851459",
+      "title": "Rodinny dum, Chlebovice, Frýdek-Místek",
+      "url": "https://www.realingo.cz/prodej/dum-rodinny-pod-kabatici-frydek-mistek-chlebovice/24851459",
+      "portal": "realingo",
+      "price": null,
+      "location": "Chlebovice",
+      "location_id": "chlebovice",
+      "added": "2026-12-29",
+      "price_history": [],
+      "area_m2": null,
+      "coordinates": [
+        49.65,
+        18.28
+      ],
+      "score": 58,
+      "reasons": [
+        "cena neuvedena",
+        "užitná plocha neznámá",
+        "pozemek neznámý",
+        "obec ✓",
+        "čeká na detail inzerátu"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://www.realingo.cz/prodej/dum-rodinny-pod-kabatici-frydek-mistek-chlebovice/24851459",
+        "fetched": "2026-12-29",
+        "ok": true,
+        "title": "Premium nabídka: Prodej rodinného domu - Chlebovice, Frýdek-Místek",
+        "price": null,
+        "location": null,
+        "usable_area": null,
+        "plot_area": null,
+        "built_area": null,
+        "rooms": null,
+        "disposition": null,
+        "year_built": null,
+        "condition": null,
+        "construction": null,
+        "heating": null,
+        "sewer": null,
+        "gas": null,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": null
+      }
+    },
+    {
       "id": "sreality_1444679756",
       "title": "Prodej rodinného domu 120 m², pozemek 2887 m²",
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/frydlant-nad-ostravici/1444679756",
@@ -2164,6 +2215,56 @@
       }
     },
     {
+      "id": "bazos_226873164",
+      "title": "Rodinné sídlo v Beskydech - místo pro život podle vl, 135832",
+      "url": "https://reality.bazos.cz/inzerat/226873164/rodinne-sidlo-v-beskydech-misto-pro-zivot-podle-vl-135832.php",
+      "portal": "bazos",
+      "price": null,
+      "location": "Frýdek-Místek",
+      "location_id": "frydek_mistek",
+      "added": "2026-12-10",
+      "price_history": [],
+      "area_m2": null,
+      "coordinates": [
+        49.6878,
+        18.3498
+      ],
+      "score": 22,
+      "reasons": [
+        "cena neuvedena",
+        "užitná 708 m² ✗",
+        "pozemek 8 148 m² ✗",
+        "město ~"
+      ],
+      "match": false,
+      "new": false,
+      "details": {
+        "url": "https://reality.bazos.cz/inzerat/226873164/rodinne-sidlo-v-beskydech-misto-pro-zivot-podle-vl-135832.php",
+        "fetched": "2026-12-10",
+        "ok": true,
+        "title": "Rodinné sídlo v Beskydech - místo pro život podle vl, 135832",
+        "price": null,
+        "location": null,
+        "usable_area": 708,
+        "plot_area": 8148,
+        "built_area": 435,
+        "rooms": null,
+        "disposition": null,
+        "year_built": null,
+        "condition": null,
+        "construction": null,
+        "heating": "domu",
+        "sewer": "septik / jímka",
+        "gas": true,
+        "penb": null,
+        "agency": null,
+        "ref_number": null,
+        "listed_since": null,
+        "old_price": null,
+        "description": "Rodinné sídlo v Beskydech. Místo pro několik generací, podnikání i život podle vlastních pravidel. Jsou nemovitosti, které nabízejí bydlení. A pak jsou místa, která vytvářejí prostor pro životní příběh celé rodiny. Právě takové je toto výjimečné rodinné sídlo na Morávce. S celkovou podlahovou plochou 708 m² a rozlehlým slunným pozemkem o výměře přes 8 000 m² nabízí prostor, který dnes jen stěží hledá srovnání. Dům byl navržen tak, aby poskytoval komfort početné rodině, vícegeneračnímu soužití i možnost propojit bydlení s podnikáním, aniž by se jednotlivé funkce vzájemně rušily. Velkou výhodou jsou dva samostatné vstupy, které umožňují oddělit soukromou a pracovní část domu nebo vytvořit samostatné zázemí pro další členy rodiny. Interiér nabízí velkorysé obytné prostory a nadstandardní zázemí včetně sedm... Číslo zakázky: 135832 Typ budovy: cihlová Poloha objektu: samostatný Typ domu: patrový Sklep: není Energetická náročnost budovy: C - Úsporná Bazén: Ne Garáž: Ano Velikost domu: 5 a více pokojů Druh domu: vícegenerační dům Počet podlaží objektu: 2 Stav objektu: velmi dobrý Plocha pozemku: 8 148 m2 Zastavěná plocha: 435 m2 Užitná plocha: 708 m2 Umístění objektu: klidná část obce Obytná plocha: 441 m2 Kvalitativní standard: dům z klasických materiálů Počet pokojů: 12 Podlahová plocha: 708 m2 Nízkoenergetický: Ano Schodiště: zábradlí - betonové Komunikace: štěrková Telekomunikace: internet Ostatní rozvody: kabelové rozvody Doprava: MHD, autobus Elektřina: 230V, 400V Voda: vodovod, retenční nádrž na dešt’ovou vodu Odpad: septik s přepadem Plyn: plynovod Občanská vybavenost: škola, školka, pošta, supermarket Ostatní vybavení: plot, garáž Další nebytové prostory: dvojgaráž Počet fází: 3 fáze Hlavní jistič: 63A Zdroj topení: tepelné čerpadlo, krbová kamna, krb Topné těleso: podlahové vytápění, krbová kamna, krb Zdroj teplé vody: tepelné čerpadlo Vybaveno: Ano Popis vybavení: Z vybavení zůstává veškerý vestavěný nábytek na míru včetně kuchyně. Ostatní po dohodě s kupujícím. Celková plocha nebytových prostor: 246 m2 Poskytovatel internetového připojení: Felix Šárek Rychlost internetového připojení: 100 Mbit/s Rok kolaudace: 2 019 Plocha zahrady: 8 148 m2 Topení: ústřední - elektrické Konstrukční prvky: kov, dřevo, beton, Ytong, keramika, sádrokarton, pálená taška Měsíční poplatky: 14 000 Měsíční poplatky - počet osob: 4 Měsíční poplatky - poznámka: Počet osob více-méně nehraje defacto roli. Největší spotřeba je na vytápění domu. Stočné se neplatí."
+      }
+    },
+    {
       "id": "bazos_228230667",
       "title": "Prodej rodinného domu 3+kk s terasou a s okrasnou za, 137102",
       "url": "https://reality.bazos.cz/inzerat/228230667/prodej-rodinneho-domu-3kk-s-terasou-a-s-okrasnou-za-137102.php",
@@ -2262,56 +2363,6 @@
         "listed_since": null,
         "old_price": null,
         "description": "Některé domy se kupují pro bydlení. Jiné se kupují pro budoucnost. Právě takový je tento výjimečný statek v obci Žabeň s více než 10 840 m² pozemků, které nabízí prostor pro hospodaření, chov zvířat, pěstování plodin nebo vytvoření rodinného sídla pro několik generací. Dům z roku 1877 prošel v minulosti zásadními investicemi do exteriéru. Má zateplenou fasádu se silikonovou omítkou, plastová okna s trojskly a střechu z glazovaných pálených tašek. Přibližně před 50 lety byly obvodové zdi odborně podřezány, takže stavba stojí na zdravých základech. Dispozice nabízí mimořádně velkorysý prostor: ✅ přízemí se třemi velkými místnostmi, kuchyní, koupelnou a hospodářskou částí ✅ patro se dvěma dalšími prostornými pokoji, kuchyní, koupelnou a WC ✅ podkrovní podlaží s dalším velkým pokojem ✅ zachovalé a zdravé krovy včetně parozábran a difuzních fólií Je fér říct i druhou stránku věci. Dům je již třetím rokem neobývaný a nevytápěný, což se začíná projevovat na vnitřních omítkách. Int... Číslo zakázky: 136920 Typ budovy: smíšená Poloha objektu: samostatný Typ domu: patrový Sklep: není Energetická náročnost budovy: G - Mimořádně nehospodárná Bazén: Ne Garáž: Ano Velikost domu: 5 a více pokojů Druh domu: zemědělská usedlost Počet podlaží objektu: 3 Stav objektu: dobrý Plocha pozemku: 10 840 m2 Zastavěná plocha: 220 m2 Užitná plocha: 360 m2 Umístění objektu: centrum obce Obytná plocha: 180 m2 Kvalitativní standard: dům z klasických materiálů Počet pokojů: 7 Podlahová plocha: 200 m2 Nízkoenergetický: Ne Plocha balkonu: 6 m2 Rok rekonstrukce: 1 972 Schodiště: zábradlí - dřevěné Komunikace: asfaltová Doprava: vlak, dálnice, silnice, MHD, autobus Elektřina: 230V, 380V, 400V Voda: místní zdroj vody, vodovod, rozvod studené a teplé vody, studna Odpad: kanalizace Plyn: plynovod Občanská vybavenost: škola, školka, pošta, supermarket Ostatní vybavení: plot, garáž Další nebytové prostory: garáž, přístřešek, stodola, hospodářská budova, pergola, dílna, kůlna Počet fází: 3 fáze Zdroj topení: plynový kotel, kotel na tuhá paliva Topné těleso: radiátory Zdroj teplé vody: plynový kotel Fotovoltaika: Ne Solární (termické) panely: Ne Typ studny: kopaná studna Celková plocha nebytových prostor: 200 m2 Typ střechy: sedlová Dílna: 25 m2 Střešní krytina: pálená taška Plocha zahrady: 10 840 m2 Topení: ústřední - plynové Měsíční poplatky: 1 800 Měsíční poplatky - poznámka: nemovitost se aktuálně nevytápí, pouze minimální spotřeba energií z důvodu nevyužití domu."
-      }
-    },
-    {
-      "id": "bazos_226873164",
-      "title": "Rodinné sídlo v Beskydech - místo pro život podle vl, 135832",
-      "url": "https://reality.bazos.cz/inzerat/226873164/rodinne-sidlo-v-beskydech-misto-pro-zivot-podle-vl-135832.php",
-      "portal": "bazos",
-      "price": null,
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "added": "2026-12-10",
-      "price_history": [],
-      "area_m2": null,
-      "coordinates": [
-        49.6878,
-        18.3498
-      ],
-      "score": 22,
-      "reasons": [
-        "cena neuvedena",
-        "užitná 708 m² ✗",
-        "pozemek 8 148 m² ✗",
-        "město ~"
-      ],
-      "match": false,
-      "new": false,
-      "details": {
-        "url": "https://reality.bazos.cz/inzerat/226873164/rodinne-sidlo-v-beskydech-misto-pro-zivot-podle-vl-135832.php",
-        "fetched": "2026-12-10",
-        "ok": true,
-        "title": "Rodinné sídlo v Beskydech - místo pro život podle vl, 135832",
-        "price": null,
-        "location": null,
-        "usable_area": 708,
-        "plot_area": 8148,
-        "built_area": 435,
-        "rooms": null,
-        "disposition": null,
-        "year_built": null,
-        "condition": null,
-        "construction": null,
-        "heating": "domu",
-        "sewer": "septik / jímka",
-        "gas": true,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": null,
-        "old_price": null,
-        "description": "Rodinné sídlo v Beskydech. Místo pro několik generací, podnikání i život podle vlastních pravidel. Jsou nemovitosti, které nabízejí bydlení. A pak jsou místa, která vytvářejí prostor pro životní příběh celé rodiny. Právě takové je toto výjimečné rodinné sídlo na Morávce. S celkovou podlahovou plochou 708 m² a rozlehlým slunným pozemkem o výměře přes 8 000 m² nabízí prostor, který dnes jen stěží hledá srovnání. Dům byl navržen tak, aby poskytoval komfort početné rodině, vícegeneračnímu soužití i možnost propojit bydlení s podnikáním, aniž by se jednotlivé funkce vzájemně rušily. Velkou výhodou jsou dva samostatné vstupy, které umožňují oddělit soukromou a pracovní část domu nebo vytvořit samostatné zázemí pro další členy rodiny. Interiér nabízí velkorysé obytné prostory a nadstandardní zázemí včetně sedm... Číslo zakázky: 135832 Typ budovy: cihlová Poloha objektu: samostatný Typ domu: patrový Sklep: není Energetická náročnost budovy: C - Úsporná Bazén: Ne Garáž: Ano Velikost domu: 5 a více pokojů Druh domu: vícegenerační dům Počet podlaží objektu: 2 Stav objektu: velmi dobrý Plocha pozemku: 8 148 m2 Zastavěná plocha: 435 m2 Užitná plocha: 708 m2 Umístění objektu: klidná část obce Obytná plocha: 441 m2 Kvalitativní standard: dům z klasických materiálů Počet pokojů: 12 Podlahová plocha: 708 m2 Nízkoenergetický: Ano Schodiště: zábradlí - betonové Komunikace: štěrková Telekomunikace: internet Ostatní rozvody: kabelové rozvody Doprava: MHD, autobus Elektřina: 230V, 400V Voda: vodovod, retenční nádrž na dešt’ovou vodu Odpad: septik s přepadem Plyn: plynovod Občanská vybavenost: škola, školka, pošta, supermarket Ostatní vybavení: plot, garáž Další nebytové prostory: dvojgaráž Počet fází: 3 fáze Hlavní jistič: 63A Zdroj topení: tepelné čerpadlo, krbová kamna, krb Topné těleso: podlahové vytápění, krbová kamna, krb Zdroj teplé vody: tepelné čerpadlo Vybaveno: Ano Popis vybavení: Z vybavení zůstává veškerý vestavěný nábytek na míru včetně kuchyně. Ostatní po dohodě s kupujícím. Celková plocha nebytových prostor: 246 m2 Poskytovatel internetového připojení: Felix Šárek Rychlost internetového připojení: 100 Mbit/s Rok kolaudace: 2 019 Plocha zahrady: 8 148 m2 Topení: ústřední - elektrické Konstrukční prvky: kov, dřevo, beton, Ytong, keramika, sádrokarton, pálená taška Měsíční poplatky: 14 000 Měsíční poplatky - počet osob: 4 Měsíční poplatky - poznámka: Počet osob více-méně nehraje defacto roli. Největší spotřeba je na vytápění domu. Stočné se neplatí."
       }
     }
   ],
