@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T22:15:13.215113+00:00",
+  "generated": "2026-12-30T12:40:58.933647+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -734,57 +734,6 @@
         "listed_since": "2026-10-19",
         "old_price": null,
         "description": "Ve výhradním zastoupení majitele nabízíme k prodeji rodinný dům se zahradou v centru obce Baška u Frýdku-Místku, situovaný na rovinatém pozemku o celkové výměře 1 385 m².\r\nPředností této nabídky je spojení velkého pozemku, přímo v centru obce a současně dobré dostupnosti do okolních měst i nedalekých Beskyd.\r\n\r\nPozemek tvoří 416 m² zastavěné plochy a nádvoří a 969 m² zahrady, celkem tedy 1 385 m².\r\nSoučástí pozemku je rodinný dům a navazující vedlejší stavby (garáž, dílna). Dům se nachází ve slepé, neprůjezdné ulici, přitom v dosahu běžné občanské vybavenosti.\r\n\r\nStávající rodinný dům je určen ke kompletní rekonstrukci. Je potřeba počítat s celkovou obnovou technického stavu, zejména rozvodů a napojení elektřiny, vody a kanalizace, dále s výměnou oken, dveří, s opravou a zateplením střechy, a s dalšími stavebními zásahy. Na hranici pozemku je přiveden plyn, takže lze vybudovat do domu přípojku.\r\nSoučástí domu je také půdní prostor, který dnes slouží pouze jako sklad. Při kompletní rekonstrukci se nabízí možnost její přestavby a tím rozšíření obytné části domu o další místnosti. Konkrétní rozsah využití podkroví bude záviset na stavebně-technickém posouzení konstrukcí, dispozičním řešení a splnění příslušných stavebních požadavků.\r\n\r\nPrávě tento stav nemovitosti (ke kompletní rekonstrukci) však dává možnost pojmout budoucí bydlení skutečně od základu podle vlastních představ – bez nutnosti přizpůsobovat se stávající dispozici domu a z toho plynoucích kompromisů.\r\nTakže alternativou k rekonstrukci, může být i rozhodnutí o odstranění stávajícího domu a realizaci nového rodinného domu. Nemovitost se podle aktuálního Územního plánu nachází v ploše SV – smíšené obytné venkovské, kde jsou rodinné domy hlavním způsobem využití. Konkrétní nový stavební záměr by však podléhal příslušnému povolovacímu procesu a posouzení místních regulativů a ochranných pásem.\r\n\r\nVýhodou nabízené nemovitosti je samotná poloha v centru obce. V obci je dostupná obvyklá občanská vybavenost – obecní úřad, základní škola, mateřská škola, knihovna, obchod, praktický lékař a další běžné služby.\r\nObec Baška zároveň nabízí velmi dobrou polohu mezi Frýdkem-Místkem a Beskydami. Rychle dostupný je nejen Frýdek-Místek, ale také Frýdlant nad Ostravicí, nebo další oblíbené podhorské lokality, Čeladná a Ostravice.\r\nNedaleko pozemku se nachází oblíbená rekreační oblast - vodní nádrž Baška, vhodná ke koupání a vodním sportům. Procházky, nebo cykloturistika v okolí řeky Ostravice, která protéká obcí je dalším bonusem této lokality a během několika minut jízdy se dostanete přímo do Beskyd.\r\n\r\nTato nemovitost proto dává smysl především tomu, kdo nehledá hotový dům, ale zajímavé místo a dostatek prostoru, kde bude mít možnost vytvořit si budoucí bydlení přesně podle vlastních představ."
-      }
-    },
-    {
-      "id": "realingo_24758699",
-      "title": "Rodinny dum, Baška, 739 01",
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-baska-kuncicky-u-basky-okres-frydek-mistek/24758699",
-      "portal": "realingo",
-      "price": null,
-      "location": "Baška",
-      "location_id": "baska",
-      "added": "2026-12-28",
-      "price_history": [],
-      "area_m2": 1003,
-      "coordinates": [
-        49.642734,
-        18.369656
-      ],
-      "score": 75,
-      "reasons": [
-        "cena neuvedena",
-        "užitná plocha neznámá",
-        "pozemek 1 003 m² ✓",
-        "4+kk ✓",
-        "obec ✓"
-      ],
-      "match": true,
-      "new": true,
-      "details": {
-        "url": "https://www.realingo.cz/prodej/dum-rodinny-baska-kuncicky-u-basky-okres-frydek-mistek/24758699",
-        "fetched": "2026-12-28",
-        "ok": true,
-        "title": "Prodej rodinného domu , Baška, 739 01",
-        "price": null,
-        "location": null,
-        "usable_area": null,
-        "plot_area": 1003,
-        "built_area": null,
-        "rooms": 4,
-        "disposition": "4+kk",
-        "year_built": null,
-        "condition": "novostavba",
-        "construction": "cihlová",
-        "heating": "- Krbová vložka v OP(sekundární zdroj) bez tepelného výměníku - možnost krbových kamen",
-        "sewer": null,
-        "gas": null,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": null,
-        "old_price": null,
-        "description": null
       }
     },
     {
@@ -2425,7 +2374,6 @@
     "sreality_316694604",
     "sreality_4043333708",
     "sreality_47013964",
-    "realingo_24758699",
     "sreality_1806041164",
     "bazos_227518230",
     "sreality_700936268",
