@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T23:59:37.000133+00:00",
+  "generated": "2026-12-31T13:00:38.357424+00:00",
   "profile": {
     "slug": "podobne",
     "name": "Podobné domy (vzor: Pržno, Kunčičky u Bašky)",
@@ -1938,58 +1938,6 @@
         "listed_since": "2026-09-10",
         "old_price": null,
         "description": "Unavuje Vás dělat kompromisy v cizích rekonstrukcích? Tady dostáváte neopakovatelnou šanci! Všechny náročné vnější práce jsou již hotové a vnitřní prostory si dokončíte přesně podle svých snů a standardů – bez skrytých vad, bez cizího vkusu a bez ústupků.<br />\r\n<br />\r\nDům o zastavěné ploše 64 m² stojí na pozemku se zahradou 846 m². Součástí je venkovní pergola, menší plechová garáž a sklep.<br />\r\n<br />\r\nStřecha je valbová, krytina speciální IPA. Zvenčí má dům nové zateplení, dřevěné obložení a nová plastová okna. Vnitřek je připraven k dokončení dle představ kupujícího (fotografie obsahují AI návrhy možného vzhledu). Konstrukce domu je smíšená – více info po telefonu.<br />\r\n<br />\r\nInženýrské sítě:<br />\r\nPřívod nové elektřiny v zemi, obecní voda přivedena, odpady napojeny na kanalizaci, možnost napojení na plyn, který je na hranici pozemku.<br />\r\n<br />\r\nHodoňovice nabízí skvělou atmosféru i bohatý společenský život – pořádají se zde tradiční akce jako pálení čarodějnic, stavění i kácení máje nebo letní kino. <br />\r\n<br />\r\nNeváhejte a zavolejte!"
-      }
-    },
-    {
-      "id": "realingo_24636574",
-      "title": "Rodinny dum, Frýdek-Místek, 738 01",
-      "url": "https://www.realingo.cz/prodej/dum-rodinny-frydek-mistek-738-01/24636574",
-      "portal": "realingo",
-      "price": null,
-      "location": "Frýdek-Místek",
-      "location_id": "frydek_mistek",
-      "added": "2026-11-02",
-      "price_history": [],
-      "area_m2": null,
-      "coordinates": [
-        49.680736,
-        18.340302
-      ],
-      "score": 42,
-      "reasons": [
-        "cena neuvedena",
-        "užitná plocha neznámá",
-        "pozemek neznámý",
-        "1+1 ✗",
-        "město ~",
-        "čeká na detail inzerátu"
-      ],
-      "match": false,
-      "new": false,
-      "details": {
-        "url": "https://www.realingo.cz/prodej/dum-rodinny-frydek-mistek-738-01/24636574",
-        "fetched": "2026-11-02",
-        "ok": true,
-        "title": "Rodinný dům , Frýdek-Místek, 738 01",
-        "price": null,
-        "location": null,
-        "usable_area": null,
-        "plot_area": null,
-        "built_area": null,
-        "rooms": 1,
-        "disposition": "1+1",
-        "year_built": null,
-        "condition": null,
-        "construction": null,
-        "heating": null,
-        "sewer": null,
-        "gas": null,
-        "penb": null,
-        "agency": null,
-        "ref_number": null,
-        "listed_since": null,
-        "old_price": null,
-        "description": null
       }
     },
     {
