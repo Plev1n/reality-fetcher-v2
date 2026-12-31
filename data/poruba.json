@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T13:00:38.324927+00:00",
+  "generated": "2026-12-31T21:56:31.067627+00:00",
   "area": {
     "name": "Ostrava-Poruba",
     "slug": "poruba"
@@ -382,29 +382,6 @@
       "portal": "bazos",
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "rksting_137258",
-      "status": "active",
-      "type": "byt",
-      "title": "Prodej bytu 3+1",
-      "location": "Ostrava-Poruba",
-      "location_id": "poruba",
-      "coordinates": [
-        49.8361,
-        18.1694
-      ],
-      "area_m2": 68,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.rksting.cz/prodej-byty-ostrava-poruba-137258/",
-      "portal": "rksting",
-      "added": "2026-12-07",
-      "updated": "2026-12-07",
       "price_history": [],
       "removed_date": null
     },
@@ -7190,6 +7167,29 @@
           "price": 3300000
         }
       ],
+      "removed_date": "2026-12-31"
+    },
+    {
+      "id": "rksting_137258",
+      "status": "removed",
+      "type": "byt",
+      "title": "Prodej bytu 3+1",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.8361,
+        18.1694
+      ],
+      "area_m2": 68,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.rksting.cz/prodej-byty-ostrava-poruba-137258/",
+      "portal": "rksting",
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "price_history": [],
       "removed_date": "2026-12-31"
     }
   ]
