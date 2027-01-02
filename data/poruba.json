@@ -1,10 +1,38 @@
 {
-  "generated": "2027-01-01T22:10:12.641011+00:00",
+  "generated": "2027-01-02T12:03:44.811848+00:00",
   "area": {
     "name": "Ostrava-Poruba",
     "slug": "poruba"
   },
   "listings": [
+    {
+      "id": "sreality_3912130636",
+      "status": "active",
+      "type": "byt",
+      "title": "Prodej bytu 3+1 71 m²",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.836282118981,
+        18.1809147721195
+      ],
+      "area_m2": 171,
+      "price": 3490000,
+      "price_per_m2": 20409,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/3912130636",
+      "portal": "sreality",
+      "added": "2027-01-02",
+      "updated": "2027-01-02",
+      "price_history": [
+        {
+          "date": "2027-01-02",
+          "price": 3490000
+        }
+      ],
+      "removed_date": null
+    },
     {
       "id": "sreality_1026818124",
       "status": "active",
@@ -88,34 +116,6 @@
         {
           "date": "2026-11-12",
           "price": 2590000
-        }
-      ],
-      "removed_date": null
-    },
-    {
-      "id": "sreality_2651021388",
-      "status": "active",
-      "type": "byt",
-      "title": "Prodej bytu 2+1 44 m²",
-      "location": "Ostrava-Poruba",
-      "location_id": "poruba",
-      "coordinates": [
-        49.8230506721025,
-        18.1737888198127
-      ],
-      "area_m2": 144,
-      "price": 3490000,
-      "price_per_m2": 24236,
-      "price_unknown": false,
-      "area_unknown": false,
-      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/2651021388",
-      "portal": "sreality",
-      "added": "2026-12-14",
-      "updated": "2026-12-14",
-      "price_history": [
-        {
-          "date": "2026-12-14",
-          "price": 3490000
         }
       ],
       "removed_date": null
@@ -354,29 +354,6 @@
       "portal": "bazos",
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "price_history": [],
-      "removed_date": null
-    },
-    {
-      "id": "rksting_137258",
-      "status": "active",
-      "type": "byt",
-      "title": "Prodej bytu 3+1",
-      "location": "Ostrava-Poruba",
-      "location_id": "poruba",
-      "coordinates": [
-        49.8361,
-        18.1694
-      ],
-      "area_m2": 68,
-      "price": null,
-      "price_per_m2": null,
-      "price_unknown": true,
-      "area_unknown": false,
-      "url": "https://www.rksting.cz/prodej-byty-ostrava-poruba-137258/",
-      "portal": "rksting",
-      "added": "2026-12-07",
-      "updated": "2026-12-07",
       "price_history": [],
       "removed_date": null
     },
@@ -7191,6 +7168,57 @@
         }
       ],
       "removed_date": "2027-01-01"
+    },
+    {
+      "id": "sreality_2651021388",
+      "status": "removed",
+      "type": "byt",
+      "title": "Prodej bytu 2+1 44 m²",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.8230506721025,
+        18.1737888198127
+      ],
+      "area_m2": 144,
+      "price": 3490000,
+      "price_per_m2": 24236,
+      "price_unknown": false,
+      "area_unknown": false,
+      "url": "https://www.sreality.cz/detail/prodej/byt/x/ostrava/2651021388",
+      "portal": "sreality",
+      "added": "2026-12-14",
+      "updated": "2026-12-14",
+      "price_history": [
+        {
+          "date": "2026-12-14",
+          "price": 3490000
+        }
+      ],
+      "removed_date": "2027-01-02"
+    },
+    {
+      "id": "rksting_137258",
+      "status": "removed",
+      "type": "byt",
+      "title": "Prodej bytu 3+1",
+      "location": "Ostrava-Poruba",
+      "location_id": "poruba",
+      "coordinates": [
+        49.8361,
+        18.1694
+      ],
+      "area_m2": 68,
+      "price": null,
+      "price_per_m2": null,
+      "price_unknown": true,
+      "area_unknown": false,
+      "url": "https://www.rksting.cz/prodej-byty-ostrava-poruba-137258/",
+      "portal": "rksting",
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "price_history": [],
+      "removed_date": "2027-01-02"
     }
   ]
 }
